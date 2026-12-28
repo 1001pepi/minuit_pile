@@ -1,0 +1,83 @@
+# Actualité 2026
+
+? Quel pays a remporté la CAN féminine 2026 ? | Le Cameroun | Le Maroc | Le Nigeria | L'Afrique du Sud
+? Quelle équipe le Cameroun a-t-il battue en finale de la CAN féminine 2026 ? | Le Malawi | Le Maroc | L'Algérie | La Zambie
+? Quelle équipe a gagné sur le terrain la finale de la CAN à Rabat, en janvier 2026 ? | Le Sénégal | Le Maroc | Le Nigeria | L'Égypte
+? Quel pape s'est rendu au Cameroun en avril 2026 ? | Léon XIV | François | Benoît XVI | Jean-Paul II
+? Outre Yaoundé et Douala, quelle ville du Cameroun le pape a-t-il visitée en avril 2026 ? | Bamenda | Garoua | Bafoussam | Buea
+? Quel poste la révision constitutionnelle d'avril 2026 a-t-elle créé au Cameroun ? | Vice-président de la République | Vice-Premier ministre | Médiateur de la République | Président de l'Assemblée des régions
+? Quelle ville a accueilli les Jeux olympiques de la jeunesse 2026, les premiers en Afrique ? | Dakar | Le Cap | Rabat | Nairobi
+? Quel pays a remporté la Coupe du monde de football 2026 ? | L'Espagne | L'Argentine | La France | Le Brésil
+? Quelle sélection africaine est allée le plus loin à la Coupe du monde 2026 ? | Le Maroc | Le Sénégal | L'Égypte | Le Cap-Vert
+? Quelle nation africaine a disputé sa toute première Coupe du monde en 2026 ? | Le Cap-Vert | La RD Congo | L'Afrique du Sud | La Tunisie
+? Combien d'équipes africaines ont participé à la Coupe du monde 2026 ? | 10 | 5 | 8 | 12
+? Qui a été élu Joueur africain de l'année 2026 ? | Achraf Hakimi | Mohamed Salah | Victor Osimhen | Sadio Mané
+? Quelle Camerounaise a été élue gardienne africaine de l'année 2026 ? | Michaely Bihina | Ajara Nchout | Gabrielle Onguéné | Gaëlle Enganamouit
+? De quel pays vient Navi Pillay, prix Nobel de la paix 2026 ? | L'Afrique du Sud | Le Kenya | Maurice | La Tanzanie
+? Quelle artiste a gagné en 2026 le Grammy de la meilleure performance de musique africaine ? | Tyla | Ayra Starr | Tems | Yemi Alade
+? Qui a été élu président du Bénin en avril 2026 ? | Romuald Wadagni | Patrice Talon | Thomas Boni Yayi | Lionel Zinsou
+
+@ Qui a remporté l'élection présidentielle de 2026 {} ?
+au Bénin = Romuald Wadagni; en Ouganda = Yoweri Museveni; au Congo-Brazzaville = Denis Sassou-Nguesso; à Djibouti = Ismaïl Omar Guelleh; à Sao Tomé-et-Principe = Carlos Vila Nova; en Zambie = Hakainde Hichilema; au Cap-Vert = José Maria Neves; en Gambie = Adama Barrow; au Portugal = António José Seguro; au Costa Rica = Laura Fernández
+
+@ En quel mois de 2026 {} ?
+le pape Léon XIV est-il venu au Cameroun = Avril; Théodore Datouo est-il devenu président de l'Assemblée nationale du Cameroun = Mars; la CAN féminine s'est-elle terminée = Août; la finale de la Coupe du monde a-t-elle eu lieu = Juillet; la Coupe du monde a-t-elle commencé = Juin; Ciudad de la Paz est-elle devenue capitale de la Guinée équatoriale = Janvier; Romuald Wadagni a-t-il été élu président du Bénin = Avril; Romuald Wadagni a-t-il prêté serment = Mai; Ousmane Sonko a-t-il été démis de ses fonctions de Premier ministre du Sénégal = Mai; Fatima Ezzahra El Mansouri est-elle devenue cheffe du gouvernement marocain = Septembre; les Jeux olympiques de la jeunesse de Dakar ont-ils pris fin = Novembre; les Dixiades ont-elles été ouvertes à Douala = Décembre; les CAF Awards ont-ils été remis à Lagos = Décembre; la finale de la CAN Maroc 2025 a-t-elle été jouée = Janvier; Sabastian Sawe a-t-il couru le marathon en moins de deux heures à Londres = Avril; l'éclipse totale de Soleil a-t-elle eu lieu = Août; « GTA VI » est-il sorti = Novembre; les Jeux olympiques d'hiver de Milan-Cortina ont-ils eu lieu = Février; les Oscars ont-ils été remis = Mars; Hakainde Hichilema a-t-il été réélu en Zambie = Août; Adama Barrow a-t-il été réélu en Gambie = Décembre; le Tribunal arbitral du sport a-t-il rendu son titre de champion d'Afrique au Sénégal = Novembre; le recensement général a-t-il commencé au Cameroun = Avril; la révision constitutionnelle créant un vice-président a-t-elle été promulguée au Cameroun = Avril; la Bulgarie est-elle passée à l'euro = Janvier; Yoweri Museveni a-t-il été réélu en Ouganda = Janvier; les élections de mi-mandat américaines ont-elles eu lieu = Novembre; l'année chinoise du Cheval de feu a-t-elle commencé = Février; l'accord entre l'Union européenne et le Mercosur a-t-il été signé à Asunción = Janvier; le sommet Africa Forward s'est-il tenu à Nairobi = Mai
+
+@ Quel pays {} en 2026 ?
+a accueilli la CAN féminine = Le Maroc; a terminé troisième de la CAN féminine = L'Algérie; a perdu la finale de la Coupe du monde masculine = L'Argentine; a fini troisième de la Coupe du monde masculine = L'Angleterre; a accueilli les Jeux olympiques de la jeunesse = Le Sénégal; a changé de capitale = La Guinée équatoriale; a notifié son retrait de la Cour pénale internationale en juillet = Le Tchad; a porté pour la première fois une femme à la tête de son gouvernement, au Maghreb = Le Maroc; a remporté l'Eurovision = La Bulgarie; a adopté l'euro au 1er janvier = La Bulgarie; a fini premier au tableau des médailles des JO d'hiver = La Norvège; a gagné sa toute première médaille aux JO d'hiver, en or = Le Brésil; a accueilli l'Eurovision = L'Autriche; a été le meilleur pays africain au tableau des médailles des JO de la jeunesse = L'Égypte; a remporté la première Eurovision Asie = Les Philippines; a signé avec le Cameroun un accord sur le gaz de Yoyo-Yolanda = La Guinée équatoriale; a signé avec le Sénégal un accord frontalier en juillet = La Gambie; a remporté la Coupe d'Asie féminine de football = Le Japon
+
+@ Quelle équipe a remporté {} en 2026 ?
+la Ligue des champions de l'UEFA = Paris Saint-Germain; la Ligue Europa = Aston Villa; la Ligue Conférence = Crystal Palace; la Premier League = Arsenal; la Ligue des champions féminine de l'UEFA = FC Barcelone; la Ligue des champions de la CAF = Mamelodi Sundowns; la Coupe de la Confédération de la CAF = USM Alger; la Copa Libertadores = Palmeiras; la Copa Sudamericana = Boca Juniors; la Basketball Africa League = RSSB Tigers; le titre NBA = New York Knicks; la Ligue des champions d'Asie élite = Al-Ahli; la Ligue des champions d'Océanie = Auckland City; la Coupe des champions de la CONCACAF = Toluca; la Coupe Kagame de la CECAFA = Rayon Sports
+
+@ Quelle personnalité du sport {} ?
+a été élue Joueuse africaine de l'année 2026 = Temwa Chawinga; a été élue meilleur gardien africain de 2026 = Yassine Bounou; a été élue meilleur jeune joueur africain de 2026 = Yan Diomandé; a été élue meilleure jeune joueuse africaine de 2026 = Maeva Nyadjou; a été élue meilleur joueur interclubs d'Afrique en 2026 = Teboho Mokoena; a mené les Lionnes indomptables au titre comme sélectionneuse ou sélectionneur en 2026 = Valentine Nguélé; a été élue meilleur entraîneur africain d'une équipe masculine en 2026 = Mohamed Ouahbi; a marqué le but de la victoire en finale du Mondial 2026 = Ferran Torres; a fini meilleur buteur du Mondial 2026 = Kylian Mbappé; a marqué le but décisif de la finale de la CAN Maroc 2025 = Pape Gueye; a fini meilleur buteur de la CAN Maroc 2025 = Brahim Díaz; a marqué deux fois en finale de la CAN féminine 2026 = Marie Ngah Manga; a marqué à la 30e minute de la finale de la CAN féminine 2026 = Naomi Eto; a battu le record du monde du marathon en avril 2026 = Sabastian Sawe; a fini deuxième du marathon de Londres 2026, aussi sous les deux heures = Yomif Kejelcha; a gagné le Tour de France 2026 = Tadej Pogačar; a fini deuxième du Tour de France 2026 = Remco Evenepoel; a gagné le maillot vert du Tour de France 2026 = Mads Pedersen; a été élue MVP des finales NBA 2026 = Jalen Brunson; a été élue MVP de la BAL 2026 = Craig Randall II; préside le Comité international olympique en 2026 = Kirsty Coventry; a réussi un triplé contre l'Algérie au Mondial 2026 = Lionel Messi; a marqué deux fois pour la Norvège contre le Brésil au Mondial 2026 = Erling Haaland; a marqué deux fois pour le Maroc contre le Canada au Mondial 2026 = Azzedine Ounahi
+
+@ Quelle personnalité {} ?
+préside l'Assemblée nationale du Cameroun depuis mars 2026 = Théodore Datouo; a quitté la présidence de l'Assemblée nationale du Cameroun après 34 ans = Cavayé Yéguié Djibril; est Premier ministre du Cameroun en 2026 = Joseph Dion Ngute; a été nommée à la tête du gouvernement sénégalais en mai 2026 = Ahmadou Al Aminou Lô; était Premier ministre du Sénégal jusqu'en mai 2026 = Ousmane Sonko; est devenue la première cheffe de gouvernement du Maroc = Fatima Ezzahra El Mansouri; préside Madagascar en 2026 = Michaël Randrianirina; est devenue Premier ministre de Madagascar en mars 2026 = Mamitiana Rajaonarison; a reçu le prix Nobel de la paix 2026 = Navi Pillay; dirige l'Éthiopie, où son parti a gagné les législatives de juin 2026 = Abiy Ahmed; possède la raffinerie nigériane entrée en Bourse à Lagos en 2026 = Aliko Dangote; a fondé le festival Écrans noirs = Bassek Ba Kobhio
+
+@ Quel ou quelle artiste {} ?
+a gagné le Grammy de l'album de l'année en 2026 = Bad Bunny; a gagné avec SZA le Grammy de l'enregistrement de l'année 2026 = Kendrick Lamar; a gagné le Grammy de la chanson de l'année 2026 = Billie Eilish; a gagné le Grammy de la révélation de l'année 2026 = Olivia Dean; est devenu en 2026 le premier Africain honoré d'un Grammy pour l'ensemble de sa carrière, à titre posthume = Fela Kuti; a gagné l'Oscar du meilleur acteur en 2026 = Michael B. Jordan; a gagné l'Oscar de la meilleure actrice en 2026 = Jessie Buckley; a gagné l'Oscar de la réalisation en 2026 = Paul Thomas Anderson; a gagné l'Oscar du second rôle masculin en 2026 = Sean Penn; a gagné l'Oscar du second rôle féminin en 2026 = Amy Madigan; a présenté la cérémonie des Oscars 2026 = Conan O'Brien; a gagné l'Eurovision 2026 pour la Bulgarie = Dara; présidait le jury de Cannes 2026 = Park Chan-wook; a reçu le prix Goncourt 2026 = Philippe Jaenada; a reçu le prix Nobel de littérature 2026 = Anne Carson; est la première femme à gagner l'Oscar de la photographie, en 2026 = Autumn Durald Arkapaw; joue Michael Jackson dans le film « Michael » = Jaafar Jackson; a réalisé « The Odyssey », sorti en 2026 = Christopher Nolan
+
+@ Quel film {} ?
+a reçu l'Oscar du meilleur film en 2026 = Une bataille après l'autre; a battu en 2026 le record du nombre de nominations aux Oscars, avec 16 = Sinners; a valu l'Oscar à Jessie Buckley = Hamnet; a valu l'Oscar à Amy Madigan = Évanouis (Weapons); a gagné l'Oscar du film d'animation 2026 = KPop Demon Hunters; a gagné l'Oscar du film international 2026 pour la Norvège = Valeur sentimentale; contient la chanson oscarisée « Golden » = KPop Demon Hunters; sorti en 2026 raconte le voyage d'Ulysse = The Odyssey; sorti en 2026 réunit de nouveau les héros Marvel = Avengers: Doomsday; sorti en 2026 retrouve Woody et Buzz = Toy Story 5
+
+@ Dans quelle ville {} en 2026 ?
+s'est jouée la finale de la CAN féminine = Rabat; se sont tenus les CAF Awards = Lagos; s'est tenu le sommet Africa Forward = Nairobi; se sont ouvertes les Dixiades = Douala; Sabastian Sawe a-t-il battu le record du monde du marathon = Londres; se sont jouées les finales de la BAL = Kigali; s'est tenu le premier match de la Coupe du monde = Mexico; a démarré le Tour de France = Barcelone; s'est tenue l'Eurovision = Vienne; se sont tenus les Jeux du Commonwealth = Glasgow; s'est tenue la première Eurovision Asie = Bangkok; a été signé l'accord entre l'Union européenne et le Mercosur = Asunción
+
+@ Quel était le score du match du Mondial 2026 {} ?
+Espagne - Argentine, en finale = 1-0; Angleterre - France, pour la troisième place = 6-4; Espagne - France, en demi-finale = 2-0; Argentine - Angleterre, en demi-finale = 2-1; Sénégal - Irak = 5-0; Maroc - Canada = 3-0; Maroc - Haïti = 4-2; Cap-Vert - Espagne = 0-0; Cap-Vert - Uruguay = 2-2; Algérie - Autriche = 3-3; RD Congo - Ouzbékistan = 3-1; Mexique - Afrique du Sud, en ouverture = 2-0; RD Congo - Portugal = 1-1; Égypte - Nouvelle-Zélande = 3-1
+
+@ Quel était le score du match {} ?
+Cameroun - Malawi, finale de la CAN féminine 2026 = 3-0; Cameroun - Nigeria, quart de finale de la CAN féminine 2026 = 1-0; Cameroun - Mali, à la CAN féminine 2026 = 2-1; Cameroun - Cap-Vert, à la CAN féminine 2026 = 1-1; Zambie - Égypte, à la CAN féminine 2026 = 6-0; Malawi - Nigeria, à la CAN féminine 2026 = 3-2; Maroc - Cameroun, quart de finale de la CAN Maroc 2025 = 2-0; Cameroun - Afrique du Sud, huitième de finale de la CAN Maroc 2025 = 2-1; Cameroun - Gabon, à la CAN Maroc 2025 = 1-0; Sénégal - Maroc, finale de la CAN Maroc 2025 = 1-0; Égypte - Côte d'Ivoire, quart de finale de la CAN Maroc 2025 = 3-2
+
+? Combien de villes camerounaises Léon XIV a-t-il visitées en avril 2026 ? | 3 | 1 | 2 | 5
+? Quelle ville a reçu le pape Léon XIV en plus de Yaoundé et Douala ? | Bamenda | Garoua | Bafoussam | Kribi
+? À quelle année les législatives camerounaises ont-elles été reportées en novembre 2026 ? | 2027 | 2028 | 2029 | 2030
+? Combien d'années Cavayé Yéguié Djibril est-il resté à la tête de l'Assemblée nationale ? | 34 | 20 | 25 | 40
+? Combien de titres en CAN féminine le Cameroun comptait-il avant 2026 ? | 0 | 1 | 2 | 3
+? Combien d'équipes ont participé à la CAN féminine 2026 ? | 16 | 8 | 12 | 24
+? Quel pays le Cameroun a-t-il éliminé aux tirs au but en demi-finale de la CAN féminine 2026 ? | Le Maroc | Le Nigeria | L'Algérie | Le Ghana
+? Combien d'équipes ont disputé la Coupe du monde 2026 ? | 48 | 32 | 36 | 64
+? Combien de matchs comptait la Coupe du monde 2026 ? | 104 | 64 | 80 | 128
+? Quelle équipe africaine n'a pas passé la phase de groupes du Mondial 2026 ? | La Tunisie | Le Cap-Vert | La RD Congo | L'Égypte
+? Comment s'appelait le ballon de la Coupe du monde 2026 ? | Trionda | Jabulani | Telstar | Al Rihla
+? Quelle mascotte du Mondial 2026 représentait le Mexique ? | Zayu | Maple | Clutch | La'eeb
+? Quelle mascotte du Mondial 2026 représentait le Canada ? | Maple | Zayu | Clutch | Fuleco
+? Quel animal était Clutch, la mascotte américaine du Mondial 2026 ? | Un aigle | Un jaguar | Un élan | Un bison
+? Combien de buts Kylian Mbappé a-t-il marqués au Mondial 2026 ? | 10 | 6 | 8 | 13
+? Quelle équipe a éliminé le Maroc du Mondial 2026 ? | La France | L'Espagne | L'Argentine | Le Brésil
+? Quelle équipe a éliminé le Cap-Vert du Mondial 2026 en prolongation ? | L'Argentine | L'Espagne | Le Portugal | L'Uruguay
+? Quelle équipe a éliminé la RD Congo du Mondial 2026 ? | L'Angleterre | Le Portugal | La France | La Belgique
+? Quelle équipe a éliminé le Sénégal du Mondial 2026 ? | La Belgique | La France | La Norvège | L'Espagne
+? Quel temps Sabastian Sawe a-t-il réalisé au marathon de Londres 2026 ? | 1 h 59 min 30 s | 2 h 00 min 35 s | 1 h 57 min 10 s | 2 h 01 min 09 s
+? Combien de pays accueilleront ensemble la CAN 2027 ? | 3 | 1 | 2 | 4
+? Quel est le trio organisateur de la CAN 2027 ? | Kenya, Ouganda, Tanzanie | Maroc, Algérie, Tunisie | Ghana, Togo, Bénin | Zambie, Malawi, Mozambique
+? Depuis quelle année les New York Knicks attendaient-ils un titre avant 2026 ? | 1973 | 1986 | 1994 | 2001
+? Combien de Tours de France Tadej Pogačar compte-t-il après sa victoire de 2026 ? | 5 | 3 | 4 | 6
+? Quelle projection de carte du monde l'ONU a-t-elle retenue en 2026 pour mieux montrer la taille de l'Afrique ? | Equal Earth | Mercator | Lambert | Bonne
+? Quel était le thème 2026 de l'Union africaine ? | L'eau et l'assainissement | L'intelligence artificielle | La jeunesse et le sport | Le transport aérien
+? Quel signe a marqué le Nouvel An chinois 2026 ? | Le Cheval | Le Serpent | Le Dragon | La Chèvre
+? Quelle ville a cédé son titre de capitale de la Guinée équatoriale en janvier 2026 ? | Malabo | Bata | Ebebiyín | Mongomo
+? Quel jeu vidéo très attendu de Rockstar est sorti en novembre 2026 ? | GTA VI | Red Dead Redemption 3 | Bully 2 | Max Payne 4
+? Quelle chanson a valu à Tyla son Grammy de 2026 ? | PUSH 2 START | Water | Truth or Dare | Jump
+? Quelle chanson a gagné l'Eurovision 2026 ? | Bangaranga | Golden | Wildflower | Espresso Macchiato

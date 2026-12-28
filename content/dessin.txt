@@ -1,0 +1,32 @@
+# Mots à faire deviner en dessinant : tirés au hasard, séparés par des virgules. Ajoutes-en ou retires-en librement.
+
+# Nature et animaux
+soleil, lune, étoile, nuage, pluie, arc-en-ciel, éclair, volcan, montagne, île, cascade, désert, forêt, plage, fleur, tournesol, cactus, palmier, baobab, bananier, champignon, feuille, racine
+lion, éléphant, girafe, zèbre, singe, gorille, crocodile, hippopotame, rhinocéros, serpent, tortue, caméléon, grenouille, poisson, requin, baleine, pieuvre, crabe, crevette, escargot, papillon, abeille, araignée, moustique, fourmi, chien, chat, souris, lapin, cheval, vache, cochon, mouton, chèvre, poule, canard, perroquet, hibou, chauve-souris, chameau, pingouin, autruche, kangourou, hérisson, dinosaure
+
+# Cuisine
+banane, ananas, mangue, orange, avocat, pastèque, noix de coco, papaye, citron, raisin, cerise, fraise, maïs, carotte, oignon, piment, tomate, aubergine, arachide, plantain, bâton de manioc, brochette, beignet, poisson braisé, poulet, œuf, pain, croissant, fromage, pizza, hamburger, frites, spaghetti, riz, gâteau, glace, sucette, chocolat, café, thé, bière, champagne, cocktail, bouteille, marmite, mortier et pilon, fourchette, cuillère, couteau, assiette, poêle, réchaud
+
+# Maison et objets
+maison, case, porte, fenêtre, escalier, toit, lit, chaise, table, canapé, lampe, bougie, miroir, balai, seau, moustiquaire, ventilateur, réfrigérateur, télévision, téléphone, ordinateur, clavier, radio, haut-parleur, appareil photo, montre, horloge, réveil, clé, cadenas, parapluie, valise, sac à dos, panier, livre, crayon, ciseaux, marteau, scie, échelle, brouette, machette, lampe torche, ampoule, prise électrique, groupe électrogène, brosse à dents, savon, peigne, tondeuse, aiguille, ballon, cerf-volant, poupée, puzzle, dé, cartes à jouer, cadeau, billet de banque, pièce de monnaie, loupe, boussole, aimant
+
+# Vêtements
+chapeau, casquette, lunettes, cravate, chemise, pantalon, jupe, robe, chaussure, sandale, talon aiguille, chaussette, gant, écharpe, ceinture, bague, collier, boucle d'oreille, couronne, boubou, pagne, maillot de bain, masque
+
+# Transport et lieux
+voiture, taxi, moto, vélo, bus, camion, train, avion, hélicoptère, fusée, bateau, pirogue, sous-marin, tracteur, ambulance, trottinette, montgolfière, parachute, pont, route, tunnel, feu rouge, péage, station-service, église, mosquée, école, hôpital, marché, stade, prison, cimetière, château, pyramide, tour Eiffel, statue de la Liberté, phare, gratte-ciel, aéroport, cinéma
+
+# Personnes et métiers
+bébé, roi, reine, policier, pompier, médecin, dentiste, coiffeur, cuisinier, maçon, pêcheur, chauffeur, professeur, astronaute, pirate, magicien, clown, fantôme, vampire, sorcière, sirène, robot, ange, super-héros, ninja, mariée, jumeaux, arbitre, chanteur, danseur, footballeur, boxeur, père Noël
+
+# Corps
+œil, nez, oreille, bouche, dent, langue, main, pied, genou, cœur, cerveau, squelette, moustache, barbe, tresses, tatouage
+
+# Sports, musique, fête
+football, basket, tennis, natation, boxe, course à pied, escalade, surf, skateboard, ski, yoga, haltères, médaille, trophée, carton rouge, penalty, sifflet, guitare, piano, tambour, djembé, trompette, violon, saxophone, balafon, micro, casque audio, danse, karaoké, boule à facettes, feu d'artifice, sapin de Noël, minuit, compte à rebours, anniversaire, ballon de baudruche, confettis, pétard, calendrier
+
+# Actions et scènes
+dormir, ronfler, courir, sauter, pleurer, rire, manger, boire, cuisiner, téléphoner, pêcher, nager, prier, voler, tomber, grimper, se laver, se brosser les dents, faire la vaisselle, conduire, danser, chanter, jouer aux cartes, prendre un selfie, repasser, balayer, embouteillage, coup de soleil, mal de tête, coupure de courant, gueule de bois, coup de foudre, pique-nique, mariage, déménagement, cauchemar, cache-cache, bagarre, sieste, bisou
+
+# Pays et symboles
+Afrique, Cameroun, Lions indomptables, mont Cameroun, planète Terre, drapeau, carte au trésor, internet, amour, argent, paix, musique, silence, temps, froid, chaleur

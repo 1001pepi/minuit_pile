@@ -1,0 +1,78 @@
+# Histoire de l'Afrique
+
+? Quel jour le Cameroun sous tutelle française a-t-il accédé à l'indépendance ? | Le 1er janvier 1960 | Le 20 mai 1960 | Le 1er octobre 1961 | Le 13 août 1960
+? Quel pays européen l'Éthiopie a-t-elle battu à Adoua en 1896 ? | L'Italie | La France | Le Royaume-Uni | L'Allemagne
+? Quel empire l'immensément riche Mansa Moussa dirigeait-il ? | L'empire du Mali | L'empire du Ghana | L'empire songhaï | Le royaume du Kongo
+? Quel parti Ruben Um Nyobè dirigeait-il ? | L'UPC | L'UNC | Le KNDP | Le RDA
+? Quelle puissance a exécuté Rudolf Douala Manga Bell en 1914 ? | L'Allemagne | La France | Le Royaume-Uni | Le Portugal
+? En quelle année Nelson Mandela est-il devenu président ? | 1994 | 1990 | 1999 | 1989
+? Quel pays Thomas Sankara a-t-il dirigé ? | Le Burkina Faso | Le Mali | Le Niger | Le Bénin
+? De quel royaume les célèbres guerrières surnommées « Amazones » étaient-elles issues ? | Le Dahomey | Le royaume zoulou | Le royaume ashanti | Le royaume bamoun
+? Quel souverain bamoun a fait créer une écriture originale ? | Ibrahim Njoya | Nchare Yen | Douala Manga Bell | Charles Atangana
+? Quelle année appelle-t-on « l'année de l'Afrique », tant les indépendances y furent nombreuses ? | 1960 | 1957 | 1963 | 1975
+? Quel pays Kwame Nkrumah a-t-il conduit à l'indépendance ? | Le Ghana | Le Kenya | Le Nigeria | La Sierra Leone
+? Quel peuple Chaka a-t-il uni en un puissant royaume ? | Les Zoulous | Les Masaï | Les Peuls | Les Shona
+? Dans quelle ville l'OUA a-t-elle été fondée en 1963 ? | Addis-Abeba | Accra | Le Caire | Dakar
+
+@ De quelle année date l'indépendance {} ?
+du Ghana = 1957; de la Guinée = 1958; du Maroc = 1956; de la Libye = 1951; de la Sierra Leone = 1961; de l'Algérie = 1962; de l'Ouganda = 1962; du Rwanda = 1962; du Kenya = 1963; du Malawi = 1964; de la Zambie = 1964; de la Gambie = 1965; du Botswana = 1966; du Lesotho = 1966; de Maurice = 1968; de l'Eswatini = 1968; de la Guinée équatoriale = 1968; de l'Angola = 1975; du Mozambique = 1975; du Cap-Vert = 1975; des Comores = 1975; des Seychelles = 1976; de Djibouti = 1977; du Zimbabwe = 1980; de la Namibie = 1990; de l'Érythrée = 1993; du Soudan du Sud = 2011
+
+@ Qui fut le premier président {} ?
+du Sénégal = Léopold Sédar Senghor; de la Côte d'Ivoire = Félix Houphouët-Boigny; du Mali = Modibo Keïta; de la Guinée = Ahmed Sékou Touré; du Niger = Hamani Diori; du Tchad = François Tombalbaye; du Gabon = Léon Mba; de la Centrafrique = David Dacko; du Congo-Brazzaville = Fulbert Youlou; du Congo-Kinshasa = Joseph Kasa-Vubu; du Togo = Sylvanus Olympio; de la Haute-Volta = Maurice Yaméogo; de la Tanzanie = Julius Nyerere; du Kenya = Jomo Kenyatta; de la Zambie = Kenneth Kaunda; du Malawi = Hastings Banda; de la Tunisie = Habib Bourguiba; de l'Angola = Agostinho Neto; du Mozambique = Samora Machel; de la Namibie = Sam Nujoma; du Nigeria = Nnamdi Azikiwe; de la Mauritanie = Moktar Ould Daddah; de Madagascar = Philibert Tsiranana; du Botswana = Seretse Khama; du Rwanda = Grégoire Kayibanda; de Djibouti = Hassan Gouled Aptidon
+
+@ Quelle puissance coloniale dominait {} ?
+l'Angola = Le Portugal; le Mozambique = Le Portugal; la Guinée-Bissau = Le Portugal; le Kenya = Le Royaume-Uni; le Nigeria = Le Royaume-Uni; le Ghana = Le Royaume-Uni; le Sénégal = La France; Madagascar = La France; la Côte d'Ivoire = La France; le Congo-Kinshasa, au XXe siècle = La Belgique; le Rwanda, à partir de 1916 = La Belgique; la Libye, avant la Seconde Guerre mondiale = L'Italie; la Guinée équatoriale = L'Espagne; le Togo, jusqu'en 1914 = L'Allemagne; le Tanganyika, jusqu'en 1916 = L'Allemagne
+
+@ À quel pays actuel associe-t-on {} ?
+la reine Nzinga = Angola; la reine Amina de Zaria = Nigeria; la reine Yaa Asantewaa = Ghana; Samory Touré = Guinée; Béhanzin = Bénin; Lat Dior = Sénégal; Menelik II = Éthiopie; Cléopâtre = Égypte; la reine Ranavalona Ire = Madagascar; Steve Biko = Afrique du Sud; Dedan Kimathi, chef des Mau Mau = Kenya; Amílcar Cabral = Guinée-Bissau et Cap-Vert; Patrice Lumumba = RD Congo; Omar al-Mokhtar = Libye; l'émir Abd el-Kader = Algérie; Hannibal Barca = Tunisie; Sarraounia Mangou = Niger; Mbuya Nehanda = Zimbabwe; Idi Amin Dada = Ouganda; Jean-Bedel Bokassa = Centrafrique; Martin-Paul Samba = Cameroun; Rabah, conquérant du Baguirmi = Tchad; Barthélemy Boganda = Centrafrique
+
+@ Dans quel pays actuel se trouvait surtout {} ?
+le royaume d'Abomey = Bénin; le Grand Zimbabwe = Zimbabwe; le royaume d'Aksoum = Éthiopie; le royaume ashanti = Ghana; Carthage = Tunisie; le royaume du Buganda = Ouganda; le royaume d'Ifé = Nigeria; le royaume merina = Madagascar; le royaume mossi de Ouagadougou = Burkina Faso; le sultanat du Damagaram (Zinder) = Niger; le royaume bamoun = Cameroun; le royaume du Djolof = Sénégal; la capitale du royaume du Kongo, Mbanza-Kongo = Angola; la cité de Kilwa = Tanzanie; le royaume du Fouta-Djalon = Guinée; le royaume zoulou = Afrique du Sud; le royaume du Baguirmi = Tchad; la cité de Gao = Mali
+
+@ À quelle année correspond cet événement : {} ?
+la libération de Nelson Mandela = 1990; la nationalisation du canal de Suez = 1956; l'assassinat de Thomas Sankara = 1987; l'assassinat de Patrice Lumumba = 1961; les émeutes de Soweto = 1976; la création de l'Union africaine = 2002; la création de la CEDEAO = 1975; la chute de Ben Ali en Tunisie = 2011; la mort de Mouammar Kadhafi = 2011; la proclamation de l'empire de Bokassa = 1976; la mort de Haïlé Sélassié = 1975; la mort de Nelson Mandela = 2013; le début de la guerre du Biafra = 1967; l'ouverture du canal de Suez = 1869; la conférence de Berlin sur l'Afrique, à son ouverture = 1884; la mort de Félix Houphouët-Boigny = 1993; la dévaluation du franc CFA = 1994; la conférence de Bandung = 1955; l'assassinat de Ruben Um Nyobè = 1958
+
+@ Quel pays a été dirigé par {} ?
+Mobutu Sese Seko = Zaïre; Omar Bongo = Gabon; Gnassingbé Eyadéma = Togo; Robert Mugabe = Zimbabwe; Mouammar Kadhafi = Libye; Gamal Abdel Nasser = Égypte; Jerry Rawlings = Ghana; Hissène Habré = Tchad; Amadou Toumani Touré = Mali; Abdou Diouf = Sénégal; Mathieu Kérékou = Bénin; Ange-Félix Patassé = Centrafrique; Pascal Lissouba = Congo-Brazzaville; Juvénal Habyarimana = Rwanda; Mengistu Haile Mariam = Éthiopie; Lansana Conté = Guinée; Siad Barre = Somalie; Francisco Macías Nguema = Guinée équatoriale; Frederik de Klerk = Afrique du Sud; Daniel arap Moi = Kenya; Houari Boumédiène = Algérie; Charles Taylor = Liberia; Blaise Compaoré = Burkina Faso; Hosni Moubarak = Égypte; Laurent Gbagbo = Côte d'Ivoire; Didier Ratsiraka = Madagascar
+
+? Comment appelle-t-on le régime de ségrégation raciale en Afrique du Sud ? | L'apartheid | Le protectorat | Le servage | L'indigénat
+? Sur quelle île Nelson Mandela a-t-il été longtemps emprisonné ? | Robben Island | Gorée | Zanzibar | Sainte-Hélène
+? À quel parti Nelson Mandela appartenait-il ? | L'ANC | L'Inkatha | Le PAC | Le SWAPO
+? Avec le Liberia, quel pays africain n'a jamais été durablement colonisé ? | L'Éthiopie | Le Ghana | Le Maroc | Le Soudan
+? Qui étaient les fondateurs du Liberia au XIXe siècle ? | Des Afro-Américains libres ou affranchis | Des marchands portugais | Des soldats britanniques | Des missionnaires suisses
+? Quel fondateur légendaire de l'empire du Mali est chanté dans une épopée ? | Soundiata Keïta | Askia Mohammed | Samory Touré | Sonni Ali Ber
+? Quel empire avait pour capitale Gao ? | L'empire songhaï | L'empire du Mali | L'empire du Ghana | L'empire ottoman
+? Quelle ville du Mali abritait la célèbre université de Sankoré ? | Tombouctou | Ségou | Kayes | Bamako
+? Quel territoire est partagé entre la France et le Royaume-Uni après la défaite allemande de 1916 ? | Le Cameroun | Le Gabon | Le Kenya | L'Angola
+? Quel traité signé en 1884 avec les chefs douala place la côte sous protectorat ? | Le traité germano-douala | Le traité de Versailles | Le traité de Fès | Le traité de Tordesillas
+? Quel explorateur allemand a signé pour l'Allemagne le traité de 1884 à Douala ? | Gustav Nachtigal | Heinrich Barth | Gerhard Rohlfs | Karl Peters
+? Quel révolutionnaire camerounais est mort empoisonné à Genève en 1960 ? | Félix-Roland Moumié | Ernest Ouandié | Ruben Um Nyobè | Osendé Afana
+? Quel leader de l'UPC a été fusillé à Bafoussam en 1971 ? | Ernest Ouandié | Félix-Roland Moumié | Ruben Um Nyobè | Albert Ndongmo
+? Quelle ancienne civilisation a construit les pyramides de Méroé ? | Le royaume de Koush | Les Berbères | Les Romains | Les Phéniciens
+? Qui étaient les « pharaons noirs » de la XXVe dynastie ? | Des rois de Koush | Des rois du Mali | Des rois d'Aksoum | Des rois du Bénin
+? Quel objet a permis de déchiffrer les hiéroglyphes ? | La pierre de Rosette | Le masque de Toutankhamon | Le papyrus d'Ebers | La table d'émeraude
+? Quel pharaon a fait construire la grande pyramide de Gizeh ? | Khéops | Ramsès II | Toutankhamon | Akhenaton
+? Quel musée britannique conserve de nombreux bronzes du Bénin ? | Le British Museum | La Tate Modern | La National Gallery | Le V&A de Dundee
+? Quelle monnaie de coquillage circulait dans une grande partie de l'Afrique ? | Le cauri | Le corail | L'ambre | La nacre
+? Quel voyageur marocain du XIVe siècle a décrit l'empire du Mali ? | Ibn Battûta | Ibn Khaldoun | Léon l'Africain | Al-Idrissi
+? Quel navigateur portugais a doublé le cap de Bonne-Espérance en 1488 ? | Bartolomeu Dias | Vasco de Gama | Fernand de Magellan | Diogo Cão
+? Quel nom portait la fédération coloniale française réunissant le Gabon, le Congo, l'Oubangui-Chari et le Tchad ? | L'AEF | L'AOF | La CEMAC | L'Union du Maghreb
+? Dans quelle ville se trouvait la capitale de l'AEF ? | Brazzaville | Libreville | Dakar | Douala
+? Quelle ville fut la dernière capitale de l'AOF ? | Dakar | Abidjan | Bamako | Conakry
+? Quel territoire africain a voté « non » à de Gaulle en 1958 ? | La Guinée | Le Sénégal | Le Gabon | Le Niger
+? Quel roi des Belges possédait personnellement l'État indépendant du Congo ? | Léopold II | Albert Ier | Baudouin | Philippe
+? Quelle guerre entre 1899 et 1902 opposa Britanniques et colons d'origine néerlandaise ? | La guerre des Boers | La guerre du Rif | La guerre du Biafra | La guerre d'Ogaden
+? Quel mouvement a mené la révolte contre les Britanniques au Kenya dans les années 1950 ? | Les Mau Mau | Le FLN | Le Frelimo | Le MPLA
+? Quel mouvement a mené la guerre d'indépendance algérienne ? | Le FLN | Le Frelimo | Le Swapo | L'ANC
+
+? Quel pays a organisé la conférence fondatrice de l'OUA en 1963 ? | L'Éthiopie | Le Ghana | L'Égypte | Le Nigeria
+? Combien de pays africains ont accédé à l'indépendance en 1960 ? | 17 | 8 | 25 | 33
+? Quel président burkinabè a rebaptisé la Haute-Volta ? | Thomas Sankara | Blaise Compaoré | Maurice Yaméogo | Sangoulé Lamizana
+? Quel penseur sénégalais a écrit « Nations nègres et culture » ? | Cheikh Anta Diop | Léopold Sédar Senghor | Blaise Diagne | Lamine Guèye
+? Quel empereur d'Éthiopie était surnommé le Négus et vénéré par les rastas ? | Haïlé Sélassié | Menelik II | Tewodros II | Lalibela
+? Quel archevêque sud-africain a présidé la Commission vérité et réconciliation ? | Desmond Tutu | Allan Boesak | Trevor Huddleston | Denis Hurley
+
+? Quel roi du Mali est resté célèbre pour son pèlerinage à La Mecque en 1324 ? | Mansa Moussa | Soundiata Keïta | Sonni Ali | Askia Mohammed
+? Contre quelle puissance l'Éthiopie a-t-elle gagné la bataille d'Adoua ? | L'Italie | L'Allemagne | La France | Le Portugal
+? Quelle armée de femmes défendait le royaume du Dahomey ? | Les Agojié (Mino) | Les Amazones du Nil | Les Askia | Les Linguères
+? Quel chef zoulou a bâti un puissant royaume au début du XIXe siècle ? | Chaka | Cetshwayo | Moshoeshoe | Lobengula

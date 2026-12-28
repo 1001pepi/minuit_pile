@@ -1,0 +1,23 @@
+{
+  "name": "minuit-pile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Musique, jeux et décompte pour le réveillon, sur le Wi-Fi de la maison",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "demo": "MINUIT=+90 DATA_FILE=data/demo.json PORT=2028 node server/index.js",
+    "reset": "rm -f data/soiree.json data/demo.json && rm -rf data/soiree-photos data/demo-photos && echo 'Soirée remise à zéro.'",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "express": "^5.3.0",
+    "htm": "^3.1.1",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  }
+}

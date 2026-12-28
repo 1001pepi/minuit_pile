@@ -1,0 +1,66 @@
+# Cuisine
+
+? Quelle graine donne son onctuosité au ndolé ? | L'arachide | Le sésame | La courge | Le cacao
+? Que signifie « DG » dans « poulet DG » ? | Directeur général | Délice gourmand | Douala-Garoua | Double garniture
+? Avec quel ingrédient principal prépare-t-on le koki ? | Des haricots | Du maïs | Du manioc | Du taro
+? Quel plat camerounais se reconnaît à sa sauce noire ? | Le mbongo tchobi | L'eru | Le ndolé | Le sanga
+? De quoi est fait le bobolo ? | Du manioc | Du plantain | De l'igname | Du mil
+? Quel produit de Penja, au Cameroun, bénéficie d'une indication géographique ? | Le poivre | Le café | Le cacao | La vanille
+? Quel plat national sénégalais associe riz et poisson ? | Le thiéboudienne | Le yassa | Le mafé | L'attiéké
+? À partir de quoi prépare-t-on l'attiéké ? | Du manioc | Du riz | Du maïs | Du sorgho
+? Quelle céréale sert à faire l'injera éthiopienne ? | Le teff | Le blé | Le fonio | Le mil
+? Avec quelle fleur prépare-t-on le bissap ? | L'hibiscus | Le jasmin | La rose | Le frangipanier
+? Que mange-t-on quand on commande du soya au Cameroun ? | Des brochettes de viande | Du lait végétal | Des beignets | Des haricots
+? Avec quoi l'eru se mange-t-il traditionnellement ? | Le water fufu | Le couscous de maïs | Le riz | Le pain
+? Quelle sauce accompagne traditionnellement le taro pilé de l'Ouest et du Nord-Ouest ? | La sauce jaune | La sauce tomate | La sauce gombo | La sauce arachide
+
+@ De quel pays ce plat est-il une spécialité : {} ?
+le ndolè = Cameroun; l'eru = Cameroun; le mbongo tchobi = Cameroun; le koki = Cameroun; le nkui = Cameroun; le thiéboudienne = Sénégal; le yassa = Sénégal; l'attiéké poisson = Côte d'Ivoire; le garba = Côte d'Ivoire; le kedjenou = Côte d'Ivoire; l'injera = Éthiopie; le doro wat = Éthiopie; le koshari = Égypte; le bunny chow = Afrique du Sud; le bobotie = Afrique du Sud; la pastilla = Maroc; la tanjia = Maroc; la chakhchoukha = Algérie; la rechta = Algérie; le lablabi = Tunisie; le nyembwe, poulet à la noix de palme = Gabon; le ravitoto = Madagascar; le romazava = Madagascar; la cachupa = Cap-Vert; la muamba de galinha = Angola; le rolex, omelette roulée dans un chapati = Ouganda; le nyama choma = Kenya; le waakye = Ghana; le banku = Ghana; l'egusi avec pounded yam = Nigeria; le suya, dans sa version haoussa = Nigeria; la pizza napolitaine = Italie; la paella = Espagne; le sushi = Japon; les ramen = Japon; le kimchi = Corée du Sud; le bibimbap = Corée du Sud; le pad thaï = Thaïlande; le phở = Viêt Nam; le ceviche, plat national = Pérou; la feijoada = Brésil; l'asado = Argentine; le guacamole = Mexique; les tacos = Mexique; la poutine = Canada; le fish and chips = Royaume-Uni; la moussaka, version la plus connue = Grèce; le goulasch = Hongrie; la fondue au fromage = Suisse; les moules-frites = Belgique; le bortsch = Ukraine; le biryani = Inde; le griot de porc = Haïti; le jerk chicken = Jamaïque; le ropa vieja = Cuba; le nasi goreng = Indonésie; le bacalhau à Brás = Portugal; la bouillabaisse = France; le canard laqué = Chine; la choucroute et la Currywurst = Allemagne; les smørrebrød = Danemark
+
+@ Quel est l'ingrédient principal {} ?
+du ndolè = Les feuilles de vernonia; de l'eru = Les feuilles d'okok; du koki = Le haricot cornille; du bâton de manioc = Le manioc; de l'attiéké = Le manioc; du water-fufu = Le manioc; du kondrè = La banane plantain; du foufou de maïs = Le maïs; du pap de maïs et de la polenta = Le maïs; de l'achu = Le taro; du houmous = Le pois chiche; du guacamole = L'avocat; du tofu = Le soja; du tzatziki = Le concombre et le yaourt; de l'injera = Le teff; du mafé, pour sa sauce = L'arachide; du nougat = Les amandes et le miel; du saka-saka = Les feuilles de manioc; de la ratatouille = L'aubergine et la courgette; du risotto = Le riz; du sushi = Le riz; des frites = La pomme de terre; du gratin dauphinois = La pomme de terre; de la choucroute = Le chou; du tahini = Le sésame; du pesto genovese = Le basilic; de l'aligot = La pomme de terre; du tapioca = Le manioc; des « pili-pili » = Le piment; du boulgour = Le blé; du couscous de semoule = Le blé; du soya camerounais = Le bœuf; des accras de morue = Le poisson; des beignets haricot, dits « BH », hors farine = Le haricot; du tarama = Les œufs de poisson
+
+@ Quel alcool est à la base {} ?
+du mojito = Le rhum; de la piña colada = Le rhum; de la margarita = La tequila; de la tequila sunrise = La tequila; de la caïpirinha = La cachaça; du cosmopolitan = La vodka; du bloody mary = La vodka; du moscow mule = La vodka; de l'old fashioned = Le whisky; du whisky sour = Le whisky; du negroni, avec vermouth et Campari = Le gin; du dry martini = Le gin; du spritz = Le prosecco; du mimosa = Le champagne; du kir = Le vin blanc; de la sangria = Le vin rouge; du daïquiri = Le rhum; du cuba libre = Le rhum; du side-car = Le cognac; de l'irish coffee = Le whisky; du bellini = Le prosecco
+
+@ De quel pays vient ce fromage : {} ?
+la mozzarella = Italie; le parmesan = Italie; le gorgonzola = Italie; la feta = Grèce; le halloumi = Chypre; le gouda = Pays-Bas; l'édam = Pays-Bas; le cheddar = Angleterre; le stilton = Angleterre; le gruyère = Suisse; l'emmental, à l'origine = Suisse; le manchego = Espagne; le camembert = France; le roquefort = France; le comté = France; le wagashi = Bénin
+
+@ De quelle partie de la plante vient {} que l'on mange ?
+la carotte = La racine; le manioc = La racine; la betterave = La racine; l'épinard = La feuille; le basilic = La feuille; la laitue = La feuille; le gombo = Le fruit; l'aubergine = Le fruit; la tomate = Le fruit; l'avocat = Le fruit; le haricot rouge = La graine; le maïs doux = La graine; le sésame = La graine; l'asperge = La tige; la rhubarbe = La tige; le chou-fleur = La fleur; l'artichaut = La fleur; le clou de girofle = La fleur; la cannelle = L'écorce
+
+@ Quel est l'autre nom {} ?
+de l'okok dans le Sud-Ouest = Eru; du bobolo = Bâton de manioc; du folong = Amarante; du bissap = Foléré; du safou = Prune; du soya de viande grillée au Nigeria = Suya; de l'alloco au Cameroun = Plantain mûr frit; du kwem = Feuilles de manioc pilées; de la pistache camerounaise = Graines de courge; du vin blanc tiré du palmier = Matango; de l'alcool local distillé = Odontol
+
+? Quel fruit de mer a donné son nom au Cameroun ? | La crevette | Le crabe | La langouste | L'huître
+? Quelle sauce jaune accompagne l'achu ou taro ? | Une sauce à l'huile de palme et au sel gemme | Une sauce curry | Une mayonnaise | Une sauce moutarde
+? Quel plat camerounais réunit poulet et plantain mûr en morceaux ? | Le poulet DG | Le poulet yassa | Le poulet kedjenou | Le poulet braisé
+? Quelle couleur a la sauce du mbongo tchobi ? | Noire | Rouge | Jaune | Verte
+? Quel peuple est à l'origine du mbongo tchobi ? | Les Bassa | Les Peuls | Les Bamoun | Les Kirdi
+? Quel accompagnement va traditionnellement avec l'eru ? | Le water-fufu | Les frites | Le riz sauté | Les spaghettis
+? Quel légume gluant sert à la sauce gombo ? | L'okra | La courgette | Le poireau | Le chayotte
+? Quelle épice est la plus chère au monde ? | Le safran | La vanille | La cardamome | Le poivre
+? Quel poivre camerounais bénéficie d'une indication géographique ? | Le poivre de Penja | Le poivre de Kribi | Le poivre d'Oku | Le poivre de Loum
+? Quel miel blanc camerounais bénéficie d'une indication géographique ? | Le miel d'Oku | Le miel de Penja | Le miel de Waza | Le miel de Limbé
+? Quel pays produit le plus de cacao ? | La Côte d'Ivoire | Le Ghana | Le Cameroun | Le Brésil
+? Quel pays produit le plus de café ? | Le Brésil | L'Éthiopie | La Colombie | Le Viêt Nam
+? De quel pays le café arabica est-il originaire ? | L'Éthiopie | Le Brésil | La Colombie | Le Yémen
+? Que désigne « al dente » ? | Une cuisson ferme | Une sauce piquante | Un dessert | Une découpe
+? Que fait-on quand on « blanchit » un légume ? | On le plonge brièvement dans l'eau bouillante | On le pèle | On le congèle | On le râpe
+? Quel riz sauté à la tomate oppose fans du Nigeria et du Ghana ? | Le jollof | Le biryani | Le risotto | Le nasi goreng
+? Quel légume fait pleurer quand on le coupe ? | L'oignon | L'ail | Le poireau | Le navet
+? Quelle boisson traditionnelle vient de la sève du palmier ? | Le vin de palme | Le bili-bili | L'hydromel | Le foléré
+? À base de quelle céréale fabrique-t-on le bili-bili ? | Le mil ou le sorgho | Le riz | Le blé | L'orge
+? Quelle boisson rouge prépare-t-on avec des fleurs d'hibiscus ? | Le foléré | Le gnamakoudji | Le matango | Le tamarin
+? Quelle racine donne son goût au jus de gnamakoudji ? | Le gingembre | Le curcuma | Le manioc | Le radis
+
+? Quel plat à base de pâte de haricots est cuit dans des feuilles de bananier ? | Le koki | L'eru | L'achu | Le nkui
+? Quel tubercule pile-t-on pour faire le foutou ivoirien ? | L'igname | La betterave | Le radis | Le navet
+? Quel poisson séché et salé sert aux accras antillais ? | La morue | Le thon | Le capitaine | La sardine
+
+? Quel pays africain est célèbre pour ses « suya » vendus le soir ? | Le Nigeria | Le Maroc | Madagascar | La Tunisie
+? Dans quelle région du Cameroun le taro sauce jaune et l'achu sont-ils emblématiques ? | L'Ouest et le Nord-Ouest | L'Extrême-Nord | L'Est | L'Adamaoua
+? Quelle épice donne sa couleur jaune au curry ? | Le curcuma | Le paprika | La cannelle | Le cumin
+? Combien de grammes y a-t-il dans un kilo ? | 1 000 | 100 | 500 | 10 000
+? Quelle viande utilise-t-on dans l'osso-buco ? | Le veau | L'agneau | Le porc | La volaille
+? Quel fromage met-on dans un tiramisu ? | Le mascarpone | La feta | Le cheddar | Le comté

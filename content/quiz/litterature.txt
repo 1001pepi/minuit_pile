@@ -1,0 +1,55 @@
+# Littérature
+
+? Qui a écrit « Une vie de boy » ? | Ferdinand Oyono | Mongo Beti | Camara Laye | Francis Bebey
+? Qui a écrit « Une si longue lettre » ? | Mariama Bâ | Aminata Sow Fall | Ken Bugul | Calixthe Beyala
+? Quel Nigérian a reçu le prix Nobel de littérature en 1986 ? | Wole Soyinka | Chinua Achebe | Ben Okri | Amos Tutuola
+? Qui a écrit « Les Impatientes », Goncourt des lycéens 2020 ? | Djaïli Amadou Amal | Léonora Miano | Calixthe Beyala | Hemley Boum
+? Quel Sénégalais a reçu le prix Goncourt en 2021 ? | Mohamed Mbougar Sarr | Felwine Sarr | David Diop | Boubacar Boris Diop
+? Quel président était aussi un grand poète de la négritude ? | Léopold Sédar Senghor | Félix Houphouët-Boigny | Modibo Keïta | Ahmadou Ahidjo
+? Qui a écrit « Le monde s'effondre » (Things Fall Apart) ? | Chinua Achebe | Wole Soyinka | Ngugi wa Thiong'o | Chimamanda Ngozi Adichie
+? Quel écrivain camerounais a signé « Ville cruelle » sous le nom d'Eza Boto ? | Mongo Beti | Ferdinand Oyono | René Philombe | Guillaume Oyônô Mbia
+? À qui doit-on l'idée qu'« en Afrique, un vieillard qui meurt est une bibliothèque qui brûle » ? | Amadou Hampâté Bâ | Cheikh Anta Diop | Birago Diop | Joseph Ki-Zerbo
+? Qui a écrit « Americanah » ? | Chimamanda Ngozi Adichie | NoViolet Bulawayo | Yaa Gyasi | Imbolo Mbue
+? Qui a écrit « L'Enfant noir » ? | Camara Laye | Ahmadou Kourouma | Seydou Badian | Bernard Dadié
+? Qui a écrit « Verre cassé » ? | Alain Mabanckou | Sony Labou Tansi | Emmanuel Dongala | In Koli Jean Bofane
+? Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ? | Aimé Césaire | Édouard Glissant | Frantz Fanon | Patrick Chamoiseau
+
+@ Qui a écrit {} ?
+« Le Vieux Nègre et la Médaille » = Ferdinand Oyono; « Mission terminée » = Mongo Beti; « Le Pauvre Christ de Bomba » = Mongo Beti; « Sous la cendre le feu » = Évelyne Mpoudi Ngolle; « Trois prétendants… un mari » = Guillaume Oyono Mbia; « Temps de chien » = Patrice Nganang; « Mont Plaisant » = Patrice Nganang; « Contours du jour qui vient » = Léonora Miano; « La Saison de l'ombre » = Léonora Miano; « C'est le soleil qui m'a brûlée » = Calixthe Beyala; « Walaande, l'art de partager un mari » = Djaïli Amadou Amal; « Voici venir les rêveurs » = Imbolo Mbue; « Les Bouts de bois de Dieu » = Ousmane Sembène; « L'Aventure ambiguë » = Cheikh Hamidou Kane; « La Grève des bàttu » = Aminata Sow Fall; « Le Ventre de l'Atlantique » = Fatou Diome; « La Plus Secrète Mémoire des hommes » = Mohamed Mbougar Sarr; « Les Soleils des indépendances » = Ahmadou Kourouma; « Allah n'est pas obligé » = Ahmadou Kourouma; « Climbié » = Bernard Dadié; « Le Pagne noir » = Bernard Dadié; « L'Hibiscus pourpre » = Chimamanda Ngozi Adichie; « Le Lion et la Perle » = Wole Soyinka; « Mémoires de porc-épic » = Alain Mabanckou; « Soundjata ou l'épopée mandingue » = Djibril Tamsir Niane; « Amkoullel, l'enfant peul » = Amadou Hampâté Bâ; « L'Étrange Destin de Wangrin » = Amadou Hampâté Bâ; « Ébène », recueil de reportages = Ryszard Kapuściński; « Pétales de sang » = Ngũgĩ wa Thiong'o; « Disgrâce » = J. M. Coetzee; « Le Pain nu » = Mohamed Choukri; « La Nuit sacrée » = Tahar Ben Jelloun; « Nedjma » = Kateb Yacine; « Le Fils du pauvre » = Mouloud Feraoun; « Ce que le jour doit à la nuit » = Yasmina Khadra; « Petit Pays » = Gaël Faye; « Notre-Dame du Nil » = Scholastique Mukasonga; « Peau noire, masques blancs » = Frantz Fanon; « Beloved » = Toni Morrison; « Racines » = Alex Haley; « Ségou » = Maryse Condé; « Terre somnambule » = Mia Couto; « Les Misérables » = Victor Hugo; « Germinal » = Émile Zola; « Le Petit Prince » = Antoine de Saint-Exupéry; « L'Étranger » = Albert Camus; « Madame Bovary » = Gustave Flaubert; « Le Comte de Monte-Cristo » = Alexandre Dumas; « Candide » = Voltaire; « Le Père Goriot » = Honoré de Balzac; « Bel-Ami » = Guy de Maupassant; « Roméo et Juliette » = William Shakespeare; « Don Quichotte » = Miguel de Cervantes; « Cent ans de solitude » = Gabriel García Márquez; « L'Alchimiste » = Paulo Coelho; « 1984 » = George Orwell; « Crime et Châtiment » = Fiodor Dostoïevski; « Guerre et Paix » = Léon Tolstoï; « Harry Potter » = J. K. Rowling; « Le Seigneur des anneaux » = J. R. R. Tolkien; « Le Crime de l'Orient-Express » = Agatha Christie; « Orgueil et Préjugés » = Jane Austen; « La Métamorphose » = Franz Kafka; « Les Fourberies de Scapin » = Molière; « Le Cid » = Pierre Corneille; « Phèdre » = Jean Racine; « Les Fleurs du mal » = Charles Baudelaire; « Le Vieil Homme et la Mer » = Ernest Hemingway
+
+@ De quel pays est originaire l'écrivain ou l'écrivaine {} ?
+Chinua Achebe = Nigeria; Ngũgĩ wa Thiong'o = Kenya; Camara Laye = Guinée; Aminata Sow Fall = Sénégal; Ahmadou Kourouma = Côte d'Ivoire; Amadou Hampâté Bâ = Mali; Alain Mabanckou = Congo-Brazzaville; Djaïli Amadou Amal = Cameroun; Mia Couto = Mozambique; Pepetela = Angola; Ayi Kwei Armah = Ghana; Naguib Mahfouz = Égypte; Assia Djebar = Algérie; Tahar Ben Jelloun = Maroc; Nadine Gordimer = Afrique du Sud; Tsitsi Dangarembga = Zimbabwe; Abdulrazak Gurnah, né à Zanzibar = Tanzanie; Abdourahman Waberi = Djibouti; Nuruddin Farah = Somalie; Kossi Efoui = Togo; Florent Couao-Zotti = Bénin; Sami Tchak = Togo; Scholastique Mukasonga = Rwanda; Gabriel García Márquez = Colombie; Pablo Neruda = Chili; Haruki Murakami = Japon; Mario Vargas Llosa = Pérou; Jorge Luis Borges = Argentine; Rabindranath Tagore = Inde; James Joyce = Irlande; Dany Laferrière = Haïti; Umberto Eco = Italie; Paulo Coelho = Brésil; Margaret Atwood = Canada; Khalil Gibran = Liban; Orhan Pamuk = Turquie; Fernando Pessoa = Portugal; Milan Kundera, à sa naissance = Tchécoslovaquie; Henrik Ibsen = Norvège; Hans Christian Andersen = Danemark; Emmanuel Dongala = Congo-Brazzaville; Leïla Slimani = Maroc; Sony Labou Tansi = Congo-Brazzaville; Seydou Badian = Mali
+
+@ Dans quelle œuvre trouve-t-on le personnage {} ?
+de Toundi = Une vie de boy; de Meka, décoré par les Blancs = Le Vieux Nègre et la Médaille; d'Okonkwo = Le monde s'effondre; de Samba Diallo = L'Aventure ambiguë; de Ramatoulaye = Une si longue lettre; de Fama Doumbouya = Les Soleils des indépendances; de Birahima, l'enfant-soldat = Allah n'est pas obligé; de Juliette, mariée de force par sa famille = Trois prétendants… un mari; de Jean Valjean = Les Misérables; de Meursault = L'Étranger; de Quasimodo = Notre-Dame de Paris; d'Edmond Dantès = Le Comte de Monte-Cristo; de D'Artagnan = Les Trois Mousquetaires; d'Emma Rouault = Madame Bovary; d'Étienne Lantier dans la mine = Germinal; d'Harpagon = L'Avare; de Raskolnikov = Crime et Châtiment; du capitaine Nemo = Vingt mille lieues sous les mers; de Phileas Fogg = Le Tour du monde en quatre-vingts jours; de Big Brother = 1984; de Rodrigue et Chimène = Le Cid; de Sancho Panza = Don Quichotte; du capitaine Achab = Moby Dick; d'Ifemelu = Americanah; de Dr Watson = Les aventures de Sherlock Holmes; de Frodon = Le Seigneur des anneaux; d'Ophélie = Hamlet; d'Iago = Othello
+
+@ Quel écrivain ou quelle écrivaine a reçu le prix Nobel de littérature en {} ?
+1988 = Naguib Mahfouz; 1991 = Nadine Gordimer; 1993 = Toni Morrison; 2003 = J. M. Coetzee; 2021 = Abdulrazak Gurnah; 2022 = Annie Ernaux; 1957 = Albert Camus; 1982 = Gabriel García Márquez; 2016 = Bob Dylan; 2014 = Patrick Modiano; 2024 = Han Kang; 1954 = Ernest Hemingway; 2008 = J. M. G. Le Clézio
+
+@ Dans quel genre classe-t-on surtout {} ?
+« Trois prétendants… un mari » = Théâtre; « Le Lion et la Perle » = Théâtre; « Une saison au Congo » = Théâtre; « Chants d'ombre » de Senghor = Poésie; « Coups de pilon » de David Diop = Poésie; « Les Contes d'Amadou Koumba » = Conte; « Le Pagne noir » = Conte; « Une vie de boy » = Roman; « Discours sur le colonialisme » = Essai; « Les Damnés de la terre » = Essai; « Persepolis » = Bande dessinée; « Aya de Yopougon » = Bande dessinée; « Un long chemin vers la liberté » de Mandela = Autobiographie; « Critique de la raison nègre » = Essai; « Verre cassé » = Roman; « Le Cid » = Théâtre; « Les Fleurs du mal » = Poésie
+
+? Quel mouvement littéraire ont fondé Senghor, Césaire et Damas ? | La négritude | Le surréalisme | Le romantisme | Le Parnasse
+? Quel est le vrai nom de Mongo Beti ? | Alexandre Biyidi Awala | Ferdinand Oyono | Eza Tsala | René Philombe
+? Quelle librairie Mongo Beti a-t-il ouverte à Yaoundé ? | La Librairie des Peuples noirs | Présence africaine | Peuples et cultures | La Librairie du Savoir
+? Quel prix Djaïli Amadou Amal a-t-elle reçu en 2020 ? | Le Goncourt des lycéens | Le Goncourt | Le Femina | Le Nobel
+? Quel prix Léonora Miano a-t-elle reçu en 2013 ? | Le Femina | Le Goncourt | Le Booker | Le Renaudot
+? Combien de vers compte un sonnet ? | 14 | 10 | 12 | 16
+? Combien de syllabes compte un alexandrin ? | 12 | 8 | 10 | 14
+? Quelle forme poétique japonaise compte 5, 7 et 5 syllabes ? | Le haïku | Le sonnet | Le tanka | La ballade
+? Quelle figure de style exagère volontairement ? | L'hyperbole | La litote | L'euphémisme | L'ellipse
+? Quelle figure de style compare sans mot de comparaison ? | La métaphore | L'anaphore | L'oxymore | La litote
+? « Un silence assourdissant » est… | Un oxymore | Une anaphore | Un pléonasme | Une litote
+? Quel poète sénégalais a écrit « Souffles » et « Les morts ne sont pas morts » ? | Birago Diop | David Diop | Cheikh Hamidou Kane | Boubacar Boris Diop
+
+? Qui a écrit « Les Contes d'Amadou Koumba » ? | Birago Diop | Bernard Dadié | Camara Laye | Sembène Ousmane
+? Quel Congolais a écrit « La Vie et demie » ? | Sony Labou Tansi | Tchicaya U Tam'si | Henri Lopes | Alain Mabanckou
+? Quel auteur congolais a écrit « Le Pleurer-Rire » ? | Henri Lopes | Sony Labou Tansi | Emmanuel Dongala | V. Y. Mudimbe
+? Quel poète et président a écrit « Femme noire » ? | Léopold Sédar Senghor | Agostinho Neto | Aimé Césaire | Birago Diop
+? Quel animal rusé triomphe souvent dans les contes d'Afrique centrale et de l'Ouest ? | Le lièvre (ou la tortue) | Le loup | L'ours | Le renard polaire
+? Quel roman valut à René Maran le Goncourt 1921 ? | Batouala | Karim | Force-Bonté | Doguicimi
+? Qui a écrit « Vol de nuit » ? | Antoine de Saint-Exupéry | André Malraux | Albert Camus | Jules Verne
+? Qui a écrit « Vingt mille lieues sous les mers » ? | Jules Verne | Alexandre Dumas | Victor Hugo | Hergé
+? Qui a écrit « Le Petit Chaperon rouge » dans sa version française de 1697 ? | Charles Perrault | Jean de La Fontaine | Les frères Grimm | Molière
+? Qui a écrit la fable « Le Corbeau et le Renard » en français ? | Jean de La Fontaine | Charles Perrault | Voltaire | Racine
+? Qui a créé Hercule Poirot ? | Agatha Christie | Arthur Conan Doyle | Georges Simenon | Maurice Leblanc

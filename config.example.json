@@ -1,0 +1,3 @@
+{
+  "wifi": { "ssid": "NomDuWifi", "password": "motdepasse", "security": "WPA" }
+}

@@ -1,0 +1,67 @@
+# Musique
+
+? Quel Camerounais a composé « Soul Makossa » ? | Manu Dibango | Richard Bona | Petit-Pays | Francis Bebey
+? De quel instrument Richard Bona est-il un virtuose ? | La basse | Le saxophone | Le piano | La batterie
+? À quel groupe ethnique le bikutsi est-il traditionnellement associé ? | Les Beti | Les Bamiléké | Les Peuls | Les Bamoun
+? Quel genre musical Fela Kuti a-t-il créé ? | L'afrobeat | Le highlife | Le mbalax | Le soukous
+? Quel groupe ivoirien a chanté « Premier Gaou » ? | Magic System | Kiff No Beat | Espoir 2000 | Les Garagistes
+? De quel pays était originaire Miriam Makeba, interprète de « Pata Pata » ? | L'Afrique du Sud | Le Zimbabwe | La Guinée | Le Kenya
+? De quel pays vient l'amapiano ? | L'Afrique du Sud | Le Nigeria | Le Ghana | L'Angola
+? Quel Camerounais a fait danser le continent avec « Coller la petite » ? | Franko | Stanley Enow | Locko | Tenor
+? Quel genre sénégalais Youssou N'Dour a-t-il popularisé ? | Le mbalax | Le zouglou | Le makossa | Le ndombolo
+? Combien de cordes compte généralement une kora ? | 21 | 6 | 12 | 32
+? De quel pays venait Cesária Évora ? | Le Cap-Vert | L'Angola | Le Mozambique | Sao Tomé-et-Principe
+? De quel pays vient Burna Boy ? | Le Nigeria | Le Ghana | La Jamaïque | Le Kenya
+? De quel pays vient Angélique Kidjo ? | Le Bénin | Le Togo | Le Mali | La Côte d'Ivoire
+? Quel Congolais était surnommé « le roi de la rumba » et incarnait la Sape ? | Papa Wemba | Koffi Olomidé | Fally Ipupa | Werrason
+
+@ De quel pays vient {} ?
+Fally Ipupa = RD Congo; Koffi Olomidé = RD Congo; Papa Wemba = RD Congo; Wizkid = Nigeria; Davido = Nigeria; Tiwa Savage = Nigeria; Rema = Nigeria; Manu Dibango = Cameroun; Locko = Cameroun; Tenor = Cameroun; Richard Bona = Cameroun; Magic System = Côte d'Ivoire; Alpha Blondy = Côte d'Ivoire; Tiken Jah Fakoly = Côte d'Ivoire; DJ Arafat = Côte d'Ivoire; Youssou N'Dour = Sénégal; Ismaël Lô = Sénégal; Baaba Maal = Sénégal; Salif Keïta = Mali; Oumou Sangaré = Mali; Ali Farka Touré = Mali; Tyla = Afrique du Sud; Black Coffee = Afrique du Sud; Johnny Clegg, le « Zoulou blanc » = Afrique du Sud; Diamond Platnumz = Tanzanie; Oum Kalthoum = Égypte; Cheb Khaled = Algérie; Mory Kanté = Guinée; Sona Jobarteh, joueuse de kora = Gambie; Thomas Mapfumo = Zimbabwe; Bonga Kuenda = Angola; Sarkodie = Ghana; King Promise = Ghana; Pierre Akendengué = Gabon; Mulatu Astatke = Éthiopie; Toofan = Togo; Eddy Kenzo = Ouganda; Bob Marley = Jamaïque; Rihanna = Barbade; Shakira = Colombie; ABBA = Suède; Céline Dion = Canada; Stromae = Belgique; Björk = Islande; U2 = Irlande; BTS = Corée du Sud; Bad Bunny = Porto Rico; AC/DC = Australie; Celia Cruz = Cuba
+
+@ Qui chante {} ?
+« Jerusalema », avec Nomcebo = Master KG; « Calm Down » = Rema; « Essence », avec Tems = Wizkid; « Last Last » = Burna Boy; « Fall » et « Unavailable » = Davido; « Love Nwantiti » = CKay; « Water » = Tyla; « Yéké Yéké » = Mory Kanté; « Pata Pata » = Miriam Makeba; « Sweet Mother » = Prince Nico Mbarga; « Zangalewa » = Golden Sounds; « Aïcha » en 1996 = Khaled; « 7 Seconds » avec Neneh Cherry = Youssou N'Dour; « Agolo » = Angélique Kidjo; « Hein père » = Stanley Enow; « Brigadier Sabari » = Alpha Blondy; « Sodade » = Cesária Évora; « Johnny » en 2013 = Yemi Alade; « African Queen » = 2Baba (2Face Idibia); « Oliver Twist » = D'banj; « Billie Jean » = Michael Jackson; « Halo » = Beyoncé; « Hello » en 2015 = Adele; « Shape of You » = Ed Sheeran; « Blinding Lights » = The Weeknd; « Umbrella » avec Jay-Z = Rihanna; « Happy » en 2013 = Pharrell Williams; « Despacito » avec Daddy Yankee = Luis Fonsi; « No Woman, No Cry » = Bob Marley; « Papaoutai » = Stromae; « Hips Don't Lie » avec Wyclef Jean = Shakira; « My Heart Will Go On » = Céline Dion; « La Vie en rose » = Édith Piaf; « Imagine » = John Lennon; « Bohemian Rhapsody » = Queen; « Djadja » = Aya Nakamura; « Sapés comme jamais » avec Niska = Maître Gims; « Purple Rain » = Prince; « Superstition » = Stevie Wonder; « Respect » en 1967 = Aretha Franklin; « I Will Always Love You » dans « Bodyguard » = Whitney Houston
+
+@ De quel pays ce genre musical est-il originaire : {} ?
+le makossa = Cameroun; le bikutsi = Cameroun; le bend-skin = Cameroun; le coupé-décalé = Côte d'Ivoire; le zouglou = Côte d'Ivoire; le mbalax = Sénégal; l'amapiano = Afrique du Sud; le kwaito = Afrique du Sud; le fuji = Nigeria; le jùjú = Nigeria; la morna = Cap-Vert; le funaná = Cap-Vert; le raï = Algérie; la musique gnawa = Maroc; le benga = Kenya; le bongo flava = Tanzanie; la kizomba = Angola; le kuduro = Angola; l'éthio-jazz = Éthiopie; le malouf tunisois = Tunisie; le reggae = Jamaïque; la samba = Brésil; la bossa nova = Brésil; le tango = Argentine; le flamenco = Espagne; le fado = Portugal; la K-pop = Corée du Sud; le mariachi = Mexique; le merengue = République dominicaine; la cumbia = Colombie; le kompa = Haïti; la marrabenta = Mozambique; le salegy = Madagascar; le chimurenga = Zimbabwe
+
+@ À quelle famille d'instruments appartient {} ?
+la kora = Cordes; le balafon = Percussions; le djembé = Percussions; le violon = Cordes; la trompette = Cuivres; le trombone = Cuivres; la clarinette = Bois; le saxophone = Bois; le hautbois = Bois; la harpe = Cordes; le tuba = Cuivres; le xylophone = Percussions; le mvet = Cordes; la flûte traversière = Bois; les maracas = Percussions; le ngoni = Cordes; le oud = Cordes; le basson = Bois; le cor d'harmonie = Cuivres; les timbales = Percussions
+
+@ Quel instrument associe-t-on à {} ?
+Manu Dibango = Le saxophone; Toumani Diabaté = La kora; Jimi Hendrix = La guitare; Miles Davis = La trompette; Tony Allen = La batterie; Frédéric Chopin = Le piano; Niccolò Paganini = Le violon; Yo-Yo Ma = Le violoncelle; Mory Kanté = La kora; Louis Armstrong = La trompette; John Coltrane = Le saxophone; Carlos Santana = La guitare; Mamady Keïta = Le djembé; Stevie Wonder, en plus des claviers = L'harmonica; Étienne Mbappé = La basse; Franco Luambo = La guitare; Lang Lang = Le piano
+
+? Quel artiste nigérian est le père de l'afrobeat ? | Fela Kuti | King Sunny Adé | Ebo Taylor | Tony Allen
+? Quel groupe camerounais au crâne rasé et au corps peint a révolutionné le bikutsi ? | Les Têtes brûlées | Les Vétérans | Golden Sounds | X-Maleya
+? Quel guitariste des Têtes brûlées était surnommé « Zanzibar » ? | Épeme Théodore | Jean-Marie Ahanda | Vincent Nguini | Francis Bebey
+? Quelle chanteuse camerounaise a chanté « Coucou » et « Elle n'a pas vu » ? | Charlotte Dipanda | Lady Ponce | Coco Argentée | Daphné
+? Quel surnom portait Lapiro, célèbre chanteur engagé ? | Lapiro de Mbanga | Lapiro de Douala | Lapiro de Bali | Lapiro de Kumba
+? Quel titre de Shakira pour le Mondial 2010 s'inspire de « Zangalewa » ? | Waka Waka | Hips Don't Lie | La La La | Loca
+? Quel artiste a attaqué Michael Jackson en justice pour « Mama-ko mama-sa » ? | Manu Dibango | Fela Kuti | Hugh Masekela | Salif Keïta
+? Combien de cordes compte une guitare classique ? | 6 | 4 | 5 | 8
+? Combien de touches compte un piano standard ? | 88 | 76 | 92 | 100
+? Combien de cordes compte un violon ? | 4 | 5 | 6 | 3
+? Quel surnom porte Papa Wemba ? | Le roi de la rumba rock | Le Grand Mopao | L'Aigle | Le Seigneur Rochereau
+? Quel musicien congolais dirigeait le TP OK Jazz ? | Franco Luambo | Papa Wemba | Zaïko | Werrason
+? Quel surnom porte Miriam Makeba ? | Mama Africa | La diva aux pieds nus | La lionne de Dakar | La reine du zouk
+? Quel surnom portait Cesária Évora ? | La diva aux pieds nus | Mama Africa | La tigresse | La rose noire
+? Que signifie le sigle « DJ » ? | Disc jockey | Digital jam | Dance judge | Double jack
+? Quel duo de jumeaux nigérians chante « Personally » et « Do Me » ? | P-Square | Bracket | Toofan | VIP
+
+? Quelle chanteuse béninoise a remporté plusieurs Grammy Awards ? | Angélique Kidjo | Oumou Sangaré | Rokia Traoré | Tiwa Savage
+? Combien de lignes compte une portée musicale ? | 5 | 4 | 6 | 7
+? Quel chanteur est surnommé le « roi du mbalax » ? | Youssou N'Dour | Salif Keïta | Alpha Blondy | Koffi Olomidé
+? Comment appelle-t-on un ensemble de quatre musiciens ? | Un quatuor | Un trio | Un quintette | Un sextuor
+
+? Quelle chanteuse camerounaise a chanté « Calée » ? | Daphné | Charlotte Dipanda | Mimie | Blanche Bailly
+? Quel artiste nigérian chante « Rush » ? | Ayra Starr | Rema | Davido | Asake
+? Quel est le surnom de Michael Jackson ? | Le roi de la pop | Le roi du rock | Le roi du reggae | Le roi du blues
+? Qui était surnommé le « King » du rock'n'roll ? | Elvis Presley | Chuck Berry | Little Richard | Ray Charles
+? Combien de notes différentes compte la gamme majeure, sans répéter la première ? | 7 | 5 | 8 | 12
+? Que signifie « a cappella » ? | Sans instrument | Très fort | En duo | En plein air
+? Quelle clé utilise-t-on le plus souvent pour noter les aigus ? | La clé de sol | La clé de fa | La clé d'ut | La clé de la
+? Quel mot italien indique de jouer doucement ? | Piano | Forte | Allegro | Presto
+? Quel musicien sud-africain jouait de la trompette sur « Grazing in the Grass » ? | Hugh Masekela | Abdullah Ibrahim | Lucky Dube | Johnny Clegg
+? Quel chanteur sud-africain de reggae a chanté « Prisoner » ? | Lucky Dube | Alpha Blondy | Tiken Jah Fakoly | Black Coffee
+? Quel guitariste et auteur de contes camerounais a chanté « Agatha » ? | Francis Bebey | Eboa Lotin | Anne-Marie Nzié | André-Marie Tala
+? Quelle Camerounaise était surnommée « la maman du bikutsi » et « la voix d'or » ? | Anne-Marie Nzié | Bebe Manga | Charlotte Mbango | Grace Decca
+? Quelle chanteuse camerounaise a popularisé « Amio » ? | Bebe Manga | Anne-Marie Nzié | Lady Ponce | Sally Nyolo

@@ -1,0 +1,56 @@
+# Football
+
+? Quel pays a gagné le plus de CAN masculines ? | L'Égypte | Le Cameroun | Le Ghana | Le Nigeria
+? Combien de CAN masculines le Cameroun a-t-il remportées ? | 5 | 3 | 4 | 7
+? Quel champion du monde en titre le Cameroun a-t-il battu en ouverture du Mondial 1990 ? | L'Argentine | L'Italie | L'Allemagne | Le Brésil
+? À quel âge Roger Milla a-t-il marqué à la Coupe du monde 1994 ? | 42 ans | 38 ans | 40 ans | 44 ans
+? Dans quelle ville le Cameroun a-t-il remporté l'or olympique en football ? | Sydney | Athènes | Atlanta | Pékin
+? Quel Africain a remporté le Ballon d'or en 1995 ? | George Weah | Abedi Pelé | Samuel Eto'o | Rabah Madjer
+? Qui a terminé meilleur buteur de la CAN jouée au Cameroun, avec 8 buts ? | Vincent Aboubakar | Karl Toko Ekambi | Sadio Mané | Mohamed Salah
+? Quelle équipe a remporté la CAN jouée au Cameroun en 2022 ? | Le Sénégal | L'Égypte | Le Cameroun | Le Burkina Faso
+? Quelle équipe a gagné la CAN 2023 à domicile ? | La Côte d'Ivoire | Le Nigeria | Le Maroc | Le Ghana
+? Quelle est la première sélection africaine à avoir atteint une demi-finale de Coupe du monde ? | Le Maroc | Le Cameroun | Le Sénégal | Le Ghana
+? Quel est le surnom de l'équipe du Nigeria ? | Les Super Eagles | Les Black Stars | Les Éléphants | Les Étalons
+? Avec quel club Samuel Eto'o a-t-il gagné la Ligue des champions en 2010 ? | L'Inter Milan | Le FC Barcelone | Chelsea | Le Real Madrid
+? Quel pays a accueilli la première Coupe du monde organisée en Afrique ? | L'Afrique du Sud | Le Maroc | L'Égypte | Le Nigeria
+
+@ Quel pays a remporté la CAN {} ?
+1957 = Égypte; 1962 = Éthiopie; 1963 = Ghana; 1968 = RD Congo; 1970 = Soudan; 1972 = Congo-Brazzaville; 1974 = RD Congo; 1976 = Maroc; 1980 = Nigeria; 1982 = Ghana; 1984 = Cameroun; 1988 = Cameroun; 1990 = Algérie; 1992 = Côte d'Ivoire; 1994 = Nigeria; 1996 = Afrique du Sud; 1998 = Égypte; 2000 = Cameroun; 2002 = Cameroun; 2004 = Tunisie; 2006 = Égypte; 2010 = Égypte; 2012 = Zambie; 2013 = Nigeria; 2015 = Côte d'Ivoire; 2017 = Cameroun; 2019 = Algérie; 2023, jouée en 2024 = Côte d'Ivoire
+
+@ Quel pays a accueilli la CAN {} ?
+1957 = Soudan; 1965 = Tunisie; 1972 = Cameroun; 1978 = Ghana; 1980 = Nigeria; 1982 = Libye; 1984 = Côte d'Ivoire; 1986 = Égypte; 1988 = Maroc; 1990 = Algérie; 1992 = Sénégal; 1996 = Afrique du Sud; 1998 = Burkina Faso; 2002 = Mali; 2004 = Tunisie; 2006 = Égypte; 2008 = Ghana; 2010 = Angola; 2013 = Afrique du Sud; 2015 = Guinée équatoriale; 2017 = Gabon; 2019 = Égypte; 2021, jouée en 2022 = Cameroun
+
+@ Quel est le surnom de l'équipe nationale masculine {} ?
+du Sénégal = Les Lions de la Teranga; du Maroc = Les Lions de l'Atlas; du Ghana = Les Black Stars; de la Côte d'Ivoire = Les Éléphants; de l'Algérie = Les Fennecs; de l'Égypte = Les Pharaons; de la Tunisie = Les Aigles de Carthage; du Mali = Les Aigles; du Burkina Faso = Les Étalons; de la RD Congo = Les Léopards; du Congo-Brazzaville = Les Diables rouges; du Gabon = Les Panthères; de la Guinée = Le Syli national; du Bénin = Les Guépards; du Togo = Les Éperviers; de l'Afrique du Sud = Les Bafana Bafana; de la Zambie = Les Chipolopolo; de l'Angola = Les Palancas Negras; du Cap-Vert = Les Requins bleus; du Zimbabwe = Les Warriors; du Kenya = Les Harambee Stars; de l'Ouganda = Les Cranes; de la Tanzanie = Les Taifa Stars; de la Mauritanie = Les Mourabitounes; des Comores = Les Cœlacanthes; de la Gambie = Les Scorpions; de la Guinée équatoriale = Le Nzalang Nacional; du Mozambique = Les Mambas; de Madagascar = Les Barea; de la Centrafrique = Les Fauves; du Tchad = Les Sao; du Niger = Les Menas
+
+@ Quelle sélection nationale associe-t-on à {} ?
+Didier Drogba = Côte d'Ivoire; George Weah = Liberia; Jay-Jay Okocha = Nigeria; Abedi Pelé = Ghana; Roger Milla = Cameroun; Emmanuel Adebayor = Togo; El-Hadji Diouf = Sénégal; Frédéric Kanouté = Mali; Riyad Mahrez = Algérie; Mohamed Salah = Égypte; Pierre-Emerick Aubameyang = Gabon; Naby Keïta = Guinée; Achraf Hakimi = Maroc; Victor Osimhen = Nigeria; Christopher Katongo = Zambie; Benni McCarthy = Afrique du Sud; Yaya Touré = Côte d'Ivoire; Michael Essien = Ghana; Seydou Keita = Mali; Rabah Madjer = Algérie; Noureddine Naybet = Maroc; Jonathan Pitroipa = Burkina Faso; Shabani Nonda = RD Congo; Thomas Nkono = Cameroun; Wahbi Khazri = Tunisie; Flávio Amado = Angola; Henrikh Mkhitaryan = Arménie; Luka Modrić = Croatie; Zlatan Ibrahimović = Suède; Robert Lewandowski = Pologne; Kevin De Bruyne = Belgique; Ryan Giggs = Pays de Galles; Andriy Chevtchenko = Ukraine; Pavel Nedvěd = République tchèque; Luis Suárez, l'attaquant passé par Barcelone = Uruguay; James Rodríguez = Colombie; Keylor Navas = Costa Rica; Son Heung-min = Corée du Sud; Hidetoshi Nakata = Japon; Iván Zamorano = Chili; Denis Bouanga = Gabon; Serhou Guirassy = Guinée; Mohammed Kudus = Ghana; Steve Mounié = Bénin; Marc Vivien Foé = Cameroun
+
+@ Dans quel pays joue le club {} ?
+Al Ahly, le plus titré d'Afrique = Égypte; Wydad Athletic Club = Maroc; Espérance de Tunis = Tunisie; Tout Puissant Mazembe = RD Congo; Mamelodi Sundowns = Afrique du Sud; Asante Kotoko = Ghana; ASEC Mimosas = Côte d'Ivoire; Coton Sport = Cameroun; JS Kabylie = Algérie; Enyimba = Nigeria; Horoya = Guinée; Djoliba = Mali; Simba SC = Tanzanie; Gor Mahia = Kenya; Petro de Luanda = Angola; Al Hilal d'Omdurman = Soudan; Casa Sports = Sénégal; AS Mangasport = Gabon; Ajax = Pays-Bas; Benfica = Portugal; Celtic = Écosse; Galatasaray = Turquie; Boca Juniors = Argentine; Flamengo = Brésil; Olympiakos = Grèce; Dinamo Zagreb = Croatie; Anderlecht = Belgique; Al-Nassr = Arabie saoudite; Peñarol = Uruguay; Borussia Dortmund = Allemagne; Inter Miami = États-Unis; RB Salzbourg = Autriche
+
+@ Quel pays a gagné la Coupe du monde masculine {} ?
+1930 = Uruguay; 1934 = Italie; 1954 = Allemagne; 1958 = Brésil; 1966 = Angleterre; 1970 = Brésil; 1978 = Argentine; 1982 = Italie; 1986 = Argentine; 1990 = Allemagne; 1994 = Brésil; 1998 = France; 2002 = Brésil; 2006 = Italie; 2010 = Espagne; 2014 = Allemagne; 2018 = France; 2022 = Argentine
+
+@ Quel pays a organisé la Coupe du monde masculine {} ?
+1950 = Brésil; 1958 = Suède; 1962 = Chili; 1966 = Angleterre; 1970 = Mexique; 1974 = Allemagne; 1978 = Argentine; 1982 = Espagne; 1990 = Italie; 1994 = États-Unis; 1998 = France; 2006 = Allemagne; 2010 = Afrique du Sud; 2018 = Russie; 2022 = Qatar
+
+@ Dans quelle ville se trouve le stade {} ?
+Ahmadou-Ahidjo = Yaoundé; de Japoma = Douala; Roumdé Adjia = Garoua; de Kouekong = Bafoussam; Mohammed-V = Casablanca; des Martyrs = Kinshasa; Léopold-Sédar-Senghor = Dakar; Félix-Houphouët-Boigny = Abidjan; Soccer City = Johannesburg; Borg El Arab = Alexandrie; Camp Nou = Barcelone; Santiago-Bernabéu = Madrid; San Siro = Milan; Old Trafford = Manchester; Anfield = Liverpool; Vélodrome = Marseille; Maracanã = Rio de Janeiro; La Bombonera = Buenos Aires; Allianz Arena = Munich; Emirates Stadium = Londres; Signal Iduna Park = Dortmund
+
+? Combien de fois Samuel Eto'o a-t-il été élu joueur africain de l'année ? | 4 | 2 | 3 | 6
+? Quel est le premier pays africain à avoir joué un quart de finale de Coupe du monde ? | Le Cameroun | Le Sénégal | Le Maroc | Le Nigeria
+? Contre quel pays le Cameroun a-t-il ouvert et gagné le Mondial 1990 ? | L'Argentine | L'Angleterre | L'Italie | La Roumanie
+? Qui a marqué le but de la victoire du Cameroun contre l'Argentine en 1990 ? | François Omam-Biyik | Roger Milla | Cyrille Makanaky | Emmanuel Kundé
+? Quel âge avait Roger Milla lors de son but au Mondial 1994 ? | 42 ans | 38 ans | 40 ans | 45 ans
+? Quelle médaille le Cameroun a-t-il remportée en football aux JO de Sydney 2000 ? | L'or | L'argent | Le bronze | Aucune
+? Quel pays le Cameroun a-t-il battu en finale des JO 2000 ? | L'Espagne | Le Brésil | Le Chili | L'Italie
+? Quel pays le Cameroun a-t-il battu en finale de la CAN 2017 ? | L'Égypte | Le Ghana | Le Sénégal | Le Burkina Faso
+? Quel attaquant camerounais a inscrit le but vainqueur de la finale de la CAN 2017 ? | Vincent Aboubakar | Nicolas Nkoulou | Christian Bassogog | Benjamin Moukandjo
+? Quel gardien camerounais a joué pour l'Ajax, l'Inter Milan et Manchester United ? | André Onana | Carlos Kameni | Joseph-Antoine Bell | Fabrice Ondoa
+? Combien de joueurs une équipe aligne-t-elle au coup d'envoi ? | 11 | 9 | 10 | 12
+? À quelle distance du but le penalty est-il tiré ? | 11 mètres | 9 mètres | 10 mètres | 16 mètres
+? Combien de temps dure une prolongation complète ? | 30 minutes | 15 minutes | 20 minutes | 40 minutes
+? Quel joueur a remporté trois Coupes du monde ? | Pelé | Maradona | Ronaldo | Beckenbauer
+? Que signifie le sigle CAF ? | Confédération africaine de football | Coupe africaine de football | Comité africain des fédérations | Centre africain de formation
+? Dans quel pays se trouve le siège de la CAF ? | L'Égypte | Le Cameroun | Le Maroc | L'Éthiopie

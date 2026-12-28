@@ -1,0 +1,273 @@
+# Morceaux du blind test : style | artiste | titre | identifiant YouTube | début de l'extrait en secondes
+# Styles : Cameroun (actuel), Rétro (makossa et anciennes), Afrique, Pop, Films, Animés, Monde. Plusieurs titres acceptés : les séparer par « / » avec une espace de chaque côté.
+# L'identifiant est la fin du lien : youtube.com/watch?v=IDENTIFIANT. Si le refrain arrive ailleurs, change le nombre de secondes.
+# Générique de film, de série ou d'animé : mettre « - » comme artiste et le nom de l'œuvre comme titre.
+
+Cameroun | Charlotte Dipanda | Elle n'a pas vu | cqsPCi2gIzw | 68
+Cameroun | Daphné | Calée | cA98htoeEgA | 73
+Cameroun | Daphné | Jusqu'à la gare | fgp75IsHAg4 | 73
+Cameroun | Locko | Je serai là | xVWT8SInlSE | 71
+Cameroun | Locko | Supporter | Q8KMzgDRNV8 | 67
+Cameroun | Mr Leo | Jamais Jamais | zTrXHFz4DS4 | 75
+Cameroun | Mr Leo | Je suis à toi | LGLWbLTmBeI | 66
+Cameroun | Stanley Enow | Hein Père | Rcc2dAkaOcY | 68
+Cameroun | Franko | Coller la petite | LndrLOLJgrs | 71
+Cameroun | Maahlox | Ça sort comme ça sort | 7lVamtl-FUQ | 80
+Cameroun | Tenor | Kaba Ngondo | WjueyT8D5Nk | 61
+Cameroun | Tenor | Do Le Dab | o1AV068nAEo | 72
+Cameroun | X-Maleya | Yelele | H001PJek4Pc | 70
+Cameroun | X-Maleya | Tchokolo | lSnADPjskOY | 72
+Cameroun | Lady Ponce | Le ventre | jOKGl2wnnF0 | 116
+Cameroun | Coco Argentée | Dans la tanière | ko-iZTWua7s | 111
+Cameroun | Mani Bella | Pala pala | ekAfVjQTQf0 | 100
+Cameroun | K-Tino | Ascenseur | mpXj6ZdYcXU | 134
+Cameroun | Longuè Longuè | Ayo Africa | Y14ZHU6PJTU | 129
+Cameroun | Richard Bona | O Sen Sen Sen | xElr94rCT9Y | 66
+Cameroun | Blanche Bailly | Mimbayeur | H1lBkyLASX0 | 71
+Cameroun | Blanche Bailly | Bonbon | J-ORW55NSEc | 64
+Cameroun | Salatiel | Fap Kolo | M9ogRBw3Ko8 | 74
+Cameroun | Ko-C | Bollo C'est Bollo | zhM4g3uR-mc | 71
+Cameroun | Happy D'Efoulan | Showbizz | Dfo5W7XaCwU | 90
+Cameroun | Krys M | Ma moitié | RYwymKwz4TA | 63
+Cameroun | Libianca | People | rJWdfDPZ9Ck | 59
+Cameroun | Mimie | Je m'en fous | E9hBm8LeaA8 | 57
+
+Rétro | Manu Dibango | Soul Makossa | PblSmVR7hCk | 80
+Rétro | Petit Pays | Class M | y_1Fkt13GV8 | 114
+Rétro | Petit Pays | Muto | VnilT4EViuU | 133
+Rétro | Lapiro de Mbanga | Mimba We | eEcfp0PgDFs | 128
+Rétro | Golden Sounds | Zangalewa | YEVtv2VqUqc | 90
+Rétro | Bebe Manga | Amio | -G_f_IQeru8 | 129
+Rétro | Ben Decca | Osi Dimbea | Tqz5M2gu3WE | 78
+Rétro | Dina Bell | Yoma Yoma | 8unlIoeeFvU | 78
+Rétro | Les Têtes Brûlées | Essingan | PFD0iFRPLAs | 104
+Rétro | André-Marie Tala | Hot Koki | 1oC3bcDSLd4 | 96
+Rétro | Eboa Lotin | Matumba Matumba / Munyengue Mwa Ngando | E3yFTvXzE-o | 60
+Rétro | Eboa Lotin | Besombe | Hl16ip4BNhA | 56
+Rétro | Eboa Lotin | Elimba Dikalo | vkWWOBNQO94 | 66
+Rétro | Ekambi Brillant | Elongi | Qi1jbY95iFE | 78
+Rétro | Ekambi Brillant | Aboki | X538L_tv6Mc | 85
+Rétro | Toto Guillaume | Françoise | S8ShKO9LoOc | 92
+Rétro | Moni Bilé | O si tapa lambo lam | ouo1d-TKas4 | 153
+Rétro | Moni Bilé | Bijou | DxVrzlP4Ex0 | 131
+Rétro | Sam Fan Thomas | African Typic Collection | 0zi6-g1slDM | 119
+Rétro | Sam Fan Thomas | Si Tcha | IPPFBkDr1ZE | 114
+Rétro | Guy Lobé | Mon amie à moi | PTIEmL-QzPQ | 148
+Rétro | Guy Lobé | Coucou | ZEJuh3WAxfg | 92
+Rétro | Grace Decca | Munyengue | 33ofUr0fc-8 | 94
+Rétro | Charlotte Mbango | Konkai Makossa | -p_niY2koWw | 111
+Rétro | Black Styl | Mwassa | UNV9TQWqAuA | 131
+Rétro | Anne-Marie Nzié | Liberté | sCCwvtTkA8c | 77
+Rétro | Francis Bebey | Agatha | zqOxYChgbCA | 115
+Rétro | André-Marie Tala | Je vais à Yaoundé | 9C7SyJ5m4Sc | 95
+Rétro | Emile Kangue | Dikom lam la moto | j8fJJt0Avmg | 145
+Rétro | Henri Dikongué | C'est la vie | rxVurDroCTA | 71
+Rétro | Wes | Alane | 3gl5OEZ8j_o | 59
+Rétro | Prince Eyango | You Must Calculer | c2SjY01hBj0 | 125
+Rétro | Petit Pays | Nioxxer | z-8ua8bkJb0 | 103
+Rétro | Ben Decca | L'amour à sens unique | 7USamhce-Ro | 117
+Rétro | Douleur | N'en Bobe | krI_KcFVUqg | 110
+Rétro | Messi Martin | Zoa Mballa | PtSwFNsbDDA | 88
+Rétro | Hoïgen Ekwalla | Makossa Size | F0liBhDY4fE | 138
+Rétro | Tom Yom's | Amia | JgFEgV_TxRQ | 100
+
+Afrique | Magic System | Premier Gaou / 1er Gaou | CKUZ-ZIUiwg | 62
+Afrique | Magic System | Bouger Bouger | lNI5lyq9_1M | 54
+Afrique | DJ Arafat | Dosabado | XNm6HGlAyTI | 46
+Afrique | DJ Arafat | Enfant Béni | 5iHp_R3Wq_k | 57
+Afrique | Serge Beynaud | Kababléké | WCMUtcUhgZ4 | 74
+Afrique | Alpha Blondy | Brigadier Sabari | Q7JYvWpCMJI | 85
+Afrique | Meiway | 200% Zoblazo / Zoblazo | LoL_PSDSoh0 | 108
+Afrique | Douk Saga | Sagacité | QIyFXdzfMbA | 96
+Afrique | Fally Ipupa | Eloko Oyo | T4KNVT2w0mU | 93
+Afrique | Fally Ipupa | Original | HqtC3hxVLMo | 88
+Afrique | Koffi Olomidé | Loi | -6uZvexXxEM | 106
+Afrique | Koffi Olomidé | Selfie | Vt7Vhudvr8A | 73
+Afrique | Papa Wemba | Yolele | QemzwQ839tE | 65
+Afrique | Awilo Longomba | Coupé Bibamba | BdnZpDB0uUE | 78
+Afrique | Extra Musica | Etat Major | KTHyPdjyVdc | 133
+Afrique | Ferre Gola | Vita Imana | M4Eho6jM_3A | 125
+Afrique | Burna Boy | Last Last | 421w1j87fEM | 52
+Afrique | Burna Boy | On the Low | Ecl8Aod0Tl0 | 61
+Afrique | Wizkid | Essence | jipQpjUA_o8 | 74
+Afrique | Davido | Fall | 3Iyuym-Gci0 | 77
+Afrique | Davido | Unavailable | OSBan_sH_b8 | 57
+Afrique | Rema | Calm Down | CQLsdm1ZYAw | 66
+Afrique | CKay | Love Nwantiti | RY3B_XXmTYU | 44
+Afrique | Tekno | Pana | 8YhAFBOSk1U | 76
+Afrique | Yemi Alade | Johnny | C_XkTKoDI18 | 95
+Afrique | P-Square | Personally | ttdU19Kwce8 | 59
+Afrique | P-Square | Do Me | _3mHMWO_-mM | 84
+Afrique | Flavour | Nwa Baby | S3XwRZFJ62A | 92
+Afrique | 2Baba | African Queen | _A0fWBHu9pM | 86
+Afrique | D'banj | Oliver Twist | EUYNnVgkAag | 71
+Afrique | Ayra Starr | Rush | crtQSTYWtqE | 56
+Afrique | Asake | Lonely at the Top | bbVZo4Yw7pI | 61
+Afrique | Prince Nico Mbarga | Sweet Mother | XFqgZFdBJyU | 116
+Afrique | Tyla | Water | XoiOOiuH8iI | 66
+Afrique | Master KG | Jerusalema | fCZVL_8D048 | 77
+Afrique | Miriam Makeba | Pata Pata | JBJVVhn7iuo | 54
+Afrique | Brenda Fassie | Vulindlela | 1RvfDkzUOos | 63
+Afrique | Lucky Dube | Prisoner | P0b1Sk7_VFM | 77
+Afrique | Toofan | Teré Teré | O9P1g9q1JtM | 64
+Afrique | Toofan | Affairage | H6LXgeA0KBw | 66
+Afrique | Youssou N'Dour | 7 Seconds | wqCpjFMvz-k | 82
+Afrique | Mory Kanté | Yéké Yéké | bJNiMNUSrw8 | 72
+Afrique | Amadou et Mariam | Je pense à toi | gnvJEhRNkSw | 74
+Afrique | Angélique Kidjo | Agolo | dlgESq5FAx4 | 74
+Afrique | Cesária Évora | Sodade | ku_WZoTtT8Q | 67
+Afrique | Khaled | Aïcha | gzlHucbD76U | 78
+Afrique | Khaled | C'est la vie | 5dWeeUIZFgA | 71
+Afrique | Diamond Platnumz | Jeje | g5rFro4XdZ0 | 60
+Afrique | Oliver N'Goma | Adia | h_HYQZq9ZEY | 98
+Afrique | Oliver N'Goma | Bane | J8UdLgTinM8 | 102
+Afrique | Kizz Daniel | Buga | bLF90M96m2Q | 56
+Afrique | Himra | Freestyle Drill Ivoire | OvIWDW10GhI | 55
+
+Pop | Michael Jackson | Billie Jean | Zi_XLOBDo_Y | 89
+Pop | Michael Jackson | Beat It | oRdxUFDoQe0 | 90
+Pop | Beyoncé | Crazy in Love | ViwtNLUqkMY | 71
+Pop | Rihanna | Diamonds | lWA2pjMjpBs | 85
+Pop | Shakira | Waka Waka | pRpeEdMmmQ0 | 63
+Pop | Shakira | Hips Don't Lie | DUT5rEU6pqM | 66
+Pop | Usher | Yeah! | GxBSyx85Kp8 | 76
+Pop | Bruno Mars | Uptown Funk | OPf0YbXqDm0 | 81
+Pop | Black Eyed Peas | I Gotta Feeling | uSD4vsh1zDA | 88
+Pop | Pharrell Williams | Happy | ZbZSe6N_BXs | 72
+Pop | Luis Fonsi | Despacito | kJQP7kiw5Fk | 85
+Pop | Sean Paul | Get Busy | oPQ3o14ksaM | 80
+Pop | Chris Brown | Forever | 5sMKX22BHeE | 84
+Pop | Akon | Lonely | 6EEW-9NDM5k | 79
+Pop | Ed Sheeran | Shape of You | JGwWNGJdvx8 | 79
+Pop | The Weeknd | Blinding Lights | 4NRXx6U8ABQ | 79
+Pop | Adele | Someone Like You | hLQl3WQQoQ0 | 86
+Pop | Lady Gaga | Poker Face | bESGLojNYSo | 64
+Pop | Lady Gaga | Bad Romance | qrO4YZeyl0I | 93
+Pop | Katy Perry | Firework | QGJuMBdaqIw | 70
+Pop | Justin Bieber | Baby | kffacxfA7G4 | 66
+Pop | Justin Bieber | Sorry | fRh_vgS2dFE | 62
+Pop | Rihanna | Umbrella | CvBfHwUxHIk | 76
+Pop | Beyoncé | Halo | bnVUHWCynig | 68
+Pop | Miley Cyrus | Flowers | G7KNmW9a75Y | 61
+Pop | Dua Lipa | Levitating | TUVcZfQe-Kw | 69
+Pop | Billie Eilish | bad guy | DyDfgMOUjCI | 62
+Pop | Harry Styles | As It Was | H5v3kku4y6Q | 50
+Pop | One Direction | What Makes You Beautiful | QJO3ROT-A4E | 62
+Pop | Maroon 5 | Sugar | 09R8_2nJtjg | 91
+Pop | Coldplay | Viva La Vida | dvgZkm1xWPE | 73
+Pop | Carly Rae Jepsen | Call Me Maybe | fWNaR-rxAic | 60
+Pop | Britney Spears | Baby One More Time | C-u5WLJ9Yk4 | 71
+Pop | Backstreet Boys | I Want It That Way | 4fndeDfaWCg | 66
+Pop | Spice Girls | Wannabe | gJLIiF15wjQ | 71
+Pop | Taylor Swift | Shake It Off | nfWlot6h_JM | 73
+Pop | Ariana Grande | 7 rings | QYh6mYIJG2Y | 56
+Pop | Drake | One Dance | ki0Ocze98U8 | 52
+Pop | Ne-Yo | So Sick | IxszlJppRQI | 63
+Pop | Sia | Cheap Thrills | nYh-n7EOtMA | 79
+Pop | Kesha | TiK ToK | iP6XpLQM2Cs | 65
+Pop | OneRepublic | Counting Stars | hT_nvWreIhg | 85
+Pop | Avicii | Wake Me Up | IcrbM1l_BoI | 82
+Pop | Sean Kingston | Beautiful Girls | MrTz5xjmso4 | 79
+Pop | Timbaland | Apologize | ZSM3w1v-A_Y | 57
+
+Films | - | Titanic | 9bFHsd3o1w0 | 12
+Films | - | Harry Potter | wtHra9tFISY | 5
+Films | - | Star Wars / La Guerre des étoiles | HrIJT_4Txqw | 5
+Films | - | Pirates des Caraïbes | BuYf0taXoNw | 3
+Films | - | Le Roi Lion | V6HRvViYk8o | 0
+Films | - | James Bond / 007 | U9FzgsF2T-s | 8
+Films | - | Mission Impossible | O07WucFwdq8 | 3
+Films | - | Rocky | AxWejrVYcCg | 5
+Films | - | Rocky | btPJPFnesV4 | 20
+Films | - | Fast and Furious 7 / Fast and Furious | RgKAFK5djSk | 15
+Films | - | Game of Thrones | s7L2PVdrb_8 | 8
+Films | - | Le Parrain | WUUvgdjsIQk | 10
+Films | - | Indiana Jones | ntXJJwEk1NA | 10
+Films | - | Jurassic Park | D8zlUUrFK-M | 50
+Films | - | Avengers | XNCQZ0wxphY | 40
+Films | - | Le Seigneur des anneaux | CL_3mlOPnGI | 10
+Films | - | Interstellar | kpz8lpoLvrA | 30
+Films | - | SOS Fantômes / Ghostbusters | TaV1r341wYk | 5
+Films | - | La Reine des neiges | vzgInDxzyGU | 50
+Films | - | Le Prince de Bel-Air | d59B_7Vunck | 3
+Films | - | Prison Break | C3iSQZhIkVY | 10
+Films | - | La Casa de Papel | 4JVaRloezno | 15
+Films | - | Friends | S8PNXgLhkT0 | 5
+Films | - | Stranger Things | 2obv0DHuhu4 | 5
+Films | - | Peaky Blinders | RrxePKps87k | 10
+Films | - | Narcos | zNPXnAVyAUA | 10
+Films | - | Power | GK-FsdSMeno | 12
+Films | - | Les Simpson | Fttst9dG6Ko | 2
+Films | - | Ma famille | iT5z3CLDBcI | 5
+Films | - | Squid Game | v9NQYKv2rTg | 5
+Films | - | Retour vers le futur | e8TZbze72Bc | 10
+Films | - | Terminator | pVZ2NShfCE8 | 20
+Films | - | Intouchables | 1yIqFufb664 | 15
+Films | - | Men in Black | 9WtPQmZZyOY | 15
+Films | - | Kirikou | nMLhoKsdCR4 | 15
+Films | - | Vaiana | 0j0lMSMBZ6I | 40
+Films | - | Marimar | 97tNSPNa2nQ | 30
+Films | - | Rubi | AVHxS4spngc | 10
+Films | - | Black Panther | ju4KQT0wL0I | 30
+
+Animés | - | Naruto | nJ6A6GC_ki4 | 8
+Animés | - | Naruto Shippuden / Naruto | 2upuBiEiXDk | 3
+Animés | - | Dragon Ball Z / DBZ | qQmTdijhjD4 | 8
+Animés | - | Dragon Ball | usb0Gxh6QRo | 10
+Animés | - | Dragon Ball GT / DBGT | qfUbqI_q0Ho | 5
+Animés | - | Dragon Ball Super / DBS | ASA8NsKQywU | 5
+Animés | - | One Piece | IHhNTt3oxtY | 8
+Animés | - | Bleach | MS7qWGeOTfY | 10
+Animés | - | Death Note | D7MMMNTQ7H0 | 8
+Animés | - | L'Attaque des Titans / Attack on Titan / SNK | 8OkpRK2_gVs | 3
+Animés | - | Demon Slayer | oomE4oltFRo | 8
+Animés | - | Jujutsu Kaisen / JJK | GwaRztMaoY0 | 3
+Animés | - | My Hero Academia | 9aJVr5tTTWk | 10
+Animés | - | Fullmetal Alchemist | MLfMrBfqCu8 | 5
+Animés | - | Tokyo Ghoul | 7aMOurgDB-o | 2
+Animés | - | Hunter x Hunter | 6q3gd47tTVw | 5
+Animés | - | Fairy Tail | sCxyiE1pI0k | 10
+Animés | - | Pokémon | jVm1NbrXaXc | 5
+Animés | - | Olive et Tom / Captain Tsubasa | juQl2UbcD7w | 2
+Animés | - | Les Chevaliers du Zodiaque / Saint Seiya | 234a0963oVw | 8
+Animés | - | Nicky Larson / City Hunter | EV_aHdpj23g | 5
+Animés | - | Sailor Moon | EFSt0B5SoBw | 3
+Animés | - | Yu-Gi-Oh | puObZPagWUU | 2
+Animés | - | Digimon | 04zpN2Ckhkg | 2
+Animés | - | Beyblade | TGgUbDoPj3w | 2
+Animés | - | One Punch Man | atxYe-nOa9w | 2
+Animés | - | Code Geass | FUH9S44D1BM | 10
+Animés | - | Sword Art Online / SAO | h7Oi2h-vKFI | 2
+Animés | - | Black Clover | XMeQeIG_rQg | 2
+Animés | - | Chainsaw Man | dFlDRhvM4L0 | 2
+Animés | - | Solo Leveling | 0HwnlgjICx4 | 2
+Animés | - | Haikyuu | 2QpeSCXP2t0 | 5
+Animés | - | Inazuma Eleven | 1rciz5RyNx4 | 2
+Animés | - | Goldorak | 4wVZp158lDY | 2
+
+Monde | Kassav' | Zouk la sé sèl médikaman nou ni / Zouk la sé sel medikaman | _FJ03NjJEUY | 97
+Monde | Zouk Machine | Maldon | oAl64bUEZ8E | 68
+Monde | Jocelyne Béroard | Kolé Séré | -valtePLiHk | 70
+Monde | Aya Nakamura | Djadja | iPGgnzc34tY | 53
+Monde | Aya Nakamura | Pookie | _bPa-VG0AWo | 55
+Monde | Dadju | Reine | tVKaN_H35xs | 60
+Monde | Maître Gims | Sapés comme jamais | yUJbE50hs8c | 71
+Monde | Sexion d'Assaut | Ma direction | Y7-vP7TnluY | 80
+Monde | Tayc | Le Temps | mUTsvbridvM | 67
+Monde | Stromae | Papaoutai | oiKj0Z_Xnjc | 70
+Monde | Stromae | Alors on danse | VHoT4N43jK8 | 71
+Monde | Bob Marley | Could You Be Loved | 1ti2YCFgCoI | 72
+Monde | 50 Cent | In Da Club | 5qm8PH4xAss | 74
+Monde | Céline Dion | Pour que tu m'aimes encore | AzaTyxMduH4 | 75
+Monde | Whitney Houston | I Wanna Dance with Somebody | eH3giaIzONA | 95
+Monde | ABBA | Dancing Queen | xFrGuyw1V8s | 70
+Monde | ABBA | Happy New Year | 3Uo0JAUWijM | 81
+Monde | Gloria Gaynor | I Will Survive | 6dYWe1c3OyU | 59
+Monde | Earth, Wind & Fire | September | Gs069dndIYk | 65
+Monde | Bee Gees | Stayin' Alive | fNFzfwLM72c | 75
+Monde | Queen | We Will Rock You | -tJYN-eG1zk | 41
+Monde | Gala | Freed from Desire | p3l7fgvrEKM | 64
+Monde | Los del Río | Macarena | 2zvd1JQ0EKY | 67
+Monde | Psy | Gangnam Style | 9bZkp7q19f0 | 76
+Monde | Kaoma | Lambada | iyLdoQGBchQ | 62
+Monde | Boney M. | Rivers of Babylon | l3QxT-w3WMo | 77

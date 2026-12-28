@@ -1,0 +1,69 @@
+# Monde et personnalités
+
+? De quel pays venait Kofi Annan, secrétaire général de l'ONU ? | Le Ghana | Le Nigeria | Le Kenya | Le Sénégal
+? Quelle Kényane a reçu le prix Nobel de la paix 2004 pour son engagement écologique ? | Wangari Maathai | Ellen Johnson Sirleaf | Leymah Gbowee | Winnie Mandela
+? Quel pays Ellen Johnson Sirleaf a-t-elle présidé ? | Le Liberia | La Sierra Leone | Le Ghana | Le Malawi
+? Quel pays est devenu en 1804 la première république noire indépendante ? | Haïti | Le Liberia | La Jamaïque | L'Éthiopie
+? Quelle est la capitale du Brésil ? | Brasília | Rio de Janeiro | São Paulo | Salvador
+? Quel est le pays le plus peuplé du monde ? | L'Inde | La Chine | Les États-Unis | L'Indonésie
+? De quel pays vient Tedros Adhanom Ghebreyesus, directeur de l'OMS ? | L'Éthiopie | Le Kenya | Le Soudan | Le Rwanda
+? Dans quelle ville siège l'Union africaine ? | Addis-Abeba | Nairobi | Abuja | Le Caire
+? Quel archevêque sud-africain a reçu le prix Nobel de la paix en 1984 ? | Desmond Tutu | Albert Luthuli | Allan Boesak | Oliver Tambo
+? De quel pays Haïlé Sélassié était-il l'empereur ? | L'Éthiopie | Le Soudan | Madagascar | L'Égypte
+? Quelle est la monnaie du Japon ? | Le yen | Le yuan | Le won | Le baht
+? Dans quelle ville se trouve la Cour pénale internationale ? | La Haye | Genève | Bruxelles | New York
+? Quel fleuve est le plus puissant du monde par son débit ? | L'Amazone | Le Congo | Le Nil | Le Gange
+
+@ Quelle est la capitale {} ?
+de l'Allemagne = Berlin; de l'Espagne = Madrid; du Portugal = Lisbonne; de l'Italie = Rome; de la Belgique = Bruxelles; de la Suisse = Berne; de l'Autriche = Vienne; de la Pologne = Varsovie; de la Suède = Stockholm; de la Norvège = Oslo; de la Finlande = Helsinki; du Danemark = Copenhague; de l'Irlande = Dublin; de la Grèce = Athènes; de la Hongrie = Budapest; de la Roumanie = Bucarest; de l'Ukraine = Kyiv; de la Russie = Moscou; de la Turquie = Ankara; du Canada = Ottawa; des États-Unis = Washington; du Mexique = Mexico; de Cuba = La Havane; de la Jamaïque = Kingston; d'Haïti = Port-au-Prince; de l'Argentine = Buenos Aires; du Chili = Santiago; du Pérou = Lima; de la Colombie = Bogota; du Venezuela = Caracas; de l'Équateur = Quito; de l'Uruguay = Montevideo; de la Chine = Pékin; du Japon = Tokyo; de la Corée du Sud = Séoul; de l'Inde = New Delhi; du Pakistan = Islamabad; du Bangladesh = Dacca; de la Thaïlande = Bangkok; du Viêt Nam = Hanoï; des Philippines = Manille; de la Malaisie = Kuala Lumpur; de l'Arabie saoudite = Riyad; du Qatar = Doha; des Émirats arabes unis = Abou Dabi; du Liban = Beyrouth; de l'Iran = Téhéran; de l'Irak = Bagdad; de la Jordanie = Amman; de l'Australie = Canberra; de la Nouvelle-Zélande = Wellington; des Fidji = Suva; du Népal = Katmandou; du Kazakhstan = Astana
+
+@ Dans quel pays peut-on voir {} ?
+la tour Eiffel = France; le Colisée = Italie; la Grande Muraille = Chine; le Taj Mahal = Inde; le Machu Picchu = Pérou; Chichén Itzá = Mexique; Pétra = Jordanie; le Christ Rédempteur = Brésil; Angkor Vat = Cambodge; la Sagrada Família = Espagne; l'Acropole d'Athènes = Grèce; Big Ben = Royaume-Uni; la statue de la Liberté = États-Unis; le Burj Khalifa = Émirats arabes unis; l'opéra de Sydney = Australie; le Kremlin = Russie; le mont Fuji = Japon; les églises de Lalibela = Éthiopie; les pyramides de Gizeh = Égypte; la basilique Notre-Dame de la Paix de Yamoussoukro = Côte d'Ivoire; le monument de la Renaissance africaine = Sénégal; la mosquée Hassan-II = Maroc; la grande mosquée de Djenné = Mali; la porte du Non-Retour de Ouidah = Bénin; l'amphithéâtre d'El Jem = Tunisie; la basilique Sainte-Sophie d'Istanbul = Turquie; le palais des rois bamoun = Cameroun; le Parlement de Budapest = Hongrie; le château de Neuschwanstein = Allemagne; les tours Petronas = Malaisie; Stonehenge = Royaume-Uni; l'Atomium = Belgique; les statues de l'île de Pâques = Chili
+
+@ Dans quelle ville se trouve le siège {} ?
+de l'ONU = New York; de l'UNESCO = Paris; de l'OMS = Genève; de la FIFA = Zurich; du CIO = Lausanne; de la FAO = Rome; de l'OTAN = Bruxelles; de l'OPEP = Vienne; du FMI = Washington; de la CEDEAO = Abuja; de la Banque africaine de développement = Abidjan; du PNUE = Nairobi; de la BEAC = Yaoundé; de la BCEAO = Dakar; de la Ligue arabe = Le Caire; de la Banque centrale européenne = Francfort; d'Interpol = Lyon; de la SADC = Gaborone; de l'UEMOA = Ouagadougou; de l'ASEAN = Jakarta; de l'Organisation maritime internationale = Londres; de l'UEFA = Nyon; de l'OAPI = Yaoundé
+
+@ De quel pays est originaire {} ?
+Nelson Mandela = Afrique du Sud; Wangari Maathai = Kenya; Boutros Boutros-Ghali = Égypte; Denis Mukwege = RD Congo; Aliko Dangote = Nigeria; Ngozi Okonjo-Iweala = Nigeria; Abiy Ahmed = Éthiopie; Mahatma Gandhi = Inde; Malala Yousafzai = Pakistan; Che Guevara, à sa naissance = Argentine; Simón Bolívar = Venezuela; Fidel Castro = Cuba; António Guterres = Portugal; Ban Ki-moon = Corée du Sud; Angela Merkel = Allemagne; Winston Churchill = Royaume-Uni; le pape François = Argentine; le pape Léon XIV = États-Unis; le pape Jean-Paul II = Pologne; Pablo Picasso = Espagne; Frida Kahlo = Mexique; Vincent van Gogh = Pays-Bas; Léonard de Vinci = Italie; Nadia Murad = Irak; Shirin Ebadi = Iran; Toussaint Louverture = Haïti; Marcus Garvey = Jamaïque; Rosa Parks = États-Unis; Greta Thunberg = Suède; Jacinda Ardern = Nouvelle-Zélande
+
+@ En quelle année {} ?
+le mur de Berlin est-il tombé = 1989; l'homme a-t-il marché sur la Lune pour la première fois = 1969; l'ONU a-t-elle été créée = 1945; la Première Guerre mondiale a-t-elle commencé = 1914; la Révolution française a-t-elle éclaté = 1789; Haïti a-t-il proclamé son indépendance = 1804; Christophe Colomb a-t-il atteint l'Amérique = 1492; les États-Unis ont-ils déclaré leur indépendance = 1776; le Titanic a-t-il coulé = 1912; Barack Obama a-t-il été élu président pour la première fois = 2008; l'URSS a-t-elle disparu = 1991; Martin Luther King a-t-il prononcé « I have a dream » = 1963; l'euro en billets est-il arrivé = 2002; Hong Kong a-t-il été rétrocédé à la Chine = 1997; l'Inde est-elle devenue indépendante = 1947; la Déclaration universelle des droits de l'homme a-t-elle été adoptée = 1948; la révolution russe a-t-elle renversé le tsar = 1917
+
+? Quel est le plus petit État du monde ? | Le Vatican | Monaco | Saint-Marin | Nauru
+? Quel est le plus grand pays du monde par la superficie ? | La Russie | Le Canada | La Chine | Les États-Unis
+? Combien de membres permanents compte le Conseil de sécurité de l'ONU ? | 5 | 7 | 10 | 15
+? Combien d'États membres l'ONU compte-t-elle ? | 193 | 150 | 180 | 210
+? Quel est le plus grand océan ? | Le Pacifique | L'Atlantique | L'Indien | L'Arctique
+? Quel est le plus haut sommet du monde ? | L'Everest | Le K2 | Le Kilimandjaro | L'Aconcagua
+? Quel détroit sépare l'Espagne du Maroc ? | Le détroit de Gibraltar | Le détroit de Béring | Le Bosphore | Le détroit d'Ormuz
+? Quelle Africaine fut la première à recevoir le prix Nobel de la paix ? | Wangari Maathai | Ellen Johnson Sirleaf | Leymah Gbowee | Miriam Makeba
+? Qui fut la première femme élue présidente d'un pays africain ? | Ellen Johnson Sirleaf | Joyce Banda | Samia Suluhu Hassan | Catherine Samba-Panza
+? Quelle Nigériane dirige l'Organisation mondiale du commerce ? | Ngozi Okonjo-Iweala | Amina Mohammed | Oby Ezekwesili | Folorunso Alakija
+? Quel Éthiopien dirige l'OMS depuis 2017 ? | Tedros Adhanom Ghebreyesus | Abiy Ahmed | Hailemariam Desalegn | Mulatu Teshome
+? Qui a peint « Guernica » ? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco de Goya
+? Combien d'étoiles compte le drapeau américain ? | 50 | 48 | 51 | 52
+? Quelle ville est à cheval sur l'Europe et l'Asie ? | Istanbul | Moscou | Le Caire | Athènes
+? Quel canal relie l'Atlantique et le Pacifique ? | Le canal de Panama | Le canal de Suez | Le canal de Kiel | Le canal de Corinthe
+? Quel pays a offert la statue de la Liberté aux États-Unis ? | La France | L'Italie | L'Espagne | Le Royaume-Uni
+
+? Quel fleuve traverse Paris ? | La Seine | Le Rhône | La Loire | La Garonne
+? Quel fleuve traverse Londres ? | La Tamise | La Severn | Le Danube | Le Rhin
+? Quel est le plus grand désert chaud du monde ? | Le Sahara | Le Gobi | Le Kalahari | L'Atacama
+? Quelle est la plus grande forêt tropicale du monde ? | L'Amazonie | Le bassin du Congo | Bornéo | Le Daintree
+? Quelle chaîne de montagnes longe l'ouest de l'Amérique du Sud ? | Les Andes | Les Rocheuses | L'Himalaya | Les Alpes
+? Quel est le pays en forme de botte ? | L'Italie | La Grèce | Le Portugal | La Croatie
+? Combien de fuseaux horaires couvre environ la planète ? | 24 | 12 | 18 | 36
+? Quel pays compte le plus d'habitants en Afrique ? | Le Nigeria | L'Éthiopie | L'Égypte | La RD Congo
+? Quel pays compte le plus d'habitants en Amérique du Sud ? | Le Brésil | L'Argentine | La Colombie | Le Pérou
+? Quelle feuille orne le drapeau du Canada ? | L'érable | Le chêne | Le houx | Le laurier
+
+? Quel Américain a été le premier homme à marcher sur la Lune ? | Neil Armstrong | Buzz Aldrin | Youri Gagarine | John Glenn
+? Qui fut le premier homme dans l'espace ? | Youri Gagarine | Neil Armstrong | Alan Shepard | Alexeï Leonov
+? Quel pays a la forme d'un archipel de plus de 17 000 îles ? | L'Indonésie | Les Philippines | Le Japon | Les Maldives
+? Quelle est la monnaie commune de vingt et un pays européens en 2026 ? | L'euro | La livre | Le franc | Le mark
+? Quelle mer se trouve entre l'Europe et l'Afrique ? | La Méditerranée | La mer Rouge | La mer Baltique | La mer du Nord
+? Quel est le lac le plus profond du monde ? | Le Baïkal | Le Tanganyika | Le lac Supérieur | Le lac Titicaca
+? Qui a peint « La Joconde » ? | Léonard de Vinci | Michel-Ange | Raphaël | Rembrandt
+? Dans quel musée se trouve « La Joconde » ? | Le Louvre | Le Prado | Les Offices | Le British Museum
+? Quelle ville sainte abrite la Kaaba ? | La Mecque | Médine | Jérusalem | Riyad
+? Quel mur célèbre sépara une capitale européenne de 1961 à 1989 ? | Le mur de Berlin | Le mur d'Hadrien | Le mur des Lamentations | La ligne Maginot

@@ -1,0 +1,49 @@
+# Mangas et jeux vidéo
+
+? Quel est le rêve de Naruto ? | Devenir Hokage | Devenir roi des pirates | Devenir Hunter | Devenir le numéro 1 des héros
+? Quel fruit du démon Luffy a-t-il mangé, selon ce que l'on croit au début de One Piece ? | Le fruit du Gum-Gum | Le fruit du feu | Le fruit de l'ombre | Le fruit du sable
+? Combien de boules de cristal faut-il réunir pour invoquer Shenron ? | 7 | 5 | 9 | 12
+? Quel est le nom du frère de Mario ? | Luigi | Wario | Yoshi | Toad
+? Quel objet permet à Light Yagami de tuer à distance ? | Un carnet | Une montre | Un masque | Un sabre
+? Quel est le nom du personnage principal de The Legend of Zelda ? | Link | Zelda | Ganon | Epona
+? Dans quel jeu construit-on avec des blocs en évitant les Creepers ? | Minecraft | Roblox | Fortnite | Terraria
+? Comment s'appelle le premier Pokémon de Sacha ? | Pikachu | Salamèche | Bulbizarre | Évoli
+? Dans L'Attaque des Titans, comment s'appelle le héros ? | Eren | Levi | Armin | Reiner
+? Quel studio développe la série GTA ? | Rockstar Games | Ubisoft | Activision | Naughty Dog
+? Quel nom porte la série de jeux de football d'EA depuis la fin de la licence FIFA ? | EA Sports FC | eFootball | Pro Soccer | Ultimate Football
+? Dans Demon Slayer, en quoi la sœur de Tanjiro est-elle transformée ? | En démon | En renarde | En fantôme | En pierre
+? Quelle est la couleur du fantôme Blinky dans Pac-Man ? | Rouge | Bleu | Rose | Orange
+
+@ Dans quel manga ou animé trouve-t-on {} ?
+Monkey D. Luffy = One Piece; Roronoa Zoro = One Piece; Sasuke Uchiha = Naruto; Kakashi Hatake = Naruto; Vegeta = Dragon Ball; Piccolo = Dragon Ball; Ichigo Kurosaki = Bleach; Eren Jäger = L'Attaque des Titans; Livaï Ackerman = L'Attaque des Titans; Tanjiro Kamado = Demon Slayer; Nezuko = Demon Slayer; Light Yagami = Death Note; Ryuk, le dieu de la mort = Death Note; Gon Freecss = Hunter × Hunter; Kirua Zoldik = Hunter × Hunter; Edward Elric = Fullmetal Alchemist; Saitama = One Punch Man; Izuku Midoriya = My Hero Academia; Satoru Gojo = Jujutsu Kaisen; Yuji Itadori = Jujutsu Kaisen; Asta = Black Clover; Natsu Dragneel = Fairy Tail; Tsubasa Ozora, alias Olivier Atton = Captain Tsubasa; Hanamichi Sakuragi = Slam Dunk; Kenshiro = Ken le Survivant; Seiya, chevalier de Pégase = Saint Seiya; Usagi Tsukino = Sailor Moon; Shinji Ikari = Evangelion; Spike Spiegel = Cowboy Bebop; Denji = Chainsaw Man; Anya Forger = Spy × Family; Ken Kaneki = Tokyo Ghoul; Guts = Berserk; Shoyo Hinata = Haikyu!!; Sung Jinwoo = Solo Leveling; Thorfinn = Vinland Saga; Nicky Larson, alias Ryo Saeba = City Hunter; Jotaro Kujo = JoJo's Bizarre Adventure; Meliodas = Seven Deadly Sins; Yoichi Isagi = Blue Lock
+
+@ Qui est l'auteur ou l'autrice de {} ?
+« Dragon Ball » = Akira Toriyama; « One Piece » = Eiichirō Oda; « Naruto » = Masashi Kishimoto; « Bleach » = Tite Kubo; « L'Attaque des Titans » = Hajime Isayama; « Hunter × Hunter » = Yoshihiro Togashi; « Demon Slayer » = Koyoharu Gotōge; « Jujutsu Kaisen » = Gege Akutami; « My Hero Academia » = Kōhei Horikoshi; « Fullmetal Alchemist » = Hiromu Arakawa; « Astro Boy » = Osamu Tezuka; « Berserk » = Kentarō Miura; « Fairy Tail » = Hiro Mashima; « Slam Dunk » = Takehiko Inoue; « Captain Tsubasa » = Yōichi Takahashi; « Detective Conan » = Gōshō Aoyama; « Sailor Moon » = Naoko Takeuchi; « Akira » = Katsuhiro Ōtomo; « Chainsaw Man » = Tatsuki Fujimoto; « Saint Seiya » = Masami Kurumada; « Black Clover » = Yūki Tabata; « JoJo's Bizarre Adventure » = Hirohiko Araki; « Monster » = Naoki Urasawa; « City Hunter » = Tsukasa Hōjō
+
+@ Dans quelle série de jeux vidéo trouve-t-on {} ?
+Link et Ganon = The Legend of Zelda; Kratos = God of War; Lara Croft = Tomb Raider; Solid Snake = Metal Gear Solid; Master Chief = Halo; Nathan Drake = Uncharted; Ezio Auditore = Assassin's Creed; Bayek de Siwa = Assassin's Creed; Cloud Strife = Final Fantasy; Ryu et Ken = Street Fighter; Scorpion et Sub-Zero = Mortal Kombat; Leon S. Kennedy = Resident Evil; Arthur Morgan = Red Dead Redemption; Carl « CJ » Johnson = Grand Theft Auto; Trevor Philips = Grand Theft Auto; Geralt, à la chasse aux monstres = The Witcher; les Creepers = Minecraft; Pikachu = Pokémon; Jin Kazama et Heihachi = Tekken; Gordon Freeman = Half-Life; Commander Shepard = Mass Effect; le Dr Eggman = Sonic; Wario et Luigi en karting = Mario Kart; Donkey Kong, Kirby et Link réunis au combat = Super Smash Bros.; Joel et la jeune Ellie = The Last of Us; Aloy = Horizon; Vault Boy = Fallout; Tracer = Overwatch; Captain Price = Call of Duty; Jett et Phoenix, agents = Valorant; Ahri et Yasuo = League of Legends; Tom Nook = Animal Crossing; Sora, Donald et Dingo = Kingdom Hearts
+
+@ Quel studio ou éditeur est derrière {} ?
+« Fortnite » = Epic Games; « Grand Theft Auto » = Rockstar Games; « Minecraft », à sa création = Mojang; « Assassin's Creed » = Ubisoft; « The Legend of Zelda » = Nintendo; « Resident Evil » = Capcom; « Street Fighter » = Capcom; « Tekken » = Bandai Namco; « Final Fantasy » = Square Enix; « The Witcher 3 » = CD Projekt; « Elden Ring » = FromSoftware; « Sonic » = Sega; « League of Legends » = Riot Games; « Valorant » = Riot Games; « Call of Duty » = Activision; « World of Warcraft » = Blizzard; « Metal Gear Solid » = Konami; « eFootball », ex-PES = Konami; « EA Sports FC » = Electronic Arts; « The Last of Us » = Naughty Dog; « Counter-Strike » = Valve; « Candy Crush Saga » = King; « Clash of Clans » = Supercell; « Genshin Impact » = miHoYo; « Aurion : l'héritage des Kori-Odan » = Kiro'o Games; « Rayman » = Ubisoft; « Red Dead Redemption » = Rockstar Games; « Mortal Kombat » = NetherRealm; « Super Mario Odyssey » = Nintendo; « Brawl Stars » = Supercell; « Angry Birds » = Rovio
+
+@ Quel constructeur a produit {} ?
+la PlayStation = Sony; la PSP = Sony; la PS Vita = Sony; la Game Boy = Nintendo; la Wii = Nintendo; la Switch = Nintendo; la DS = Nintendo; la GameCube = Nintendo; la Dreamcast = Sega; la Mega Drive = Sega; la Saturn = Sega; la Game Gear = Sega; la Xbox 360 = Microsoft; la Xbox One = Microsoft; le Steam Deck = Valve; la console 2600 = Atari; la Lynx = Atari; la Jaguar = Atari; la Neo Geo = SNK
+
+@ En quelle année est sorti ou sortie {} pour la première fois ?
+la première PlayStation = 1994; la PlayStation 2 = 2000; la PlayStation 3 = 2006; la PlayStation 4 = 2013; la PlayStation 5 = 2020; la première Xbox = 2001; la Xbox 360 = 2005; la Nintendo Switch = 2017; la Switch 2 = 2025; la Wii U = 2012; la Nintendo 64 = 1996; « GTA V » = 2013; « GTA: San Andreas » = 2004; « Pokémon Rouge » et « Vert » = 1996; « Fortnite » = 2017; « Pokémon GO » = 2016; « Tetris », en URSS = 1984; « Pac-Man » = 1980; « Super Mario Bros. » = 1985
+
+@ De quel type est à l'origine le Pokémon {} ?
+Pikachu = Électrik; Salamèche = Feu; Carapuce = Eau; Bulbizarre = Plante et Poison; Mewtwo = Psy; Fantominus = Spectre et Poison; Magicarpe = Eau; Ronflex = Normal; Miaouss = Normal; Machoc = Combat; Goupix = Feu; Voltali = Électrik; Artikodin = Glace et Vol; Racaillou = Roche et Sol; Minidraco = Dragon; Abra = Psy
+
+? Quel est le premier jeu vidéo d'envergure du studio camerounais Kiro'o Games ? | Aurion | Mandara | Kwama | Wakanda Rise
+? Dans quelle ville le studio Kiro'o Games est-il né ? | Yaoundé | Douala | Buea | Limbé
+? Quel fruit rend Luffy élastique ? | Un fruit du démon | Une pêche magique | Un senzu | Une pomme d'or
+? Quel dragon apparaît quand on réunit les boules de cristal ? | Shenron | Smaug | Kaido | Rayquaza
+? Quel démon est scellé dans Naruto ? | Le renard à neuf queues | Le tigre blanc | Le serpent à huit têtes | Le loup d'argent
+? Dans quel village vit Naruto ? | Konoha | Suna | Kiri | Iwa
+? Quel est le trésor recherché par Luffy ? | Le One Piece | Le Graal | La Triforce | L'Alchemilla
+? Dans quel sens lit-on un manga traditionnel ? | De droite à gauche | De gauche à droite | De bas en haut | En diagonale
+? Comment appelle-t-on un manga destiné surtout aux garçons adolescents ? | Un shōnen | Un shōjo | Un seinen | Un josei
+? Comment appelle-t-on un manga destiné surtout aux adolescentes ? | Un shōjo | Un shōnen | Un seinen | Un kodomo
+? Quel est le métier d'origine de Mario ? | Plombier | Maçon | Boulanger | Pompier
+? De quelle couleur est la casquette de Luigi ? | Verte | Rouge | Jaune | Bleue

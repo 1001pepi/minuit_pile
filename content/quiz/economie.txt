@@ -1,0 +1,55 @@
+# Économie
+
+? Quelle est la monnaie du Nigeria ? | Le naira | Le cedi | Le rand | Le shilling
+? Quelle est la monnaie du Ghana ? | Le cedi | Le naira | Le dalasi | Le leone
+? Dans quelle ville siège la BEAC ? | Yaoundé | Libreville | Douala | Brazzaville
+? Combien d'États compte la CEMAC ? | 6 | 5 | 8 | 15
+? Quel pays est le premier producteur mondial de cacao ? | La Côte d'Ivoire | Le Ghana | Le Cameroun | Le Brésil
+? Quel Nigérian est depuis des années l'homme le plus riche d'Afrique ? | Aliko Dangote | Mike Adenuga | Abdul Samad Rabiu | Femi Otedola
+? Que désigne la ZLECAf ? | Une zone de libre-échange africaine | Une banque de développement | Une monnaie commune | Une compagnie aérienne
+? Dans quelle ville siège la Banque africaine de développement ? | Abidjan | Tunis | Nairobi | Johannesburg
+? Quelle ville du Cameroun abrite un port en eau profonde ouvert en 2018 ? | Kribi | Douala | Limbé | Tiko
+? Quelle est la monnaie de l'Afrique du Sud ? | Le rand | Le pula | Le kwacha | Le dollar
+? Quel minerai fait la richesse du Botswana ? | Le diamant | Le cobalt | L'uranium | Le fer
+? Quel pays est le premier producteur mondial de cobalt ? | La RD Congo | L'Afrique du Sud | L'Australie | La Zambie
+? Quel pays exploite le port de Tanger Med ? | Le Maroc | L'Algérie | La Tunisie | L'Espagne
+
+@ Quelle est la monnaie {} ?
+de l'Angola = Le kwanza; de la Zambie = Le kwacha; de l'Éthiopie = Le birr; de la Gambie = Le dalasi; de la Guinée = Le franc guinéen; de la Mauritanie = L'ouguiya; de Madagascar = L'ariary; du Mozambique = Le metical; du Botswana = Le pula; du Kenya = Le shilling; de la RD Congo = Le franc congolais; de la Sierra Leone = Le leone; de l'Algérie = Le dinar; du Maroc = Le dirham; de l'Égypte = La livre; de Maurice = La roupie; du Lesotho = Le loti; de l'Érythrée = Le nakfa; de l'Eswatini = Le lilangeni; du Cap-Vert = L'escudo; de Sao Tomé-et-Principe = Le dobra; du Japon = Le yen; de la Chine = Le yuan; de la Russie = Le rouble; du Brésil = Le réal; de la Suisse = Le franc suisse; de la Turquie = La livre turque; de la Corée du Sud = Le won; de l'Inde = La roupie; de la Thaïlande = Le baht; de la Pologne = Le złoty; de la Suède = La couronne; du Mexique = Le peso; d'Israël = Le shekel; du Viêt Nam = Le đồng; du Pérou = Le sol; d'Haïti = La gourde
+
+@ De quel pays est originaire l'entreprise {} ?
+MTN = Afrique du Sud; Dangote Cement = Nigeria; Ecobank, par son siège = Togo; Safaricom = Kenya; Orange = France; Toyota = Japon; Samsung = Corée du Sud; Nestlé = Suisse; IKEA = Suède; Volkswagen = Allemagne; Heineken = Pays-Bas; Nokia = Finlande; Lego = Danemark; Zara = Espagne; Ferrari = Italie; Huawei = Chine; Tata = Inde; Coca-Cola = États-Unis; Afriland First Bank = Cameroun; Guinness, à l'origine = Irlande; Petrobras = Brésil; Emirates = Émirats arabes unis; Attijariwafa Bank = Maroc; Sonatrach = Algérie; Ethiopian Airlines = Éthiopie; Red Bull = Autriche; AB InBev, par son siège = Belgique; Bolt = Estonie; Spotify = Suède; Aramco = Arabie saoudite; Shell, par son siège actuel = Royaume-Uni; BIC = France; Sony = Japon; Hyundai = Corée du Sud; Adidas = Allemagne; Rolex = Suisse; Nutella (Ferrero) = Italie; Philips = Pays-Bas; Jumia, à son lancement = Nigeria; Econet = Zimbabwe; Sonangol = Angola; UBA = Nigeria
+
+@ Dans quel secteur travaille cette entreprise ou cet organisme camerounais : {} ?
+la SNH = Les hydrocarbures; la CDC = L'agro-industrie; Eneo = L'électricité; la Camwater = L'eau potable; Camtel = Les télécommunications; Camrail = Le chemin de fer; la Sodecoton = Le coton; la Sosucam = Le sucre; les Brasseries du Cameroun = Les boissons; Cimencam = Le ciment; Alucam = L'aluminium; la Sonara = Le raffinage du pétrole; Camair-Co = Le transport aérien; la Campost = Les services postaux; la CNPS = La sécurité sociale; Chanas = L'assurance; Express Union = Le transfert d'argent; Socapalm = L'huile de palme; Touristique Express = Le transport en autocar; Hévécam = Le caoutchouc
+
+@ Que signifie le sigle {} ?
+PIB = Produit intérieur brut; FMI = Fonds monétaire international; OMC = Organisation mondiale du commerce; TVA = Taxe sur la valeur ajoutée; PME = Petite et moyenne entreprise; CEMAC = Communauté économique et monétaire de l'Afrique centrale; BEAC = Banque des États de l'Afrique centrale; ZLECAf = Zone de libre-échange continentale africaine; BAD = Banque africaine de développement; OPEP = Organisation des pays exportateurs de pétrole; BVMAC = Bourse des valeurs mobilières de l'Afrique centrale; SARL = Société à responsabilité limitée; PDG = Président-directeur général; OPA = Offre publique d'achat; CEDEAO = Communauté économique des États de l'Afrique de l'Ouest; OHADA = Organisation pour l'harmonisation en Afrique du droit des affaires; COBAC = Commission bancaire de l'Afrique centrale; RH = Ressources humaines; CDI = Contrat à durée indéterminée; CDD = Contrat à durée déterminée; IDE = Investissement direct étranger; UEMOA = Union économique et monétaire ouest-africaine; BRVM = Bourse régionale des valeurs mobilières; SMIG = Salaire minimum interprofessionnel garanti; IPO = Initial public offering
+
+@ Quel produit d'exportation associe-t-on surtout à ce pays : {} ?
+le Botswana = Le diamant; la Côte d'Ivoire = Le cacao; la Zambie = Le cuivre; le Niger = L'uranium; la Guinée = La bauxite; le Kenya = Le thé; l'Éthiopie = Le café; le Nigeria = Le pétrole; le Malawi = Le tabac; Madagascar = La vanille; le Gabon, outre le pétrole = Le manganèse; le Mali = L'or; le Maroc = Les phosphates; la RD Congo, pour les batteries = Le cobalt; la Mauritanie = Le minerai de fer; la Guinée-Bissau = La noix de cajou; l'Arabie saoudite = Le pétrole; le Chili = Le cuivre
+
+@ Dans quel pays se trouve le port {} ?
+de Kribi = Cameroun; de Mombasa = Kenya; de Tema = Ghana; de San-Pédro = Côte d'Ivoire; d'Apapa = Nigeria; d'Owendo = Gabon; de Durban = Afrique du Sud; de Pointe-Noire = Congo-Brazzaville; de Matadi = RD Congo; de Lobito = Angola; de Port-Saïd = Égypte; de Walvis Bay = Namibie; de Rotterdam = Pays-Bas; d'Anvers = Belgique; de Shanghai = Chine; de Hambourg = Allemagne; du Havre = France; de Djeddah = Arabie saoudite; de Santos = Brésil; de Busan = Corée du Sud
+
+@ Comment appelle-t-on {} ?
+une hausse générale et durable des prix = L'inflation; une baisse générale et durable des prix = La déflation; la part de bénéfice versée à un actionnaire = Le dividende; la situation d'un vendeur unique sur un marché = Le monopole; le document qui liste actif et passif = Le bilan; un crédit garanti par un bien immobilier = L'hypothèque; le prix payé pour emprunter = L'intérêt; une taxe perçue à l'entrée d'un pays = Le droit de douane; la baisse officielle de la valeur d'une monnaie = La dévaluation; une vente au plus offrant = L'enchère; un petit prêt destiné aux exclus des banques = Le microcrédit; un recul prolongé de l'activité = La récession; l'écart entre exportations et importations = La balance commerciale; la situation d'une entreprise qui ne peut plus payer ses dettes = La faillite
+
+? Quelle est la parité fixe entre l'euro et le franc CFA ? | 655,957 FCFA | 500 FCFA | 600,5 FCFA | 700 FCFA
+? Combien de pays utilisent le franc CFA de l'UEMOA ? | 8 | 6 | 10 | 15
+? Dans quelle ville siège la BVMAC, la bourse d'Afrique centrale ? | Douala | Libreville | Yaoundé | Brazzaville
+? Dans quelle ville siège la BRVM ? | Abidjan | Dakar | Lomé | Cotonou
+? Que signifie CFA aujourd'hui pour les pays de la CEMAC ? | Coopération financière en Afrique centrale | Colonies françaises d'Afrique | Caisse franco-africaine | Communauté financière africaine
+? Quel est le taux normal de TVA au Cameroun, centimes additionnels compris ? | 19,25 % | 15 % | 18 % | 20 %
+? Quel métal est la valeur refuge la plus connue ? | L'or | Le fer | Le zinc | L'aluminium
+? Quelle valeur a la plus grosse coupure en billets du franc CFA ? | 10 000 FCFA | 5 000 FCFA | 20 000 FCFA | 50 000 FCFA
+? Comment appelle-t-on celui qui crée une entreprise ? | Un entrepreneur | Un syndic | Un greffier | Un courtier
+
+? Combien de francs CFA valent 10 euros, à peu près ? | 6 560 | 5 000 | 7 500 | 10 000
+? Quelle ville est surnommée la capitale économique du Cameroun ? | Douala | Yaoundé | Garoua | Bafoussam
+? Quelle ville est la capitale économique du Nigeria ? | Lagos | Abuja | Kano | Ibadan
+? Quelle bourse occupe une célèbre rue de Manhattan ? | Celle de Wall Street | La City | Le Nikkei | L'Euronext
+
+? Quel oléoduc relie Doba, au Tchad, à la côte camerounaise ? | L'oléoduc Tchad-Cameroun | Le Transsaharien | Le Tazama | L'East African Crude
+? Dans quelle ville camerounaise aboutit l'oléoduc venu de Doba ? | Kribi | Limbé | Douala | Édéa
+? Quel groupe dirige l'homme d'affaires Baba Ahmadou Danpullo dans le thé camerounais ? | Ndawara | Afriland | Sic Cacaos | Fokou

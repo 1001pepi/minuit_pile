@@ -1,0 +1,62 @@
+# Technologie
+
+? Quel est l'indicatif téléphonique du Cameroun ? | +237 | +225 | +221 | +241
+? Quelle est l'extension internet du Cameroun ? | .cm | .ca | .cr | .cam
+? Quel Camerounais a inventé le Cardiopad, une tablette médicale ? | Arthur Zang | Alain Nteff | William Elong | Olivier Madiba
+? Quelle ville camerounaise est au cœur de la « Silicon Mountain » ? | Buea | Douala | Dschang | Limbé
+? Dans quel pays le service de paiement mobile M-Pesa a-t-il été lancé ? | Le Kenya | Le Ghana | Le Nigeria | Le Rwanda
+? Quelle entreprise a créé ChatGPT ? | OpenAI | Google | Meta | Microsoft
+? Quelle entreprise développe le système Android ? | Google | Apple | Samsung | Huawei
+? Combien de bits compte un octet ? | 8 | 4 | 16 | 10
+? Quel réseau social s'appelait Twitter ? | X | Threads | Bluesky | Mastodon
+? Quel animal est la mascotte de Linux ? | Un manchot | Un renard | Un éléphant | Un crocodile
+? Que signifie le « G » de 5G ? | Génération | Gigaoctet | Global | Gigahertz
+? De quel pays vient Mark Shuttleworth, fondateur du système Ubuntu ? | L'Afrique du Sud | Les États-Unis | Le Nigeria | L'Australie
+? Quel studio camerounais a créé le jeu vidéo « Aurion » ? | Kiro'o Games | Kuluya | Leti Arts | Maliyo Games
+
+@ De quel pays est l'extension internet {} ?
+.cm = Cameroun; .ng = Nigeria; .sn = Sénégal; .ci = Côte d'Ivoire; .za = Afrique du Sud; .ma = Maroc; .dz = Algérie; .tn = Tunisie; .eg = Égypte; .ke = Kenya; .gh = Ghana; .ga = Gabon; .cd = RD Congo; .cg = Congo-Brazzaville; .td = Tchad; .cf = Centrafrique; .gq = Guinée équatoriale; .rw = Rwanda; .tg = Togo; .bj = Bénin; .bf = Burkina Faso; .ml = Mali; .ne = Niger; .mg = Madagascar; .et = Éthiopie; .de = Allemagne; .es = Espagne; .ch = Suisse; .uk = Royaume-Uni; .jp = Japon; .br = Brésil; .cn = Chine; .se = Suède; .pt = Portugal; .at = Autriche; .tv = Tuvalu; .io = Territoire britannique de l'océan Indien; .ai = Anguilla
+
+@ De quel pays est l'indicatif téléphonique {} ?
++237 = Cameroun; +234 = Nigeria; +221 = Sénégal; +225 = Côte d'Ivoire; +241 = Gabon; +242 = Congo-Brazzaville; +243 = RD Congo; +235 = Tchad; +236 = Centrafrique; +240 = Guinée équatoriale; +212 = Maroc; +213 = Algérie; +216 = Tunisie; +20 = Égypte; +27 = Afrique du Sud; +254 = Kenya; +233 = Ghana; +228 = Togo; +229 = Bénin; +226 = Burkina Faso; +223 = Mali; +250 = Rwanda; +251 = Éthiopie; +33 = France; +49 = Allemagne; +44 = Royaume-Uni; +39 = Italie; +34 = Espagne; +32 = Belgique; +41 = Suisse; +86 = Chine; +81 = Japon; +91 = Inde; +55 = Brésil
+
+@ Qui a fondé ou cofondé {} ?
+Microsoft = Bill Gates; Apple = Steve Jobs; Facebook = Mark Zuckerberg; Amazon = Jeff Bezos; Google = Larry Page; SpaceX = Elon Musk; Wikipédia = Jimmy Wales; Alibaba = Jack Ma; Dell = Michael Dell; Twitter = Jack Dorsey; Netflix = Reed Hastings; WhatsApp = Jan Koum; Telegram = Pavel Durov; Uber = Travis Kalanick; Spotify = Daniel Ek; Airbnb = Brian Chesky; OpenAI, dont il est le patron = Sam Altman; Nvidia = Jensen Huang; Andela et Flutterwave = Iyinoluwa Aboyeji; le studio Kiro'o Games = Olivier Madiba; ByteDance = Zhang Yiming; Linux, dont il a créé le noyau = Linus Torvalds; LinkedIn = Reid Hoffman; Free = Xavier Niel; Huawei = Ren Zhengfei; Instagram = Kevin Systrom; Snapchat = Evan Spiegel
+
+@ Quelle entreprise est derrière {} ?
+l'iPhone = Apple; Windows = Microsoft; Gmail = Google; YouTube = Google; Instagram = Meta; WhatsApp = Meta; TikTok = ByteDance; la gamme Galaxy = Samsung; la PlayStation = Sony; la Xbox = Microsoft; la Kindle = Amazon; Alexa = Amazon; Claude = Anthropic; Gemini = Google; Photoshop = Adobe; Word et Excel = Microsoft; Siri = Apple; les puces GeForce = Nvidia; les processeurs Core i7 = Intel; les processeurs Ryzen = AMD; les smartphones Redmi = Xiaomi; les smartphones Tecno, Infinix et itel = Transsion; Azure = Microsoft; AWS = Amazon; le MacBook = Apple; les fusées Falcon 9 = SpaceX; M-Pesa, à son lancement au Kenya = Safaricom; le système HarmonyOS = Huawei; Acrobat = Adobe
+
+@ Que signifie le sigle {} ?
+USB = Universal Serial Bus; PDF = Portable Document Format; GPS = Global Positioning System; HTML = HyperText Markup Language; URL = Uniform Resource Locator; CPU = Central Processing Unit; RAM = Random Access Memory; SIM = Subscriber Identity Module; SMS = Short Message Service; VPN = Virtual Private Network; LED = Light-Emitting Diode; WWW = World Wide Web; QR (dans QR code) = Quick Response; NFC = Near Field Communication; LAN = Local Area Network; HTTP = HyperText Transfer Protocol; GPU = Graphics Processing Unit; SSD = Solid State Drive; USSD = Unstructured Supplementary Service Data; DNS = Domain Name System; PIN = Personal Identification Number; OTP = One-Time Password; IP = Internet Protocol; ATM = Automated Teller Machine
+
+@ En quelle année est sorti ou a été lancé {} ?
+le premier iPhone = 2007; Facebook = 2004; YouTube = 2005; Twitter = 2006; Wikipédia = 2001; WhatsApp = 2009; Instagram = 2010; ChatGPT = 2022; Google = 1998; Windows 95 = 1995; le premier iPad = 2010; M-Pesa au Kenya = 2007; Gmail = 2004; Spoutnik 1, premier satellite = 1957; le Bitcoin = 2009; la première Game Boy = 1989
+
+? Combien d'octets compte un kilo-octet dans le système international ? | 1 000 | 100 | 512 | 1 048
+? Quels chiffres utilise le système binaire ? | 0 et 1 | 1 et 2 | 0 à 7 | 0 à 9
+? Quel raccourci clavier sert à copier sous Windows ? | Ctrl + C | Ctrl + V | Ctrl + X | Ctrl + Z
+? Quel raccourci clavier annule la dernière action ? | Ctrl + Z | Ctrl + A | Ctrl + S | Ctrl + P
+? Qui est l'inventeur du World Wide Web ? | Tim Berners-Lee | Bill Gates | Vint Cerf | Alan Turing
+? Quel code permet d'afficher la plupart des menus Mobile Money ? | Un code USSD | Un code Morse | Un code-barres | Un code source
+? Quelle ville kényane est au cœur de la « Silicon Savannah » ? | Nairobi | Mombasa | Kisumu | Eldoret
+? Quel est le langage de programmation nommé d'après des humoristes britanniques ? | Python | Java | Ruby | Perl
+? Comment appelle-t-on un courriel frauduleux qui imite une banque ? | Du phishing | Du streaming | Du cloud | Du scrolling
+? Qui est considérée comme la première programmeuse ? | Ada Lovelace | Grace Hopper | Hedy Lamarr | Margaret Hamilton
+
+? Quel composant est appelé le « cerveau » de l'ordinateur ? | Le processeur | Le disque dur | L'écran | Le ventilateur
+? Quel mathématicien britannique a contribué à casser le code Enigma ? | Alan Turing | Charles Babbage | Tim Berners-Lee | George Boole
+? Quel réseau sans fil porte le surnom d'un roi danois ? | Bluetooth | Wi-Fi | Zigbee | NFC
+? Quel symbole trouve-t-on dans toute adresse électronique ? | @ | # | & | %
+? Quel est l'ancêtre militaire et universitaire d'Internet ? | Arpanet | Minitel | Usenet | Ethernet
+? Quel logiciel sert surtout aux tableurs ? | Excel | Word | PowerPoint | Photoshop
+? Combien de mégaoctets compte un gigaoctet en système décimal ? | 1 000 | 100 | 10 000 | 500
+? Quel fruit a donné son nom à un petit ordinateur bon marché d'une seule carte ? | La framboise (Raspberry Pi) | La mangue | La pastèque | Le citron
+? Quel appareil relie ton domicile à Internet et distribue le Wi-Fi ? | Le routeur | Le scanner | L'onduleur | Le projecteur
+? Que fait la touche F5 dans la plupart des navigateurs ? | Elle recharge la page | Elle ferme la page | Elle imprime | Elle zoome
+
+? Quel métal est au cœur des batteries de téléphone modernes ? | Le lithium | Le plomb | L'or | Le fer
+? Quelle norme mobile succède à la 4G ? | La 5G | La 4G+ | Le Wi-Fi 6 | La 3G
+? Comment appelle-t-on un programme malveillant qui bloque les fichiers contre rançon ? | Un rançongiciel | Un pare-feu | Un tableur | Un pilote
+? Quel service d'argent mobile Orange propose-t-il ? | Orange Money | M-Pesa | MoMo | Wave
+? Quel est le moteur de recherche le plus utilisé au monde ? | Google | Yahoo | Bing | Qwant
+? Quel logo représente Android ? | Un robot vert | Une pomme | Un pingouin | Une fenêtre

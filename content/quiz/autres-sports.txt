@@ -1,0 +1,65 @@
+# Autres sports
+
+? Dans quel sport Francis Ngannou est-il devenu champion à l'UFC ? | MMA | Judo | Kickboxing | Lutte
+? Quel basketteur camerounais a été élu MVP de la NBA en 2023 ? | Joel Embiid | Pascal Siakam | Luc Mbah a Moute | Christian Koloko
+? Avec quelle équipe Pascal Siakam a-t-il été champion NBA en 2019 ? | Toronto Raptors | Golden State Warriors | Indiana Pacers | Miami Heat
+? Dans quelle épreuve Françoise Mbango a-t-elle été double championne olympique ? | Le triple saut | Le saut en longueur | Le 400 mètres | L'heptathlon
+? Quel relief gravit-on lors de la Course de l'espoir ? | Le mont Cameroun | Le mont Manengouba | Les monts Mandara | Le mont Oku
+? De quel pays vient le marathonien Eliud Kipchoge ? | Le Kenya | L'Éthiopie | L'Ouganda | La Tanzanie
+? Quel Éthiopien a gagné le marathon olympique de Rome en 1960, pieds nus ? | Abebe Bikila | Haile Gebreselassie | Mamo Wolde | Kenenisa Bekele
+? Quel joueur de père camerounais a remporté Roland-Garros en 1983 ? | Yannick Noah | Arthur Ashe | Jo-Wilfried Tsonga | Gaël Monfils
+? Quel est le surnom de l'équipe d'Afrique du Sud de rugby ? | Les Springboks | Les All Blacks | Les Wallabies | Les Pumas
+? Quel sport traditionnel, appelé laamb, passionne le Sénégal ? | La lutte | La course de pirogues | Le tir à l'arc | La course de chevaux
+? De quel pays vient Letsile Tebogo, champion olympique du 200 mètres en 2024 ? | Le Botswana | La Namibie | Le Kenya | Le Zimbabwe
+? De quel pays vient le cycliste Biniam Girmay ? | L'Érythrée | Le Rwanda | L'Éthiopie | Le Burkina Faso
+? Combien de joueurs une équipe de handball aligne-t-elle, gardien compris ? | 7 | 6 | 8 | 9
+
+@ Quel pays représente ou représentait {} ?
+le coureur Eliud Kipchoge = Kenya; le coureur Haile Gebrselassie = Éthiopie; le coureur Hicham El Guerrouj = Maroc; la triple-sauteuse Françoise Mbango = Cameroun; la sprinteuse Marie-Josée Ta Lou = Côte d'Ivoire; la sprinteuse Blessing Okagbare = Nigeria; le nageur Oussama Mellouli = Tunisie; la nageuse Kirsty Coventry = Zimbabwe; le sprinteur Letsile Tebogo = Botswana; le coureur Joshua Cheptegei = Ouganda; la coureuse Caster Semenya = Afrique du Sud; l'heptathlonienne Eunice Barber à ses débuts = Sierra Leone; le sauteur en hauteur Mutaz Barshim = Qatar; le sprinteur Usain Bolt = Jamaïque; le perchiste Armand Duplantis = Suède; la coureuse Sifan Hassan = Pays-Bas; le sauteur Hugues Fabrice Zango = Burkina Faso; le taekwondoïste Cheick Cissé = Côte d'Ivoire; la joueuse de tennis Ons Jabeur = Tunisie; le joueur de tennis Rafael Nadal = Espagne; le joueur de tennis Roger Federer = Suisse; le joueur de tennis Novak Djokovic = Serbie; la joueuse de tennis Naomi Osaka = Japon; la joueuse de tennis Iga Świątek = Pologne; le judoka Teddy Riner = France; le cycliste Tadej Pogačar = Slovénie; le cycliste Egan Bernal = Colombie; le basketteur Hakeem Olajuwon à sa naissance = Nigeria; le basketteur Giannis Antetokounmpo = Grèce; le basketteur Luka Dončić = Slovénie; le basketteur Nikola Jokić = Serbie; le basketteur Dikembe Mutombo = RD Congo; le basketteur Gorgui Dieng = Sénégal; le basketteur Bismack Biyombo = RD Congo; le boxeur Manny Pacquiao = Philippines; le boxeur Azumah Nelson = Ghana; le boxeur Oleksandr Usyk = Ukraine; le combattant Israel Adesanya, né au Nigeria, à l'UFC = Nouvelle-Zélande; le combattant Khabib Nurmagomedov = Russie; le combattant Conor McGregor = Irlande; le pilote Lewis Hamilton = Royaume-Uni; le pilote Max Verstappen = Pays-Bas; le pilote Ayrton Senna = Brésil; le pilote Michael Schumacher = Allemagne; le nageur Michael Phelps = États-Unis; la gymnaste Nadia Comăneci = Roumanie; la coureuse Faith Kipyegon = Kenya; le coureur Soufiane El Bakkali = Maroc; la gymnaste Kaylia Nemour = Algérie
+
+@ Quelle ville a accueilli les Jeux olympiques d'été de {} ?
+1896 = Athènes; 1912 = Stockholm; 1928 = Amsterdam; 1932 = Los Angeles; 1936 = Berlin; 1948 = Londres; 1952 = Helsinki; 1956 = Melbourne; 1960 = Rome; 1964 = Tokyo; 1968 = Mexico; 1972 = Munich; 1976 = Montréal; 1980 = Moscou; 1984 = Los Angeles; 1988 = Séoul; 1992 = Barcelone; 1996 = Atlanta; 2000 = Sydney; 2004 = Athènes; 2008 = Pékin; 2012 = Londres; 2016 = Rio de Janeiro; 2020, tenus en 2021 = Tokyo; 2024 = Paris
+
+@ Dans quelle ville évolue la franchise NBA des {} ?
+Lakers = Los Angeles; Bulls = Chicago; Celtics = Boston; Knicks = New York; Heat = Miami; Raptors = Toronto; Spurs = San Antonio; Mavericks = Dallas; Rockets = Houston; Nuggets = Denver; Suns = Phoenix; Bucks = Milwaukee; 76ers = Philadelphie; Warriors = San Francisco; Hawks = Atlanta; Pistons = Détroit; Grizzlies = Memphis; Kings = Sacramento; Cavaliers = Cleveland; Pelicans = La Nouvelle-Orléans; Trail Blazers = Portland; Hornets = Charlotte
+
+@ Quel sport pratique ou pratiquait {} ?
+Tiger Woods = Golf; Serena Williams = Tennis; Muhammad Ali = Boxe; Michael Jordan = Basket-ball; Jonah Lomu = Rugby; Nikola Karabatic = Handball; Simone Biles = Gymnastique; Magnus Carlsen = Échecs; Tony Hawk = Skateboard; Kelly Slater = Surf; Eddy Merckx = Cyclisme; Alain Prost = Formule 1; Valentino Rossi = Moto; Laure Manaudou = Natation; Wilfredo León = Volley-ball; Sébastien Loeb = Rallye automobile; Tom Brady = Football américain; Virat Kohli = Cricket; Babe Ruth = Baseball; Wayne Gretzky = Hockey sur glace; Francis Ngannou, avant ses combats de boxe = Arts martiaux mixtes; Siya Kolisi = Rugby; Ma Long = Tennis de table; Lin Dan = Badminton; Carl Lewis = Athlétisme; Lindsey Vonn = Ski alpin; Ronnie O'Sullivan = Snooker; Kōhei Uchimura = Gymnastique; Balla Gaye 2 = Lutte sénégalaise; Hakuhō = Sumo; Phil Taylor = Fléchettes
+
+@ Combien de joueurs une équipe aligne-t-elle sur le terrain {} ?
+de basket-ball = 5; de volley-ball = 6; de rugby à XV = 15; de rugby à sept = 7; de cricket = 11; de baseball en défense = 9; de beach-volley = 2; de hockey sur glace, gardien compris = 6; de futsal, gardien compris = 5; de rugby à XIII = 13; de football américain = 11; de netball = 7
+~ 8 | 10
+
+@ Dans quel sport utilise-t-on le terme {} ?
+« smash » avec un volant = Badminton; « panier à trois points » = Basket-ball; « essai transformé » = Rugby; « ippon » = Judo; « birdie » = Golf; « strike » avec des quilles = Bowling; « K.-O. technique » = Boxe; « échappée du peloton » = Cyclisme; « tie-break » et « revers slicé » = Tennis; « libéro » et « contre au filet » = Volley-ball; « jet de 7 mètres » = Handball; « pole position » = Formule 1; « home run » = Baseball; « touché » avec un fleuret = Escrime; « touchdown » = Football américain; « roque » = Échecs; « guidon et cheval d'arçons » = Gymnastique; « passage de témoin » = Athlétisme; « poomsae » = Taekwondo; « papillon » et « dos crawlé » = Natation; « piaffer » et « parcours d'obstacles » = Équitation; « volée de flèches » = Tir à l'arc
+
+@ Quel pays a remporté la Coupe du monde de rugby {} ?
+1987 = Nouvelle-Zélande; 1991 = Australie; 1995 = Afrique du Sud; 1999 = Australie; 2003 = Angleterre; 2007 = Afrique du Sud; 2011 = Nouvelle-Zélande; 2015 = Nouvelle-Zélande; 2019 = Afrique du Sud; 2023 = Afrique du Sud
+
+? Combien d'anneaux compte le drapeau olympique ? | 5 | 4 | 6 | 7
+? Quelle distance mesure un marathon ? | 42,195 km | 40 km | 41,8 km | 45 km
+? Combien de points vaut un essai au rugby à XV ? | 5 | 3 | 4 | 7
+? Combien d'épreuves compte le décathlon ? | 10 | 7 | 8 | 12
+? Combien d'épreuves compte l'heptathlon ? | 7 | 5 | 6 | 10
+? Combien de temps dure un quart-temps en NBA ? | 12 minutes | 10 minutes | 15 minutes | 20 minutes
+? Combien de temps dure un quart-temps en basket FIBA ? | 10 minutes | 8 minutes | 12 minutes | 15 minutes
+? Quelle est la hauteur d'un panier de basket ? | 3,05 m | 2,80 m | 3,20 m | 3,50 m
+? De quelle couleur est le maillot du leader du Tour de France ? | Jaune | Vert | Rose | Blanc
+? De quelle couleur est le maillot du leader du Tour d'Italie ? | Rose | Jaune | Vert | Rouge
+? Quel tournoi de tennis se joue sur gazon ? | Wimbledon | Roland-Garros | L'US Open | L'Open d'Australie
+? Quel tournoi du Grand Chelem se joue sur terre battue ? | Roland-Garros | Wimbledon | L'US Open | L'Open d'Australie
+? Dans quelle ville se joue l'US Open de tennis ? | New York | Miami | Los Angeles | Chicago
+? Quel art martial est né en Corée ? | Le taekwondo | Le judo | Le karaté | Le kung-fu
+? Dans quel pays le judo est-il né ? | Le Japon | La Chine | La Corée | La Thaïlande
+? Quel art martial afro-brésilien mêle danse et combat ? | La capoeira | Le krav-maga | Le sambo | Le muay-thaï
+? Quelle ceinture vient en premier au judo ? | Blanche | Jaune | Orange | Verte
+? Quelle course par étapes traverse le Cameroun à vélo ? | Le Grand Prix Chantal Biya | La Tropicale Amissa Bongo | Le Tour du Faso | Le Tour du Rwanda
+? Quelle course de montagne se dispute chaque année à Buea ? | La Course de l'espoir | Le Marathon des sables | La Diagonale des fous | Le Trail des Mandara
+? Combien de titres olympiques Françoise Mbango a-t-elle remportés ? | 2 | 1 | 3 | 4
+? Quel surnom porte Francis Ngannou ? | The Predator | The Lion | The Hammer | Iron Man
+? Quelle ligue de basket africaine a été lancée avec la NBA ? | La BAL | L'AfroLeague | La CAN | La NBL
+? Dans quelle ville s'est tenu le combat « Rumble in the Jungle » en 1974 ? | Kinshasa | Lagos | Nairobi | Johannesburg
+? Qui Muhammad Ali a-t-il battu à Kinshasa en 1974 ? | George Foreman | Joe Frazier | Sonny Liston | Ken Norton
+
+? Tous les combien d'années ont lieu les Jeux olympiques d'été ? | Tous les 4 ans | Tous les 2 ans | Tous les 3 ans | Tous les 5 ans
+? Quelle est la devise olympique avant l'ajout de « ensemble » ? | Plus vite, plus haut, plus fort | Un pour tous, tous pour un | La force et l'honneur | Jouer pour gagner

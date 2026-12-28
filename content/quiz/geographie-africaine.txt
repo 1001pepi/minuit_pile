@@ -1,0 +1,66 @@
+# Géographie africaine
+
+? Quel est le plus vaste pays d'Afrique ? | L'Algérie | La RD Congo | Le Soudan | La Libye
+? Quel est le pays le plus peuplé d'Afrique ? | Le Nigeria | L'Éthiopie | L'Égypte | La RD Congo
+? Dans quel pays se trouve le Kilimandjaro ? | La Tanzanie | Le Kenya | L'Ouganda | L'Éthiopie
+? Quel est le plus grand lac d'Afrique ? | Le lac Victoria | Le lac Tanganyika | Le lac Tchad | Le lac Malawi
+? Quel est le plus petit pays d'Afrique continentale ? | La Gambie | L'Eswatini | Djibouti | La Guinée-Bissau
+? Quel pays est entièrement entouré par l'Afrique du Sud ? | Le Lesotho | L'Eswatini | Le Botswana | Le Malawi
+? Quelle est la capitale du Nigeria ? | Abuja | Lagos | Kano | Ibadan
+? Quelle est la capitale du Burkina Faso ? | Ouagadougou | Bobo-Dioulasso | Niamey | Bamako
+? Entre quels pays se trouvent les chutes Victoria ? | La Zambie et le Zimbabwe | Le Kenya et la Tanzanie | L'Angola et la Namibie | L'Ouganda et le Rwanda
+? De quel pays Lilongwe est-elle la capitale ? | Le Malawi | La Zambie | Le Mozambique | Le Botswana
+? Quel pays n'a pas d'accès à la mer ? | Le Tchad | Le Togo | Le Bénin | Le Gabon
+? Quelles capitales se font face de part et d'autre du fleuve Congo ? | Kinshasa et Brazzaville | Bangui et Libreville | Luanda et Kinshasa | Kigali et Bujumbura
+? Quelle est la capitale de la Côte d'Ivoire ? | Yamoussoukro | Abidjan | Bouaké | San-Pédro
+
+@ Quelle est la capitale {} ?
+de l'Algérie = Alger; de l'Angola = Luanda; du Botswana = Gaborone; du Cap-Vert = Praia; de la Centrafrique = Bangui; des Comores = Moroni; du Congo-Brazzaville = Brazzaville; de la RD Congo = Kinshasa; de Djibouti = Djibouti-ville; de l'Égypte = Le Caire; de l'Érythrée = Asmara; de l'Éthiopie = Addis-Abeba; du Gabon = Libreville; de la Gambie = Banjul; du Ghana = Accra; de la Guinée = Conakry; de la Guinée-Bissau = Bissau; de la Guinée équatoriale depuis janvier 2026 = Ciudad de la Paz; du Kenya = Nairobi; du Lesotho = Maseru; du Liberia = Monrovia; de la Libye = Tripoli; de Madagascar = Antananarivo; du Mali = Bamako; du Maroc = Rabat; de Maurice = Port-Louis; de la Mauritanie = Nouakchott; du Mozambique = Maputo; de la Namibie = Windhoek; du Niger = Niamey; de l'Ouganda = Kampala; du Rwanda = Kigali; de Sao Tomé-et-Principe = São Tomé; du Sénégal = Dakar; des Seychelles = Victoria; de la Sierra Leone = Freetown; de la Somalie = Mogadiscio; du Soudan = Khartoum; du Soudan du Sud = Djouba; de la Tanzanie = Dodoma; du Tchad = N'Djamena; du Togo = Lomé; de la Tunisie = Tunis; de la Zambie = Lusaka; du Zimbabwe = Harare
+
+@ Dans quel pays se trouve la ville {} ?
+de Lagos = Nigeria; de Kumasi = Ghana; de Mombasa = Kenya; de Lubumbashi = RD Congo; de Casablanca = Maroc; d'Alexandrie = Égypte; de Durban = Afrique du Sud; de Benghazi = Libye; d'Oran = Algérie; de Sfax = Tunisie; de Bouaké = Côte d'Ivoire; de Bobo-Dioulasso = Burkina Faso; de Port-Gentil = Gabon; de Pointe-Noire = Congo-Brazzaville; de Cotonou = Bénin; de Saint-Louis, ancienne capitale coloniale = Sénégal; de Tombouctou = Mali; d'Agadez = Niger; de Dar es Salam = Tanzanie; de Bulawayo = Zimbabwe; de Beira = Mozambique; de Bata = Guinée équatoriale; de Moundou = Tchad; de Blantyre = Malawi; de Walvis Bay = Namibie; de Benguela = Angola; de Touba = Sénégal; de Marrakech = Maroc; de Goma = RD Congo; de Louxor = Égypte; de Kano = Nigeria; de Sokodé = Togo; de Kankan = Guinée; de Nouadhibou = Mauritanie; de Toamasina = Madagascar; d'Entebbe = Ouganda; de Kisumu = Kenya; de Constantine = Algérie; de Franceville = Gabon; de Bloemfontein = Afrique du Sud
+
+@ Dans quel pays se trouve {} ?
+l'île de Gorée = Sénégal; l'archipel de Zanzibar = Tanzanie; le delta de l'Okavango = Botswana; le mont Toubkal = Maroc; le cratère du Ngorongoro = Tanzanie; la dépression du Danakil, en grande partie = Éthiopie; la montagne de la Table = Afrique du Sud; le massif du Hoggar = Algérie; le massif du Tibesti, en grande partie = Tchad; le massif de l'Aïr = Niger; le plateau de Bandiagara = Mali; le lac Volta = Ghana; le lac Assal, point le plus bas d'Afrique = Djibouti; l'allée des Baobabs = Madagascar; la dune de Sossusvlei = Namibie; le volcan Nyiragongo = RD Congo; le désert de Lompoul = Sénégal; l'oasis de Siwa = Égypte; le Chott el-Jérid = Tunisie; la cité lacustre de Ganvié = Bénin; le lac Rose = Sénégal; le port de Mindelo = Cap-Vert; la structure de Richat, « œil du Sahara » = Mauritanie; la lagune Ébrié = Côte d'Ivoire
+
+@ Comment appelle-t-on les habitants {} ?
+du Niger = Les Nigériens; du Nigeria = Les Nigérians; de Madagascar = Les Malgaches; du Lesotho = Les Basothos; du Burkina Faso = Les Burkinabè; de Djibouti = Les Djiboutiens; du Botswana = Les Botswanais; de Maurice = Les Mauriciens; de la Mauritanie = Les Mauritaniens; du Cap-Vert = Les Cap-Verdiens; de l'Érythrée = Les Érythréens; des Comores = Les Comoriens; du Ghana = Les Ghanéens; de Yaoundé = Les Yaoundéens; de Douala = Les Doualais; de Kinshasa = Les Kinois; d'Abidjan = Les Abidjanais; de Bamako = Les Bamakois; de Brazzaville = Les Brazzavillois; du Caire = Les Cairotes
+
+@ Comment s'appelait autrefois {} ?
+le Burkina Faso = La Haute-Volta; le Bénin = Le Dahomey; le Ghana = La Côte-de-l'Or; le Zimbabwe = La Rhodésie du Sud; la Zambie = La Rhodésie du Nord; le Malawi = Le Nyassaland; le Botswana = Le Bechuanaland; le Lesotho = Le Basutoland; la RD Congo, de 1971 à 1997 = Le Zaïre; la Centrafrique = L'Oubangui-Chari; le Mali = Le Soudan français; l'Eswatini = Le Swaziland; l'Éthiopie = L'Abyssinie; la Namibie = Le Sud-Ouest africain; Djibouti = Le Territoire français des Afars et des Issas
+
+@ Quel nom portait autrefois la ville {} ?
+de N'Djamena = Fort-Lamy; de Harare = Salisbury; de Kinshasa = Léopoldville; de Maputo = Lourenço Marques; de Kisangani = Stanleyville; de Lubumbashi = Élisabethville; de Banjul = Bathurst; de Malabo = Santa Isabel; de Mbala, en Zambie = Abercorn
+
+@ Quel est le point culminant {} ?
+du Kenya = Le mont Kenya; de la Tanzanie = Le Kilimandjaro; de l'Éthiopie = Le Ras Dashen; du Maroc = Le djebel Toubkal; de l'Algérie = Le mont Tahat; du Tchad = L'Emi Koussi; de l'Égypte = Le mont Sainte-Catherine; de la RD Congo et de l'Ouganda = Le pic Marguerite; du Malawi = Le mont Mulanje; du Cap-Vert = Le Pico do Fogo; de La Réunion = Le piton des Neiges; des Comores = Le Karthala; du Rwanda = Le Karisimbi; de Madagascar = Le Maromokotro
+
+? Combien d'États compte l'Union africaine ? | 55 | 50 | 48 | 60
+? Quelle mer borde le nord de l'Afrique ? | La Méditerranée | La mer Noire | La mer Rouge | La mer d'Arabie
+? Quel océan borde l'est de l'Afrique ? | L'océan Indien | L'océan Atlantique | L'océan Pacifique | L'océan Austral
+? Quelle mer sépare l'Afrique de la péninsule Arabique ? | La mer Rouge | La Méditerranée | La mer Caspienne | La mer Noire
+? Quel canal relie la Méditerranée à la mer Rouge ? | Le canal de Suez | Le canal de Panama | Le canal du Mozambique | Le canal de Corinthe
+? Quel est le plus long fleuve d'Afrique ? | Le Nil | Le Congo | Le Niger | Le Zambèze
+? Dans quelle ville se rejoignent le Nil Blanc et le Nil Bleu ? | Khartoum | Le Caire | Kampala | Assouan
+? Dans quel pays le Nil Bleu prend-il sa source ? | L'Éthiopie | L'Ouganda | Le Soudan | Le Rwanda
+? Quel est le lac le plus profond d'Afrique ? | Le lac Tanganyika | Le lac Victoria | Le lac Malawi | Le lac Albert
+? Quel est le plus grand désert d'Afrique australe intérieure, partagé par le Botswana et ses voisins ? | Le Kalahari | Le Sahara | Le Namib | Le Chalbi
+? Quelle est la plus grande île d'Afrique ? | Madagascar | Zanzibar | Maurice | Bioko
+? Quel cap est le point le plus au sud de l'Afrique ? | Le cap des Aiguilles | Le cap de Bonne-Espérance | Le Cap-Vert | Le cap Bon
+? Quel fleuve forme une partie de la frontière entre le Sénégal et la Mauritanie ? | Le Sénégal | La Gambie | Le Niger | La Casamance
+? Quel fleuve traverse Bamako et Niamey ? | Le Niger | Le Sénégal | La Volta | Le Chari
+? Quel fleuve alimente les chutes Victoria ? | Le Zambèze | Le Limpopo | Le Congo | L'Orange
+? Quelle ligne imaginaire traverse le Gabon, le Kenya et l'Ouganda ? | L'équateur | Le tropique du Cancer | Le tropique du Capricorne | Le méridien de Greenwich
+? Combien de capitales officielles l'Afrique du Sud compte-t-elle ? | 3 | 1 | 2 | 4
+? Quel est le seul pays africain à avoir l'espagnol parmi ses langues officielles ? | La Guinée équatoriale | L'Angola | Le Cap-Vert | La Guinée-Bissau
+? Quel est le pays le plus récent d'Afrique, indépendant depuis 2011 ? | Le Soudan du Sud | L'Érythrée | La Namibie | Le Somaliland
+? Quelle île tunisienne est très prisée des vacanciers ? | Djerba | Gorée | Lamu | Bioko
+? Sur quelle île se trouve Malabo ? | Bioko | Annobón | Principe | Fernando de Noronha
+? Combien de pays partagent le lac Victoria ? | 3 | 2 | 4 | 5
+? Quel est le plus petit pays d'Afrique par la superficie ? | Les Seychelles | La Gambie | Les Comores | Djibouti
+
+? Quel fleuve sépare Kinshasa et Brazzaville ? | Le Congo | L'Ogooué | L'Oubangui | Le Kasaï
+? Quel est le principal fleuve du Gabon ? | L'Ogooué | Le Ntem | La Sanaga | Le Niari
+? Quel pays forme une enclave étroite dans le Sénégal ? | La Gambie | La Guinée-Bissau | Le Togo | Le Cap-Vert
+? Quels pays sépare le lac Kivu ? | La RD Congo et le Rwanda | Le Kenya et l'Ouganda | Le Malawi et la Zambie | Le Tchad et le Niger
+? Quel canal maritime sépare Madagascar du continent ? | Le canal du Mozambique | Le détroit de Bab-el-Mandeb | Le canal de Suez | Le golfe d'Aden

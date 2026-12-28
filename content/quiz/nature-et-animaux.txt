@@ -1,0 +1,65 @@
+# Nature et animaux
+
+? Quel est l'animal terrestre le plus rapide ? | Le guépard | Le lion | L'antilope springbok | L'autruche
+? Quelle grenouille du Cameroun est la plus grande du monde ? | La grenouille goliath | La grenouille taureau | La rainette géante | La grenouille léopard
+? Dans quelle région du Cameroun se trouve le parc national de Waza ? | L'Extrême-Nord | L'Est | Le Sud | L'Adamaoua
+? Quel animal, cousin de la girafe, ne vit à l'état sauvage qu'en RD Congo ? | L'okapi | Le bongo | Le gnou | Le zèbre
+? De quelle île les lémuriens sont-ils originaires ? | Madagascar | Zanzibar | Maurice | La Réunion
+? Quelle réserve camerounaise est inscrite au patrimoine mondial depuis 1987 ? | Le Dja | Le parc de la Bénoué | Korup | Campo-Ma'an
+? Quel est le plus grand oiseau du monde ? | L'autruche | L'émeu | L'aigle royal | Le marabout
+? Quel animal est au cœur de la grande migration du Serengeti ? | Le gnou | L'éléphant | La girafe | Le buffle
+? Quel arbre africain stocke l'eau dans son énorme tronc ? | Le baobab | L'acacia | L'iroko | Le moabi
+? Combien de cœurs possède une pieuvre ? | 3 | 1 | 2 | 8
+? Quel est le plus grand primate du monde ? | Le gorille | L'orang-outan | Le chimpanzé | Le mandrill
+? Combien de temps dure environ la gestation d'une éléphante ? | 22 mois | 9 mois | 14 mois | 30 mois
+? De quelle couleur est la peau d'un zèbre, sous ses poils ? | Noire | Blanche | Rose | Rayée
+
+@ Dans quel pays se trouve le parc ou la réserve {} ?
+de Waza = Cameroun; de Lobéké = Cameroun; du Serengeti = Tanzanie; du Masai Mara = Kenya; d'Amboseli = Kenya; de Tsavo = Kenya; Kruger = Afrique du Sud; d'Etosha = Namibie; de Chobe = Botswana; des Virunga = RD Congo; de la Garamba = RD Congo; de la Salonga = RD Congo; de Zakouma = Tchad; de l'Ennedi = Tchad; de la Pendjari = Bénin; du Niokolo-Koba = Sénégal; de la Comoé = Côte d'Ivoire; de Taï = Côte d'Ivoire; de la Lopé = Gabon; d'Ivindo = Gabon; de Loango = Gabon; d'Odzala-Kokoua = Congo-Brazzaville; de Nouabalé-Ndoki = Congo-Brazzaville; de Dzanga-Sangha = Centrafrique; de Bwindi = Ouganda; de Nyungwe = Rwanda; de l'Akagera = Rwanda; de Hwange = Zimbabwe; de Gorongosa = Mozambique; de Mole = Ghana; de Yankari = Nigeria; du Banc d'Arguin = Mauritanie; du Simien = Éthiopie; d'Ankarana = Madagascar; de Luangwa Sud = Zambie; de Yellowstone = États-Unis; de Banff = Canada; de Komodo = Indonésie; des îles Galápagos = Équateur
+
+@ Quel verbe désigne le cri {} ?
+de l'éléphant = Barrir; du lion = Rugir; du cheval = Hennir; de l'âne = Braire; du mouton = Bêler; de la grenouille = Coasser; du corbeau = Croasser; du serpent = Siffler; du loup = Hurler; de la vache = Meugler; du cochon = Grogner; du pigeon = Roucouler; de l'abeille = Bourdonner; du dindon = Glouglouter; de la poule = Caqueter; du canard = Cancaner; de la cigale = Striduler; du cerf = Bramer; de l'hyène = Ricaner; du moineau = Pépier; de l'hirondelle = Gazouiller; de la chouette = Hululer; du crocodile = Vagir; du chameau = Blatérer; du renard = Glapir
+
+@ Comment s'appelle le petit {} ?
+de la vache = Le veau; de la chèvre = Le chevreau; de la brebis = L'agneau; de la jument = Le poulain; de la truie = Le porcelet; du lion = Le lionceau; de l'éléphant = L'éléphanteau; du lièvre = Le levraut; de l'aigle = L'aiglon; du sanglier = Le marcassin; de l'ours = L'ourson; du canard = Le caneton; de l'oie = L'oison; de la girafe = Le girafeau; de la biche = Le faon; du renard = Le renardeau; du loup = Le louveteau; de la pintade = Le pintadeau; de la baleine = Le baleineau; de la grenouille = Le têtard; du chameau = Le chamelon; de la souris = Le souriceau; du dindon = Le dindonneau
+
+@ À quel groupe d'animaux appartient {} ?
+le dauphin = Mammifères; la chauve-souris = Mammifères; la baleine = Mammifères; le pangolin = Mammifères; le lamantin = Mammifères; l'ornithorynque = Mammifères; l'autruche = Oiseaux; le manchot = Oiseaux; le calao = Oiseaux; le varan = Reptiles; la tortue = Reptiles; le caméléon = Reptiles; le crocodile = Reptiles; le mamba = Reptiles; la grenouille goliath = Amphibiens; la salamandre = Amphibiens; le crapaud = Amphibiens; l'hippocampe = Poissons; le requin = Poissons; la raie manta = Poissons; le termite = Insectes; le moustique = Insectes; la libellule = Insectes; le scorpion = Arachnides; la tique = Arachnides; la mygale = Arachnides; le crabe = Crustacés; la crevette = Crustacés; le poulpe = Mollusques; l'escargot = Mollusques; la moule = Mollusques; le calmar = Mollusques
+
+@ De quoi se nourrit principalement {} ?
+le koala = De feuilles d'eucalyptus; le panda géant = De bambou; le fourmilier = De fourmis et de termites; la hyène tachetée = De viande; l'okapi = De feuilles et de pousses; le vautour = De charognes; le colibri = De nectar; le balbuzard pêcheur = De poisson; le moustique femelle avant de pondre = De sang; l'écureuil = De graines et de noix; la baleine bleue = De krill
+
+@ Quel animal {} ?
+est le plus grand de la planète = La baleine bleue; est le plus haut sur pattes, avec son long cou = La girafe; est le plus gros animal terrestre = L'éléphant d'Afrique; pique en vol à plus de 300 km/h = Le faucon pèlerin; construit des barrages = Le castor; change de couleur et bouge ses yeux séparément = Le caméléon; porte des écailles et se roule en boule, très braconné = Le pangolin; dort la tête en bas et vole = La chauve-souris; produit le miel = L'abeille; transmet le paludisme = L'anophèle; transmet la maladie du sommeil = La mouche tsé-tsé; possède trois cœurs et huit bras = Le poulpe; ressemble à un zèbre mais est cousin de la girafe = L'okapi; est, avec le bonobo, le plus proche cousin de l'homme = Le chimpanzé; est surnommé le vaisseau du désert = Le dromadaire; est l'emblème de l'équipe nationale du Cameroun = Le lion
+
+@ De quel arbre ou plante vient {} ?
+le chocolat = Le cacaoyer; l'huile rouge = Le palmier à huile; le beurre de karité = Le karité; le caoutchouc naturel = L'hévéa; le pain de singe = Le baobab; le bissap = L'hibiscus; le tapioca = Le manioc; l'attiéké = Le manioc; l'opium = Le pavot; le sucre de canne = La canne à sucre; la gomme arabique = L'acacia; la noix de coco = Le cocotier; la vanille = Une orchidée; le raphia = Le palmier raphia; la noix de cajou = L'anacardier; la quinine = Le quinquina; l'arachide = Une légumineuse; le djansang = Le ricinodendron; la prune africaine (safou) = Le safoutier
+
+? Combien de pattes a une araignée ? | 8 | 6 | 10 | 12
+? Combien de pattes a un insecte ? | 6 | 4 | 8 | 10
+? Combien de bosses a un dromadaire ? | 1 | 2 | 3 | 0
+? Quel gorille très menacé vit à la frontière du Cameroun et du Nigeria ? | Le gorille de la rivière Cross | Le gorille des montagnes | Le gorille de Grauer | Le gorille du Gabon
+? Où vit à l'état sauvage la grenouille goliath, la plus grosse du monde ? | Au Cameroun et en Guinée équatoriale | À Madagascar | En Amazonie | En Australie
+? Quel grand singe vit uniquement en RD Congo ? | Le bonobo | Le chimpanzé | Le gorille | Le mandrill
+? Quel primate au museau bleu et rouge vit au Cameroun et au Gabon ? | Le mandrill | Le vervet | Le bonobo | Le lémurien
+? Où vivent les lémuriens à l'état sauvage ? | À Madagascar | Au Kenya | Au Brésil | À Bornéo
+? Quel animal est un « Big Five » africain ? | Le buffle | La girafe | Le zèbre | L'hippopotame
+? Lequel de ces animaux ne fait PAS partie des « Big Five » ? | L'hippopotame | Le lion | Le rhinocéros | Le léopard
+? Comment appelle-t-on un animal actif la nuit ? | Nocturne | Diurne | Hibernant | Grégaire
+? Comment appelle-t-on un animal qui mange de tout ? | Omnivore | Carnivore | Herbivore | Insectivore
+? Quel est le deuxième plus grand massif de forêt tropicale au monde ? | Le bassin du Congo | L'Amazonie | Bornéo | La Nouvelle-Guinée
+? Quel arbre géant est l'emblème du Sénégal ? | Le baobab | L'iroko | Le sapelli | Le fromager
+
+? Quel animal d'eau douce est le mammifère le plus lourd des fleuves africains ? | L'hippopotame | Le lamantin | La loutre | Le buffle
+? Quel serpent africain à la gueule noire est redouté pour sa rapidité ? | Le mamba noir | Le python royal | La couleuvre | Le boa
+? Quel oiseau perroquet gris à queue rouge vit au Cameroun ? | Le gris du Gabon | L'ara bleu | Le cacatoès | La perruche ondulée
+? Comment appelle-t-on un groupe de poissons ? | Un banc | Un essaim | Un troupeau | Une harde
+? Combien d'estomacs ou compartiments compte celui d'une vache ? | 4 | 1 | 2 | 6
+? Quel est le seul mammifère capable de vol battu ? | La chauve-souris | L'écureuil volant | Le galago | Le colugo
+
+? Quel animal africain a une corne en kératine sur le nez ? | Le rhinocéros | Le buffle | Le phacochère | L'antilope
+? Combien de temps un œuf de poule met-il environ à éclore ? | 21 jours | 7 jours | 40 jours | 60 jours
+? Qui, chez l'hippocampe, porte les petits ? | Le mâle | La femelle | Les deux ensemble | Aucun, ils naissent dans un nid
+? De quelle couleur est la peau de l'ours polaire sous son pelage ? | Noire | Blanche | Rose | Grise
+? Comment appelle-t-on le logis des abeilles ? | La ruche | La tanière | Le terrier | La volière
+? Quel insecte bâtit de hautes cathédrales de terre en savane ? | Le termite | L'abeille | La sauterelle | Le hanneton

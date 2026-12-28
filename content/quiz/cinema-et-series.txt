@@ -1,0 +1,65 @@
+# Cinéma et séries
+
+? Dans quelle ville se tient le FESPACO ? | Ouagadougou | Dakar | Carthage | Abidjan
+? Comment surnomme-t-on l'industrie du cinéma nigérian ? | Nollywood | Naijawood | Bollywood | Riverwood
+? De quel pays fictif Black Panther est-il le roi ? | Le Wakanda | Le Zamunda | Le Genovia | La Latvérie
+? Quel cinéaste sénégalais est souvent appelé « le père du cinéma africain » ? | Ousmane Sembène | Djibril Diop Mambéty | Souleymane Cissé | Safi Faye
+? Que signifie « simba » en swahili ? | Lion | Roi | Ami | Courage
+? Quelle sorcière Kirikou affronte-t-il ? | Karaba | Yennenga | Zira | Kandaka
+? Pour quel film Lupita Nyong'o a-t-elle reçu un Oscar ? | 12 Years a Slave | Black Panther | Us | Queen of Katwe
+? Quel cinéaste a réalisé « Timbuktu » ? | Abderrahmane Sissako | Mahamat-Saleh Haroun | Idrissa Ouédraogo | Moussa Touré
+? Quel Camerounais a réalisé « Quartier Mozart » ? | Jean-Pierre Bekolo | Bassek Ba Kobhio | Jean-Marie Teno | Daniel Kamwa
+? De quel pays vient le film « Tsotsi », Oscar du meilleur film étranger en 2006 ? | L'Afrique du Sud | Le Nigeria | Le Kenya | L'Égypte
+? Comment s'appelle le grand prix du FESPACO ? | L'Étalon de Yennenga | Le Tanit d'or | Le Lion d'or | L'Éléphant d'or
+? Dans « Un prince à New York », de quel pays imaginaire vient Akeem ? | Le Zamunda | Le Wakanda | Le Matobo | Le Sangala
+? Dans quel pays Ladj Ly a-t-il situé son film « Les Misérables » (2019) ? | La France | Le Mali | La Belgique | Le Sénégal
+
+@ Qui a réalisé {} ?
+« Yeelen » = Souleymane Cissé; « Tilaï » = Idrissa Ouedraogo; « Touki Bouki » = Djibril Diop Mambéty; « La Noire de… » = Ousmane Sembène; « Moolaadé » = Ousmane Sembène; « Muna Moto » = Jean-Pierre Dikongué-Pipa; « Les Saignantes » = Jean-Pierre Bekolo; « Atlantique » = Mati Diop; « Un homme qui crie » = Mahamat-Saleh Haroun; « Chronique des années de braise » = Mohammed Lakhdar-Hamina; « Indigènes » = Rachid Bouchareb; « Black Panther » = Ryan Coogler; « Mon nom est Tsotsi » = Gavin Hood; « District 9 » = Neill Blomkamp; « Lumumba » = Raoul Peck; « Hyènes » = Djibril Diop Mambéty; « Malcolm X » = Spike Lee; « Get Out » = Jordan Peele; « Titanic » = James Cameron; « Avatar » = James Cameron; « Jurassic Park » = Steven Spielberg; « Inception » = Christopher Nolan; « Pulp Fiction » = Quentin Tarantino; « Le Parrain » = Francis Ford Coppola; « Les Affranchis » = Martin Scorsese; « Psychose » = Alfred Hitchcock; « Gladiator » = Ridley Scott; « Les Temps modernes » = Charlie Chaplin; « Star Wars » en 1977 = George Lucas; « Le Seigneur des anneaux » au cinéma = Peter Jackson; « Parasite » = Bong Joon-ho; « Le Cinquième Élément » = Luc Besson; « Les Misérables » en 2019 = Ladj Ly; « Barbie » = Greta Gerwig; « Dune » en 2021 = Denis Villeneuve; « Le Voyage de Chihiro » = Hayao Miyazaki; « Les Sept Samouraïs » = Akira Kurosawa; « Fast and Furious 7 » = James Wan
+
+@ De quel pays est originaire l'acteur ou l'actrice {} ?
+Lupita Nyong'o = Kenya; Charlize Theron = Afrique du Sud; Djimon Hounsou = Bénin; Genevieve Nnaji = Nigeria; Emil Abossolo-Mbo = Cameroun; Isaach de Bankolé = Côte d'Ivoire; Omar Sharif = Égypte; Barkhad Abdi = Somalie; Penélope Cruz = Espagne; Jackie Chan = Hong Kong; Arnold Schwarzenegger, à sa naissance = Autriche; Shah Rukh Khan = Inde; Hugh Jackman = Australie; Jim Carrey = Canada; Mads Mikkelsen = Danemark; Sophia Loren = Italie; Jean-Claude Van Damme = Belgique; Daniel Craig = Royaume-Uni; Denzel Washington = États-Unis; Saoirse Ronan, qui a grandi à Dublin = Irlande; Gal Gadot = Israël; Lee Jung-jae = Corée du Sud; Wagner Moura = Brésil; Omar Sy = France; Gael García Bernal = Mexique; Milla Jovovich, née à Kiev = Ukraine
+
+@ Quel acteur ou quelle actrice incarne {} ?
+T'Challa dans « Black Panther » = Chadwick Boseman; Killmonger dans « Black Panther » = Michael B. Jordan; Iron Man chez Marvel = Robert Downey Jr.; Thor chez Marvel = Chris Hemsworth; Captain Marvel = Brie Larson; Wonder Woman en 2017 = Gal Gadot; Neo dans « Matrix » = Keanu Reeves; Morpheus dans « Matrix » en 1999 = Laurence Fishburne; Jack Dawson dans « Titanic » = Leonardo DiCaprio; Rose dans « Titanic » = Kate Winslet; Forrest Gump = Tom Hanks; Jack Sparrow = Johnny Depp; Harry Potter = Daniel Radcliffe; Hermione Granger = Emma Watson; Rocky Balboa = Sylvester Stallone; Terminator = Arnold Schwarzenegger; Indiana Jones = Harrison Ford; Maximus dans « Gladiator » = Russell Crowe; Mr. Bean = Rowan Atkinson; Walter White dans « Breaking Bad » = Bryan Cranston; le Joker dans « The Dark Knight » = Heath Ledger; Deadpool = Ryan Reynolds; Wolverine dans « X-Men » = Hugh Jackman; Driss dans « Intouchables » = Omar Sy; Nelson Mandela dans « Invictus » = Morgan Freeman; Idi Amin Dada dans « Le Dernier Roi d'Écosse » = Forest Whitaker; Dominic Toretto = Vin Diesel; Ethan Hunt dans « Mission : Impossible » = Tom Cruise; Paul Rusesabagina dans « Hotel Rwanda » = Don Cheadle; Solomon Northup dans « Twelve Years a Slave » = Chiwetel Ejiofor; Will, le prince de Bel-Air = Will Smith; Mercredi Addams dans « Mercredi » = Jenna Ortega; Barbie en 2023 = Margot Robbie
+
+@ Dans quel pays se tient le festival de cinéma suivant : {} ?
+le Fespaco = Burkina Faso; Cannes = France; Écrans noirs = Cameroun; la Mostra de Venise = Italie; la Berlinale = Allemagne; les Journées cinématographiques de Carthage = Tunisie; Sundance = États-Unis; Locarno = Suisse; Toronto = Canada; Saint-Sébastien = Espagne; Durban = Afrique du Sud; Clap Ivoire = Côte d'Ivoire
+
+@ De quel pays vient la série {} ?
+« Ma famille » d'Akissi Delta = Côte d'Ivoire; « Maîtresse d'un homme marié » = Sénégal; « Les Bobodiouf » = Burkina Faso; « Squid Game » = Corée du Sud; « La Casa de papel » = Espagne; « Dark » = Allemagne; « Lupin » = France; « Peaky Blinders » = Royaume-Uni; « Stranger Things » = États-Unis; « Blood & Water » = Afrique du Sud; « Paranormal » = Égypte; « El Marginal » = Argentine; « Gomorra » = Italie; « The King's Affection » = Corée du Sud; « Borgen » = Danemark; « The Office » dans sa version d'origine = Royaume-Uni; « C'est la vie ! » = Sénégal
+
+@ Dans quelle série trouve-t-on {} ?
+le personnage d'Eleven (Onze) = Stranger Things; Jon Snow et Daenerys = Game of Thrones; Rachel, Ross et Joey = Friends; Olivia Pope = Scandal; Annalise Keating = Murder; Meredith Grey = Grey's Anatomy; Michael Scofield = Prison Break; Jack Bauer = 24 Heures chrono; Tokyo, Berlin et le Professeur = La Casa de papel; Thomas Shelby = Peaky Blinders; Sheldon Cooper = The Big Bang Theory; James « Ghost » St. Patrick = Power; Cookie Lyon = Empire; Homer et Bart = Les Simpson; Rick Grimes = The Walking Dead; Assane Diop = Lupin; Seong Gi-hun, joueur 456 = Squid Game; Dexter Morgan, expert en sang = Dexter; Saul Goodman dès 2009 = Breaking Bad; la famille Roy et son empire médiatique = Succession; la princesse Diana et Elizabeth II = The Crown; Michael Kyle, père de famille = Ma famille d'abord; Geralt de Riv = The Witcher; Joel et Ellie = The Last of Us
+
+@ Quel studio ou réseau associe-t-on à {} ?
+« Toy Story » = Pixar; « Shrek » = DreamWorks; « Le Voyage de Chihiro » = Ghibli; « L'Âge de glace » = Blue Sky; « Moi, moche et méchant » = Illumination; « Le Monde de Nemo » = Pixar; « Kung Fu Panda » = DreamWorks; « Mon voisin Totoro » = Ghibli; « La Reine des neiges » = Walt Disney Animation; « Les Minions » = Illumination; « Madagascar », le film = DreamWorks; « Vaiana » = Walt Disney Animation; « Ratatouille » = Pixar; « Game of Thrones » = HBO
+
+? Quel est le nom du cinéma hindi de Bombay ? | Bollywood | Nollywood | Ghollywood | Lollywood
+? Quelle est la récompense suprême du Festival de Cannes ? | La Palme d'or | Le Lion d'or | L'Ours d'or | Le César
+? Quelle est la récompense suprême de la Mostra de Venise ? | Le Lion d'or | La Palme d'or | L'Ours d'or | L'Étalon d'or
+? Quels prix récompensent le cinéma français ? | Les César | Les Goya | Les BAFTA | Les Emmy
+? Quels prix récompensent la télévision américaine ? | Les Emmy Awards | Les Tony Awards | Les Grammy Awards | Les Goya
+? Dans quel pays imaginaire se passe « Black Panther » ? | Le Wakanda | Le Zamunda | La Sokovie | Le Genosha
+? Quel métal précieux fait la richesse du Wakanda ? | Le vibranium | L'adamantium | Le mithril | L'uranium
+? Comment s'appelle le père de Simba ? | Mufasa | Scar | Rafiki | Zazu
+? Que signifie « Hakuna matata » ? | Il n'y a pas de problème | Bonne nuit | Longue vie au roi | Allons-y
+? De quelle langue vient « Hakuna matata » ? | Le swahili | Le zoulou | Le lingala | L'haoussa
+? Quel film d'animation suit un rat cuisinier à Paris ? | Ratatouille | Stuart Little | Souris City | Madagascar
+? Quel film a reçu l'Oscar du meilleur film en 2020, une première pour un film non anglophone ? | Parasite | Roma | 1917 | Joker
+? Quel numéro porte James Bond ? | 007 | 005 | 009 | 700
+? Dans quelle ville fictive vit Batman ? | Gotham City | Metropolis | Star City | Springfield
+? Combien y a-t-il de films « Harry Potter » dans la saga principale ? | 8 | 6 | 7 | 9
+? Quel film sénégalais de 1972 suit Mory et Anta, qui rêvent de Paris ? | Touki Bouki | Xala | Mandabi | Hyènes
+? Quel long métrage raconte l'histoire de footballeuses anglo-indiennes et de Jess ? | Joue-la comme Beckham | Goal ! | Shaolin Soccer | Bliss
+? Dans quel pays se déroule principalement « Coco » de Pixar ? | Le Mexique | La Colombie | Le Brésil | L'Espagne
+
+? Quel cinéaste tchadien a réalisé « Daratt » et « Lingui » ? | Mahamat-Saleh Haroun | Abderrahmane Sissako | Issa Serge Coelo | Souleymane Cissé
+? Quel film mauritanien a gagné sept César en 2015 ? | Timbuktu | Bamako | Atlantique | Hyènes
+? Tous les combien d'années le Fespaco a-t-il lieu ? | Tous les deux ans | Chaque année | Tous les trois ans | Tous les quatre ans
+? Quel est le nom du vaisseau de Han Solo ? | Le Faucon Millenium | L'Enterprise | Le Nautilus | Le Black Pearl
+? Quel poisson cherche-t-on dans un célèbre film de Pixar de 2003 ? | Nemo | Dory | Polochon | Marlin
+? Quelle est la couleur de la pilule que Neo avale dans « Matrix » ? | Rouge | Bleue | Verte | Jaune
+? Comment s'appelle le bonhomme de neige de « La Reine des neiges » ? | Olaf | Sven | Kristoff | Hans
+? Quel est le prénom de la reine aux pouvoirs de glace chez Disney ? | Elsa | Anna | Raiponce | Mérida
+? Combien de pierres d'infinité Thanos veut-il réunir ? | 6 | 4 | 5 | 7

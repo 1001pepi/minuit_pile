@@ -1,0 +1,48 @@
+# Langues et cultures
+
+? Que signifie « hakuna matata » en swahili ? | Pas de problème | Bonne année | Bon appétit | À demain
+? Quel peuple célèbre le Ngondo au bord du Wouri ? | Les Sawa | Les Bamoun | Les Beti | Les Peuls
+? Quel peuple célèbre le Nguon, inscrit au patrimoine de l'UNESCO en 2023 ? | Les Bamoun | Les Sawa | Les Bakweri | Les Toupouri
+? En camfranglais, que veut dire avoir quelque chose « au njoh » ? | L'avoir gratuitement | L'avoir en retard | L'avoir volé | L'avoir à crédit
+? En camfranglais, que fait quelqu'un qui « wanda » ? | Il s'étonne | Il danse | Il dort | Il ment
+? Que signifie « akwaba » en Côte d'Ivoire ? | Bienvenue | Merci | Au revoir | Santé
+? Quel mot wolof désigne l'hospitalité sénégalaise ? | Teranga | Ubuntu | Harambee | Ujamaa
+? Quel tissu brodé et coloré est emblématique des Grassfields du Cameroun ? | Le toghu | Le bogolan | Le kente | Le raphia
+? De quel pays vient le bogolan, tissu teint à la terre ? | Le Mali | Le Ghana | Le Maroc | Le Kenya
+? De quel pays le kente est-il un tissu emblématique ? | Le Ghana | Le Sénégal | Le Cameroun | Le Rwanda
+? Quelle ample robe traditionnelle portent les femmes sawa ? | Le kaba | Le boubou | Le caftan | Le haïk
+? Environ combien de langues parle-t-on au Cameroun ? | Plus de 200 | Une vingtaine | Une cinquantaine | Plus de 1 000
+
+@ Dans quel pays parle-t-on surtout {} ?
+le wolof = Sénégal; le bambara = Mali; le malgache = Madagascar; l'amharique = Éthiopie; le kinyarwanda = Rwanda; le kirundi = Burundi; le shona = Zimbabwe; le twi = Ghana; l'éwondo = Cameroun; le bassa'a = Cameroun; le ghomala' = Cameroun; le yoruba = Nigeria; l'igbo = Nigeria; le baoulé = Côte d'Ivoire; le dioula de Bouaké = Côte d'Ivoire; le mooré = Burkina Faso; le fon = Bénin; l'éwé, avec le Ghana = Togo; le sango = Centrafrique; le zoulou = Afrique du Sud; le xhosa = Afrique du Sud; l'umbundu = Angola; le luganda = Ouganda; le kikuyu = Kenya; le tigrinya, avec l'Éthiopie = Érythrée; le créole mauricien = Maurice; le sérère = Sénégal; le mandarin = Chine; l'hébreu = Israël; le tagalog = Philippines; le persan = Iran; le hindi = Inde; le catalan = Espagne; le quechua = Pérou; le maori = Nouvelle-Zélande; le magyar = Hongrie; le finnois = Finlande; le khmer = Cambodge; le créole haïtien = Haïti; le guarani = Paraguay
+
+@ Dans quelle langue dit-on merci ainsi : « {} » ?
+Asante = Swahili; Jërëjëf = Wolof; Aw ni cé (i ni cé) = Bambara; Matondo = Lingala; Na gode = Haoussa; Shukran = Arabe; Misaotra = Malgache; Ameseginalehu = Amharique; Ngiyabonga = Zoulou; Danke = Allemand; Grazie = Italien; Obrigado = Portugais; Gracias = Espagnol; Arigatō = Japonais; Spasibo = Russe; Xièxie = Chinois; Kamsahamnida = Coréen; Teşekkürler = Turc; Efcharistó = Grec; Tack = Suédois; Dziękuję = Polonais; Dhanyavaad = Hindi; Terima kasih = Indonésien; Akiba = Éwondo; Daalu = Igbo; Murakoze = Kinyarwanda; Medaase = Twi; Takk = Norvégien; Köszönöm = Hongrois
+
+@ Dans quelle langue dit-on bonjour ainsi : « {} » ?
+Jambo = Swahili; Mbote = Lingala; Sannu = Haoussa; Sawubona = Zoulou; Guten Tag = Allemand; Buongiorno = Italien; Bom dia = Portugais; Buenos días = Espagnol; Konnichiwa = Japonais; Nǐ hǎo = Chinois; Annyeonghaseyo = Coréen; Merhaba = Turc; Namaste = Hindi; Salam aleykoum = Arabe; Shalom = Hébreu; Kaliméra = Grec; Dobry dzień = Polonais; Goedendag = Néerlandais; Sawasdee = Thaï; Xin chào = Vietnamien; Aloha = Hawaïen; Muraho = Kinyarwanda
+
+@ Dans quelle région du Cameroun vit traditionnellement le peuple {} ?
+bamiléké = Ouest; bamoun = Ouest; duala = Littoral; béti-éwondo = Centre; boulou = Sud; batanga, sur la côte = Sud; bakweri = Sud-Ouest; bafut = Nord-Ouest; nso = Nord-Ouest; mafa = Extrême-Nord; toupouri = Extrême-Nord; massa = Extrême-Nord; gbaya, vers Bertoua = Est; mboum = Adamaoua; bayangi = Sud-Ouest; maka = Est; bakossi = Sud-Ouest; kotoko = Extrême-Nord; bafia = Centre; bakoko, vers Édéa = Littoral
+
+@ Que veut dire, en camfranglais ou en argot camerounais, « {} » ?
+le ngata = La prison; le mbom = Le gars; la nga = La fille; le kwat = Le quartier; tchop = Manger; go = Partir; le njoh = La gratuité; le mbeng = L'Europe ou la France; le mbenguiste = Celui qui vit en Europe; le bendskin = La moto-taxi; le pater = Le père; la remé = La mère; les dos = L'argent; tchatcher = Parler; le bao = Le riche; wanda = S'étonner; ya mo (« je ya mo ») = Aimer; le call-box = Le point d'appel téléphonique; le tuyau = La bonne information; le mapan = Le raccourci entre les maisons; tcha = Attraper; le bensikineur = Le conducteur de moto-taxi
+
+@ De quel pays vient cette tradition ou ce vêtement : {} ?
+le kimono = Japon; le kilt = Écosse; le sari = Inde; le poncho andin = Pérou; le sombrero = Mexique; le hanbok = Corée du Sud; l'áo dài = Viêt Nam; le Ngondo = Cameroun; le Nguon = Cameroun; le toghu brodé = Cameroun; le ndop bleu et blanc = Cameroun; le bogolan = Mali; le faso dan fani = Burkina Faso; le gele, foulard noué yoruba = Nigeria; la fête du Meskel = Éthiopie; le carnaval de Rio = Brésil; l'Oktoberfest = Allemagne; la San Fermín, avec ses lâchers de taureaux = Espagne; le Jour des morts et ses crânes en sucre = Mexique; la danse intore = Rwanda; les lamb, combats de lutte avec frappe = Sénégal; la Saint-Patrick = Irlande; le festival vodoun de Ouidah = Bénin; le caftan de Fès = Maroc; les masques gèlèdè, avec le Nigeria = Bénin; la danse gumboot des mineurs = Afrique du Sud
+
+@ Que signifie l'expression {} ?
+« poser un lapin » = Ne pas venir à un rendez-vous; « avoir le cafard » = Être déprimé; « casser les pieds » = Ennuyer quelqu'un; « donner sa langue au chat » = Renoncer à deviner; « avoir un poil dans la main » = Être paresseux; « tomber dans les pommes » = S'évanouir; « coûter les yeux de la tête » = Être très cher; « avoir la main verte » = Savoir s'occuper des plantes; « mettre les pieds dans le plat » = Aborder maladroitement un sujet délicat; « vendre la mèche » = Révéler un secret; « avoir d'autres chats à fouetter » = Avoir plus important à faire; « raconter des salades » = Mentir; « avoir le bras long » = Avoir de l'influence; « jeter l'éponge » = Abandonner; « passer du coq à l'âne » = Changer brusquement de sujet; « avoir un chat dans la gorge » = Être enroué; « prendre ses jambes à son cou » = S'enfuir
+
+@ Quelle est la langue officielle ou principale {} ?
+du Brésil = Le portugais; de l'Angola = Le portugais; du Mozambique = Le portugais; de l'Argentine = L'espagnol; du Mexique = L'espagnol; de l'Autriche = L'allemand; de l'Égypte = L'arabe; de l'Iran = Le persan; du Ghana, dans l'administration = L'anglais; de l'Australie = L'anglais; du Gabon, dans l'administration = Le français; du Bénin, dans l'administration = Le français
+
+? Que signifie « Ubuntu » dans la philosophie d'Afrique australe ? | Je suis parce que nous sommes | Le temps, c'est de l'argent | La terre est ronde | Sois libre
+? Combien de lettres compte l'alphabet français ? | 26 | 24 | 25 | 28
+? Dans quel sens lit-on l'arabe ? | De droite à gauche | De gauche à droite | De haut en bas | De bas en haut
+? Quel roi bamoun a créé une écriture originale ? | Le sultan Njoya | Le fon Abumbi | Rudolf Manga Bell | Charles Atangana
+? Quelle fête marque la fin du ramadan ? | L'Aïd el-Fitr | L'Aïd el-Adha | Le Mawlid | L'Achoura
+
+? Quel mot swahili signifie « liberté » ou « indépendance » ? | Uhuru | Safari | Simba | Rafiki
+? Quel mot swahili signifie « lion » ? | Simba | Tembo | Twiga | Duma
+? Que signifie « safari » en swahili ? | Voyage | Chasse | Animal | Savane

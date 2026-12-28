@@ -1,0 +1,238 @@
+# Logique et calcul
+
+? Combien font 15 % de 200 ? | 30 | 15 | 20 | 45
+? Quel nombre continue la suite 1, 1, 2, 3, 5, 8 ? | 13 | 11 | 12 | 16
+? Combien font 12 × 12 ? | 144 | 124 | 132 | 154
+? Combien de minutes y a-t-il entre 22 h 35 et minuit ? | 85 | 75 | 95 | 105
+? Un bâton et une balle coûtent 1 100 F. Le bâton coûte 1 000 F de plus. Combien coûte la balle ? | 50 F | 100 F | 10 F | 150 F
+? Combien de côtés un hexagone possède-t-il ? | 6 | 5 | 7 | 8
+? Quel est le plus petit nombre premier ? | 2 | 1 | 3 | 0
+? Tu dépasses le deuxième d'une course. À quelle place es-tu ? | Deuxième | Premier | Troisième | Avant-dernier
+? Combien font 7 + 7 × 0 ? | 7 | 0 | 14 | 49
+? Quel nombre continue la suite 2, 6, 12, 20, 30 ? | 42 | 36 | 40 | 44
+? 10 amis trinquent tous une fois entre eux. Combien de tintements entend-on ? | 45 | 100 | 90 | 50
+? Quelle est la racine carrée de 169 ? | 13 | 12 | 14 | 17
+? Trois ouvriers creusent trois trous en trois heures. En combien de temps six ouvriers creusent-ils six trous ? | 3 heures | 6 heures | 1 heure 30 | 12 heures
+? Combien de minutes y a-t-il dans une journée ? | 1 440 | 1 240 | 1 400 | 2 400
+? Combien de secondes y a-t-il dans une heure ? | 3 600 | 360 | 6 000 | 3 000
+? Combien de degrés mesure la somme des angles d'un triangle ? | 180° | 90° | 270° | 360°
+? Combien de faces a un cube ? | 6 | 4 | 8 | 12
+? Combien d'arêtes a un cube ? | 12 | 6 | 8 | 10
+? Combien de sommets a un cube ? | 8 | 6 | 10 | 12
+? Combien de côtés a un octogone ? | 8 | 6 | 7 | 10
+? Lequel de ces nombres est premier ? | 29 | 21 | 27 | 33
+? Lequel de ces nombres n'est PAS premier ? | 51 | 47 | 53 | 59
+? Combien vaut la moitié du double de 50 ? | 50 | 25 | 100 | 75
+? Combien de fois le chiffre 9 apparaît-il de 1 à 100 ? | 20 | 10 | 11 | 19
+? Quel nombre continue la suite 1, 4, 9, 16 ? | 25 | 20 | 24 | 36
+? Quel nombre continue la suite 100, 90, 81, 73 ? | 66 | 64 | 65 | 67
+? Quelle lettre continue la suite L, M, M, J, V ? | S | D | M | A
+? Quelle lettre continue la suite J, F, M, A, M ? | J | A | S | M
+? Quelle lettre continue la suite U, D, T, Q, C ? | S | H | N | D
+? Si 5 machines font 5 objets en 5 minutes, combien de temps faut-il à 100 machines pour 100 objets ? | 5 minutes | 100 minutes | 20 minutes | 1 minute
+? Des nénuphars doublent de surface chaque jour et couvrent le lac en 48 jours. Quand en couvrent-ils la moitié ? | Le 47e jour | Le 24e jour | Le 36e jour | Le 46e jour
+? Un fermier a 17 moutons. Tous meurent sauf 9. Combien lui en reste-t-il ? | 9 | 8 | 17 | 0
+? Le père de Marie a cinq filles : Lala, Lele, Lili, Lolo et… ? | Marie | Lulu | Lala | Lola
+? Combien de mois ont 28 jours ? | 12 | 1 | 11 | 4
+? Qu'est-ce qui pèse le plus : 1 kg de plumes ou 1 kg de fer ? | Ils pèsent pareil | Le fer | Les plumes | Cela dépend de la taille
+? Si avant-hier était mardi, quel jour sera demain ? | Vendredi | Jeudi | Samedi | Mercredi
+? Si demain est dimanche, quel jour était-ce hier ? | Vendredi | Jeudi | Samedi | Lundi
+? Ali est plus grand que Bih, qui est plus grand que Cédric. Qui est le plus petit ? | Cédric | Bih | Ali | On ne peut pas savoir
+? Un escargot monte 3 m le jour et glisse de 2 m la nuit. En combien de jours atteint-il le haut d'un puits de 5 m ? | 3 | 5 | 4 | 2
+? Combien de poignées de main s'échangent 5 personnes si chacune salue toutes les autres une fois ? | 10 | 20 | 15 | 25
+? Combien de matchs faut-il pour désigner un vainqueur parmi 16 équipes en élimination directe ? | 15 | 16 | 8 | 14
+? Combien de coupes droites faut-il pour découper un bâton en 6 morceaux ? | 5 | 6 | 4 | 3
+? Tu prends un comprimé toutes les 30 minutes, et tu en as 3. Combien de temps dure la prise, du premier au dernier ? | 1 heure | 1 h 30 | 2 heures | 30 minutes
+? Une horloge met 5 secondes pour sonner 6 coups. Combien de temps met-elle pour en sonner 12 ? | 11 secondes | 10 secondes | 12 secondes | 9 secondes
+? Quel angle forment les aiguilles d'une horloge à 3 heures pile ? | 90° | 60° | 45° | 120°
+? Combien d'heures y a-t-il dans une semaine ? | 168 | 144 | 148 | 172
+? Quel mot est l'intrus ? | Carotte | Mangue | Papaye | Goyave
+? Quelle ville est l'intruse ? | Libreville | Douala | Garoua | Bertoua
+? Quel nombre est l'intrus parmi ces quatre ? | 35 | 16 | 25 | 49
+? Un avion s'écrase juste sur une frontière. Où enterre-t-on les survivants ? | Nulle part | Dans le premier pays | Dans le second pays | Dans leur pays
+? Quelle chance as-tu d'obtenir un 6 avec un dé équilibré ? | 1 sur 6 | 1 sur 2 | 1 sur 3 | 1 sur 12
+? Combien de résultats différents donnent deux pièces lancées l'une après l'autre ? | 4 | 2 | 3 | 6
+? Combien vaut 2 + 3 × 4 ? | 14 | 20 | 24 | 9
+? Combien vaut 10 divisé par un demi ? | 20 | 5 | 10 | 15
+? Combien de zéros compte un milliard ? | 9 | 6 | 8 | 12
+? Combien font trois quarts de 200 ? | 150 | 125 | 160 | 175
+
+---
+? Combien font 15 × 6 ? | 90 | 96 | 80 | 100
+? Combien font 19 × 4 ? | 76 | 80 | 66 | 86
+? Combien font 36 × 8 ? | 288 | 296 | 278 | 298
+? Combien font 21 × 4 ? | 84 | 88 | 74 | 94
+? Combien font 24 × 9 ? | 216 | 225 | 206 | 226
+? Combien font 15 × 8 ? | 120 | 128 | 110 | 130
+? Combien font 28 × 8 ? | 224 | 232 | 214 | 234
+? Combien font 43 × 9 ? | 387 | 396 | 377 | 397
+? Combien font 23 × 5 ? | 115 | 120 | 105 | 125
+? Combien font 36 × 5 ? | 180 | 185 | 170 | 190
+? Combien font 35 × 6 ? | 210 | 216 | 200 | 220
+? Combien font 23 × 9 ? | 207 | 216 | 197 | 217
+---
+? Combien font 361 + 440 ? | 801 | 811 | 791 | 901
+? Combien font 232 + 170 ? | 402 | 412 | 392 | 502
+? Combien font 243 + 414 ? | 657 | 667 | 647 | 757
+? Combien font 440 + 198 ? | 638 | 648 | 628 | 738
+? Combien font 362 + 480 ? | 842 | 852 | 832 | 942
+? Combien font 265 + 271 ? | 536 | 546 | 526 | 636
+? Combien font 298 + 278 ? | 576 | 586 | 566 | 676
+? Combien font 347 + 305 ? | 652 | 662 | 642 | 752
+? Combien font 199 + 417 ? | 616 | 626 | 606 | 716
+? Combien font 422 + 273 ? | 695 | 705 | 685 | 795
+---
+? Un pagne coûte 33 000 FCFA. Avec 30 % de réduction, combien paies-tu ? | 23 100 FCFA | 24 750 FCFA | 21 450 FCFA | 9 900 FCFA
+? Un pagne coûte 7 000 FCFA. Avec 40 % de réduction, combien paies-tu ? | 4 200 FCFA | 4 550 FCFA | 3 850 FCFA | 2 800 FCFA
+? Un pagne coûte 36 000 FCFA. Avec 40 % de réduction, combien paies-tu ? | 21 600 FCFA | 23 400 FCFA | 19 800 FCFA | 14 400 FCFA
+? Un pagne coûte 30 000 FCFA. Avec 25 % de réduction, combien paies-tu ? | 22 500 FCFA | 24 000 FCFA | 21 000 FCFA | 7 500 FCFA
+? Un pagne coûte 11 000 FCFA. Avec 15 % de réduction, combien paies-tu ? | 9 350 FCFA | 9 900 FCFA | 8 800 FCFA | 1 650 FCFA
+? Un pagne coûte 16 000 FCFA. Avec 20 % de réduction, combien paies-tu ? | 12 800 FCFA | 13 600 FCFA | 12 000 FCFA | 3 200 FCFA
+? Un pagne coûte 27 000 FCFA. Avec 30 % de réduction, combien paies-tu ? | 18 900 FCFA | 20 250 FCFA | 17 550 FCFA | 8 100 FCFA
+? Un pagne coûte 38 000 FCFA. Avec 20 % de réduction, combien paies-tu ? | 30 400 FCFA | 32 300 FCFA | 28 500 FCFA | 7 600 FCFA
+? Un pagne coûte 35 000 FCFA. Avec 30 % de réduction, combien paies-tu ? | 24 500 FCFA | 26 250 FCFA | 22 750 FCFA | 10 500 FCFA
+? Un pagne coûte 9 000 FCFA. Avec 25 % de réduction, combien paies-tu ? | 6 750 FCFA | 7 200 FCFA | 6 300 FCFA | 2 250 FCFA
+? Un pagne coûte 35 000 FCFA. Avec 25 % de réduction, combien paies-tu ? | 26 250 FCFA | 28 000 FCFA | 24 500 FCFA | 8 750 FCFA
+? Un pagne coûte 8 000 FCFA. Avec 10 % de réduction, combien paies-tu ? | 7 200 FCFA | 7 600 FCFA | 6 800 FCFA | 800 FCFA
+---
+? Tu achètes 6 beignets-haricot à 350 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 2 900 FCFA | 3 250 FCFA | 2 550 FCFA | 3 400 FCFA
+? Tu achètes 7 beignets-haricot à 350 FCFA l'un et tu paies avec 10 000 FCFA. Combien te rend-on ? | 7 550 FCFA | 7 900 FCFA | 7 200 FCFA | 8 050 FCFA
+? Tu achètes 3 beignets-haricot à 150 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 4 550 FCFA | 4 700 FCFA | 4 400 FCFA | 5 050 FCFA
+? Tu achètes 3 beignets-haricot à 150 FCFA l'un et tu paies avec 10 000 FCFA. Combien te rend-on ? | 9 550 FCFA | 9 700 FCFA | 9 400 FCFA | 10 050 FCFA
+? Tu achètes 7 beignets-haricot à 450 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 1 850 FCFA | 2 300 FCFA | 1 400 FCFA | 2 350 FCFA
+? Tu achètes 3 beignets-haricot à 200 FCFA l'un et tu paies avec 10 000 FCFA. Combien te rend-on ? | 9 400 FCFA | 9 600 FCFA | 9 200 FCFA | 9 900 FCFA
+? Tu achètes 7 beignets-haricot à 350 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 2 550 FCFA | 2 900 FCFA | 2 200 FCFA | 3 050 FCFA
+? Tu achètes 5 beignets-haricot à 200 FCFA l'un et tu paies avec 10 000 FCFA. Combien te rend-on ? | 9 000 FCFA | 9 200 FCFA | 8 800 FCFA | 9 500 FCFA
+? Tu achètes 8 beignets-haricot à 350 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 2 200 FCFA | 2 550 FCFA | 1 850 FCFA | 2 700 FCFA
+? Tu achètes 3 beignets-haricot à 600 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 3 200 FCFA | 3 800 FCFA | 2 600 FCFA | 3 700 FCFA
+? Tu achètes 4 beignets-haricot à 350 FCFA l'un et tu paies avec 10 000 FCFA. Combien te rend-on ? | 8 600 FCFA | 8 950 FCFA | 8 250 FCFA | 9 100 FCFA
+? Tu achètes 5 beignets-haricot à 450 FCFA l'un et tu paies avec 5 000 FCFA. Combien te rend-on ? | 2 750 FCFA | 3 200 FCFA | 2 300 FCFA | 3 250 FCFA
+---
+? 10 amis partagent également une addition de 140 000 FCFA. Combien paie chacun ? | 14 000 FCFA | 14 500 FCFA | 13 500 FCFA | 15 000 FCFA
+? 5 amis partagent également une addition de 77 500 FCFA. Combien paie chacun ? | 15 500 FCFA | 16 000 FCFA | 15 000 FCFA | 16 500 FCFA
+? 5 amis partagent également une addition de 50 000 FCFA. Combien paie chacun ? | 10 000 FCFA | 10 500 FCFA | 9 500 FCFA | 11 000 FCFA
+? 6 amis partagent également une addition de 39 000 FCFA. Combien paie chacun ? | 6 500 FCFA | 7 000 FCFA | 6 000 FCFA | 7 500 FCFA
+? 6 amis partagent également une addition de 24 000 FCFA. Combien paie chacun ? | 4 000 FCFA | 4 500 FCFA | 3 500 FCFA | 5 000 FCFA
+? 6 amis partagent également une addition de 90 000 FCFA. Combien paie chacun ? | 15 000 FCFA | 15 500 FCFA | 14 500 FCFA | 16 000 FCFA
+? 10 amis partagent également une addition de 70 000 FCFA. Combien paie chacun ? | 7 000 FCFA | 7 500 FCFA | 6 500 FCFA | 8 000 FCFA
+? 8 amis partagent également une addition de 160 000 FCFA. Combien paie chacun ? | 20 000 FCFA | 20 500 FCFA | 19 500 FCFA | 21 000 FCFA
+? 6 amis partagent également une addition de 78 000 FCFA. Combien paie chacun ? | 13 000 FCFA | 13 500 FCFA | 12 500 FCFA | 14 000 FCFA
+? 8 amis partagent également une addition de 140 000 FCFA. Combien paie chacun ? | 17 500 FCFA | 18 000 FCFA | 17 000 FCFA | 18 500 FCFA
+? 8 amis partagent également une addition de 116 000 FCFA. Combien paie chacun ? | 14 500 FCFA | 15 000 FCFA | 14 000 FCFA | 15 500 FCFA
+? 10 amis partagent également une addition de 30 000 FCFA. Combien paie chacun ? | 3 000 FCFA | 3 500 FCFA | 2 500 FCFA | 4 000 FCFA
+---
+? Quel nombre continue la suite 18, 24, 30, 36 ? | 42 | 43 | 40 | 48
+? Quel nombre continue la suite 3, 8, 13, 18 ? | 23 | 24 | 21 | 28
+? Quel nombre continue la suite 16, 23, 30, 37 ? | 44 | 45 | 42 | 51
+? Quel nombre continue la suite 3, 14, 25, 36 ? | 47 | 48 | 45 | 58
+? Quel nombre continue la suite 3, 9, 15, 21 ? | 27 | 28 | 25 | 33
+? Quel nombre continue la suite 16, 21, 26, 31 ? | 36 | 37 | 34 | 41
+? Quel nombre continue la suite 6, 16, 26, 36 ? | 46 | 47 | 44 | 56
+? Quel nombre continue la suite 5, 15, 25, 35 ? | 45 | 46 | 43 | 55
+? Quel nombre continue la suite 15, 27, 39, 51 ? | 63 | 64 | 61 | 75
+? Quel nombre continue la suite 6, 13, 20, 27 ? | 34 | 35 | 32 | 41
+? Quel nombre continue la suite 16, 19, 22, 25 ? | 28 | 29 | 26 | 31
+? Quel nombre continue la suite 19, 31, 43, 55 ? | 67 | 68 | 65 | 79
+---
+? Quel nombre continue la suite 1, 2, 4, 8 ? | 16 | 17 | 14 | 20
+? Quel nombre continue la suite 1, 3, 9, 27 ? | 81 | 82 | 78 | 87
+? Quel nombre continue la suite 5, 10, 20, 40 ? | 80 | 85 | 70 | 100
+? Quel nombre continue la suite 2, 6, 18, 54 ? | 162 | 164 | 156 | 174
+? Quel nombre continue la suite 5, 15, 45, 135 ? | 405 | 410 | 390 | 435
+? Quel nombre continue la suite 4, 8, 16, 32 ? | 64 | 68 | 56 | 80
+? Quel nombre continue la suite 7, 14, 28, 56 ? | 112 | 119 | 98 | 140
+? Quel nombre continue la suite 6, 18, 54, 162 ? | 486 | 492 | 468 | 522
+---
+? Que vaut le nombre romain CXXII ? | 122 | 124 | 120 | 132
+? Que vaut le nombre romain XXV ? | 25 | 27 | 23 | 35
+? Que vaut le nombre romain CXXV ? | 125 | 127 | 123 | 135
+? Que vaut le nombre romain LXXVI ? | 76 | 78 | 74 | 86
+? Que vaut le nombre romain CXXXI ? | 131 | 133 | 129 | 141
+? Que vaut le nombre romain LXIII ? | 63 | 65 | 61 | 73
+? Que vaut le nombre romain CXXX ? | 130 | 132 | 128 | 140
+? Que vaut le nombre romain XXII ? | 22 | 24 | 20 | 32
+? Que vaut le nombre romain XCVII ? | 97 | 99 | 95 | 107
+? Que vaut le nombre romain CXI ? | 111 | 113 | 109 | 121
+---
+? Un bus part à 6 h 35 et roule 2 h 50. À quelle heure arrive-t-il ? | 9 h 25 | 9 h 35 | 9 h 15 | 10 h 25
+? Un bus part à 12 h 10 et roule 2 h 35. À quelle heure arrive-t-il ? | 14 h 45 | 14 h 55 | 14 h 35 | 15 h 45
+? Un bus part à 6 h 50 et roule 2 h 35. À quelle heure arrive-t-il ? | 9 h 25 | 9 h 35 | 9 h 15 | 10 h 25
+? Un bus part à 6 h 35 et roule 1 h 15. À quelle heure arrive-t-il ? | 7 h 50 | 8 h 00 | 7 h 40 | 8 h 50
+? Un bus part à 14 h 40 et roule 2 h 35. À quelle heure arrive-t-il ? | 17 h 15 | 17 h 25 | 17 h 05 | 18 h 15
+? Un bus part à 10 h 50 et roule 2 h 15. À quelle heure arrive-t-il ? | 13 h 05 | 13 h 15 | 12 h 55 | 14 h 05
+? Un bus part à 14 h 40 et roule 2 h 15. À quelle heure arrive-t-il ? | 16 h 55 | 17 h 05 | 16 h 45 | 17 h 55
+? Un bus part à 14 h 10 et roule 1 h 35. À quelle heure arrive-t-il ? | 15 h 45 | 15 h 55 | 15 h 35 | 16 h 45
+? Un bus part à 8 h 35 et roule 1 h 35. À quelle heure arrive-t-il ? | 10 h 10 | 10 h 20 | 10 h 00 | 11 h 10
+? Un bus part à 14 h 50 et roule 1 h 50. À quelle heure arrive-t-il ? | 16 h 40 | 16 h 50 | 16 h 30 | 17 h 40
+? Un bus part à 9 h 10 et roule 1 h 15. À quelle heure arrive-t-il ? | 10 h 25 | 10 h 35 | 10 h 15 | 11 h 25
+? Un bus part à 6 h 40 et roule 1 h 50. À quelle heure arrive-t-il ? | 8 h 30 | 8 h 40 | 8 h 20 | 9 h 30
+---
+? À 50 km/h de moyenne, quelle distance parcourt-on en 5 heures ? | 250 km | 300 km | 200 km | 260 km
+? À 100 km/h de moyenne, quelle distance parcourt-on en 6 heures ? | 600 km | 700 km | 500 km | 610 km
+? À 90 km/h de moyenne, quelle distance parcourt-on en 2 heures ? | 180 km | 270 km | 90 km | 190 km
+? À 40 km/h de moyenne, quelle distance parcourt-on en 2 heures ? | 80 km | 120 km | 40 km | 90 km
+? À 60 km/h de moyenne, quelle distance parcourt-on en 3 heures ? | 180 km | 240 km | 120 km | 190 km
+? À 50 km/h de moyenne, quelle distance parcourt-on en 3 heures ? | 150 km | 200 km | 100 km | 160 km
+? À 100 km/h de moyenne, quelle distance parcourt-on en 4 heures ? | 400 km | 500 km | 300 km | 410 km
+? À 80 km/h de moyenne, quelle distance parcourt-on en 4 heures ? | 320 km | 400 km | 240 km | 330 km
+? À 40 km/h de moyenne, quelle distance parcourt-on en 3 heures ? | 120 km | 160 km | 80 km | 130 km
+? À 40 km/h de moyenne, quelle distance parcourt-on en 5 heures ? | 200 km | 240 km | 160 km | 210 km
+---
+? Quelle est l'aire d'un terrain rectangulaire de 22 m sur 19 m ? | 418 m² | 82 m² | 440 m² | 399 m²
+? Quelle est l'aire d'un terrain rectangulaire de 10 m sur 7 m ? | 70 m² | 34 m² | 80 m² | 63 m²
+? Quelle est l'aire d'un terrain rectangulaire de 16 m sur 20 m ? | 320 m² | 72 m² | 336 m² | 300 m²
+? Quelle est l'aire d'un terrain rectangulaire de 24 m sur 18 m ? | 432 m² | 84 m² | 456 m² | 414 m²
+? Quelle est l'aire d'un terrain rectangulaire de 25 m sur 10 m ? | 250 m² | 70 m² | 275 m² | 240 m²
+? Quelle est l'aire d'un terrain rectangulaire de 20 m sur 11 m ? | 220 m² | 62 m² | 240 m² | 209 m²
+? Quelle est l'aire d'un terrain rectangulaire de 11 m sur 16 m ? | 176 m² | 54 m² | 187 m² | 160 m²
+? Quelle est l'aire d'un terrain rectangulaire de 7 m sur 5 m ? | 35 m² | 24 m² | 42 m² | 30 m²
+---
+? Combien font 25 au carré ? | 625 | 650 | 615 | 635
+? Combien font 12 au carré ? | 144 | 156 | 134 | 154
+? Combien font 15 au carré ? | 225 | 240 | 215 | 235
+? Combien font 17 au carré ? | 289 | 306 | 279 | 299
+? Combien font 18 au carré ? | 324 | 342 | 314 | 334
+? Combien font 13 au carré ? | 169 | 182 | 159 | 179
+? Combien font 14 au carré ? | 196 | 210 | 186 | 206
+? Combien font 24 au carré ? | 576 | 600 | 566 | 586
+---
+? Quelle est la racine carrée de 361 ? | 19 | 20 | 18 | 21
+? Quelle est la racine carrée de 400 ? | 20 | 21 | 19 | 22
+? Quelle est la racine carrée de 225 ? | 15 | 16 | 14 | 17
+? Quelle est la racine carrée de 49 ? | 7 | 8 | 6 | 9
+? Quelle est la racine carrée de 289 ? | 17 | 18 | 16 | 19
+? Quelle est la racine carrée de 25 ? | 5 | 6 | 4 | 7
+? Quelle est la racine carrée de 16 ? | 4 | 5 | 3 | 6
+? Quelle est la racine carrée de 81 ? | 9 | 10 | 8 | 11
+---
+? Combien font 10 % de 600 ? | 60 | 65 | 58 | 120
+? Combien font 50 % de 100 ? | 50 | 55 | 48 | 100
+? Combien font 20 % de 80 ? | 16 | 21 | 14 | 32
+? Combien font 50 % de 400 ? | 200 | 205 | 198 | 400
+? Combien font 25 % de 280 ? | 70 | 75 | 68 | 140
+? Combien font 25 % de 140 ? | 35 | 40 | 33 | 70
+? Combien font 15 % de 360 ? | 54 | 59 | 52 | 108
+? Combien font 20 % de 240 ? | 48 | 53 | 46 | 96
+? Combien font 5 % de 380 ? | 19 | 24 | 17 | 38
+? Combien font 25 % de 340 ? | 85 | 90 | 83 | 170
+---
+? Je pense à un nombre. Je le multiplie par 6, j'ajoute 15 et j'obtiens 57. Quel est ce nombre ? | 7 | 8 | 6 | 10
+? Je pense à un nombre. Je le multiplie par 3, j'ajoute 7 et j'obtiens 40. Quel est ce nombre ? | 11 | 12 | 10 | 14
+? Je pense à un nombre. Je le multiplie par 5, j'ajoute 13 et j'obtiens 133. Quel est ce nombre ? | 24 | 25 | 23 | 27
+? Je pense à un nombre. Je le multiplie par 4, j'ajoute 11 et j'obtiens 103. Quel est ce nombre ? | 23 | 24 | 22 | 26
+? Je pense à un nombre. Je le multiplie par 5, j'ajoute 9 et j'obtiens 49. Quel est ce nombre ? | 8 | 9 | 7 | 11
+? Je pense à un nombre. Je le multiplie par 2, j'ajoute 15 et j'obtiens 53. Quel est ce nombre ? | 19 | 20 | 18 | 22
+? Je pense à un nombre. Je le multiplie par 4, j'ajoute 5 et j'obtiens 93. Quel est ce nombre ? | 22 | 23 | 21 | 25
+? Je pense à un nombre. Je le multiplie par 4, j'ajoute 18 et j'obtiens 38. Quel est ce nombre ? | 5 | 6 | 4 | 8
+
+---
+? Combien de carrés d'une case compte un échiquier ? | 64 | 49 | 81 | 100
+? Combien de cartes compte un jeu classique sans jokers ? | 52 | 48 | 54 | 32
+? Combien font 1 + 2 + 3 + … + 10 ? | 55 | 45 | 50 | 60
+? Quel est le résultat de 0,5 × 0,5 ? | 0,25 | 0,5 | 1 | 2,5
+? Combien vaut 3 au cube ? | 27 | 9 | 18 | 81
+? Un taxi prend 4 clients par trajet. Combien de trajets faut-il pour 18 clients ? | 5 | 4 | 6 | 3
+? Dans une famille, chacun des 4 frères a une sœur. Combien d'enfants au minimum ? | 5 | 8 | 4 | 6
+? Quel nombre est à la fois pair et multiple de 5 ? | 30 | 25 | 12 | 35
+? À quoi équivaut un quart en pourcentage ? | 25 % | 20 % | 40 % | 4 %
+? Combien de diagonales possède un rectangle ? | 2 | 1 | 4 | 0

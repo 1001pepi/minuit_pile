@@ -1,0 +1,92 @@
+# Sciences
+
+? Quel moustique transmet le paludisme ? | L'anophèle femelle | L'anophèle mâle | L'aèdes femelle | Le culex mâle
+? Quel gaz s'est échappé du lac Nyos en 1986 ? | Le dioxyde de carbone | Le méthane | Le chlore | Le sulfure d'hydrogène
+? Dans quel pays a-t-on découvert le fossile de Lucy en 1974 ? | L'Éthiopie | Le Kenya | La Tanzanie | Le Tchad
+? Dans quel pays a-t-on découvert le crâne de Toumaï, vieux d'environ 7 millions d'années ? | Le Tchad | Le Cameroun | Le Maroc | L'Afrique du Sud
+? Quel composant du sang la drépanocytose déforme-t-elle ? | Les globules rouges | Les globules blancs | Les plaquettes | Le plasma
+? Quelle planète est la plus proche du Soleil ? | Mercure | Vénus | Mars | La Terre
+? Quel est le symbole chimique de l'or ? | Au | Or | Ag | Go
+? Quel organe produit l'insuline ? | Le pancréas | Le foie | La rate | Les reins
+? Quelle est la plus grande planète du système solaire ? | Jupiter | Saturne | Neptune | Uranus
+? Combien de dents compte une dentition adulte complète ? | 32 | 28 | 30 | 36
+? Quelle vitamine la peau fabrique-t-elle grâce au soleil ? | La vitamine D | La vitamine C | La vitamine A | La vitamine B12
+? Quel groupe sanguin est donneur universel de globules rouges ? | O négatif | AB positif | A positif | B négatif
+? Quelle unité mesure la résistance électrique ? | L'ohm | Le volt | Le watt | L'ampère
+
+@ Quel est le symbole chimique {} ?
+de l'hydrogène = H; de l'hélium = He; du lithium = Li; du carbone = C; de l'azote = N; de l'oxygène = O; du fluor = F; du néon = Ne; du sodium = Na; du magnésium = Mg; de l'aluminium = Al; du silicium = Si; du phosphore = P; du soufre = S; du chlore = Cl; du potassium = K; du calcium = Ca; du titane = Ti; du chrome = Cr; du manganèse = Mn; du fer = Fe; du cobalt = Co; du nickel = Ni; du cuivre = Cu; du zinc = Zn; de l'argent = Ag; de l'étain = Sn; de l'iode = I; du platine = Pt; du mercure = Hg; du plomb = Pb; de l'uranium = U; du radium = Ra
+
+@ Que mesure-t-on en {} ?
+newtons = Une force; joules = Une énergie; watts = Une puissance; volts = Une tension électrique; ampères = Une intensité électrique; ohms = Une résistance électrique; hertz = Une fréquence; pascals = Une pression; kelvins = Une température; décibels = Un niveau sonore; lux = Un éclairement; années-lumière = Une distance; becquerels = Une radioactivité; moles = Une quantité de matière; carats, pour un diamant = Une masse; hectares = Une surface; nœuds, en mer = Une vitesse; litres = Un volume
+
+@ Comment appelle-t-on l'étude {} ?
+des oiseaux = L'ornithologie; des insectes = L'entomologie; des volcans = La volcanologie; des tremblements de terre = La sismologie; du cœur = La cardiologie; de la peau = La dermatologie; des champignons = La mycologie; des fossiles = La paléontologie; du sang = L'hématologie; des tumeurs = L'oncologie; du système nerveux = La neurologie; des virus = La virologie; des plantes = La botanique; des poissons = L'ichtyologie; du climat = La climatologie; de l'œil = L'ophtalmologie; des reins = La néphrologie; des singes = La primatologie; des enfants malades = La pédiatrie; des poisons = La toxicologie; des reptiles = L'herpétologie; du vieillissement = La gérontologie
+
+@ À quel savant ou quelle savante doit-on {} ?
+la théorie de la relativité générale = Albert Einstein; la loi de la gravitation universelle = Isaac Newton; la théorie de la sélection naturelle = Charles Darwin; le vaccin contre la rage = Louis Pasteur; la découverte de la pénicilline = Alexander Fleming; la découverte du radium = Marie Curie; le tableau périodique = Dmitri Mendeleïev; les premières lois de l'hérédité = Gregor Mendel; la découverte des rayons X = Wilhelm Röntgen; l'invention de la dynamite = Alfred Nobel; la poussée exercée sur un corps plongé dans un liquide = Archimède; la pile électrique = Alessandro Volta; l'observation des lunes de Jupiter en 1610 = Galilée; le modèle héliocentrique de 1543 = Nicolas Copernic; le premier vaccin contre la variole = Edward Jenner; la découverte du bacille de la tuberculose = Robert Koch; le théorème sur le triangle rectangle = Pythagore; les lois du mouvement des planètes = Johannes Kepler; l'induction électromagnétique = Michael Faraday; la codécouverte du virus Ebola en 1976 = Jean-Jacques Muyembe
+
+@ Où se trouve {} dans le corps humain ?
+le fémur = Dans la cuisse; le tibia = Dans la jambe, sous le genou; l'humérus = Dans le bras; le radius = Dans l'avant-bras; le tympan = Dans l'oreille; la rétine = Dans l'œil; la clavicule = À l'épaule; le coccyx = Au bas de la colonne; la mandibule = Au visage; les métacarpiens = Dans la main; les métatarsiens = Dans le pied; le sternum = Au milieu de la poitrine; la cornée = Dans l'œil; le cubitus = Dans l'avant-bras; l'enclume, un osselet = Dans l'oreille; l'occipital = À l'arrière du crâne
+
+@ Quel organe {} ?
+pompe le sang = Le cœur; filtre le sang et produit l'urine = Les reins; produit la bile = Le foie; permet les échanges d'oxygène avec l'air = Les poumons; stocke l'urine = La vessie; stocke la bile = La vésicule biliaire; brasse les aliments dans un liquide acide = L'estomac; absorbe la plupart des nutriments = L'intestin grêle; commande la pensée et la mémoire = Le cerveau; est le plus étendu du corps = La peau
+
+@ Quelle maladie associe-t-on à cette cause : {} ?
+le Plasmodium transmis par l'anophèle = Le paludisme; le VIH = Le sida; le trypanosome transmis par la mouche tsé-tsé = La maladie du sommeil; le bacille de Koch = La tuberculose; le Vibrio cholerae = Le choléra; une carence en vitamine C = Le scorbut; le SARS-CoV-2 = La Covid-19; une carence en vitamine D chez l'enfant = Le rachitisme; un manque durable d'insuline = Le diabète; le virus Influenza = La grippe; la bactérie Salmonella Typhi = La fièvre typhoïde; une carence en iode = Le goitre
+
+@ Quelle planète {} ?
+est la plus chaude du système solaire = Vénus; est surnommée la planète rouge = Mars; est connue pour ses anneaux spectaculaires = Saturne; tourne couchée sur le côté = Uranus; est la plus éloignée du Soleil = Neptune; a pour satellite Titan = Saturne; a pour satellite Europe = Jupiter; a pour satellites Phobos et Déimos = Mars; porte le mont Olympe, un volcan géant = Mars; porte la Grande Tache rouge = Jupiter
+
+? Combien de planètes compte le système solaire ? | 8 | 7 | 9 | 10
+? Quelle est la formule de l'eau ? | H₂O | CO₂ | O₂ | NaCl
+? Quelle est la formule du sel de cuisine ? | NaCl | KCl | H₂O | CaCO₃
+? Quelle est la formule du dioxyde de carbone ? | CO₂ | CO | C₂O | O₂
+? Quel gaz est le plus abondant dans l'air ? | L'azote | L'oxygène | Le gaz carbonique | L'argon
+? Combien d'os compte un squelette adulte ? | 206 | 180 | 230 | 300
+? Combien de chromosomes compte une cellule humaine ordinaire ? | 46 | 23 | 44 | 48
+? Quelle est la vitesse approximative de la lumière ? | 300 000 km/s | 30 000 km/s | 3 000 km/s | 3 000 000 km/s
+? Combien de temps la lumière du Soleil met-elle pour nous parvenir ? | Environ 8 minutes | Environ 8 secondes | Environ 1 heure | Environ 1 jour
+? À quelle température l'eau bout-elle au niveau de la mer ? | 100 °C | 90 °C | 110 °C | 120 °C
+? Que signifie ADN ? | Acide désoxyribonucléique | Acide diazoté naturel | Agent de défense nerveux | Acide dinucléaire
+? Quel groupe sanguin est receveur universel de globules rouges ? | AB positif | O négatif | A négatif | B positif
+? Quel est le pH d'une eau neutre à 25 °C ? | 7 | 0 | 5 | 10
+? Quel os est le plus long du corps humain ? | Le fémur | Le tibia | L'humérus | Le péroné
+? Quel phénomène permet aux plantes de fabriquer leur matière grâce à la lumière ? | La photosynthèse | La fermentation | La pollinisation | L'évaporation
+? Quelle particule porte une charge négative ? | L'électron | Le proton | Le neutron | Le photon
+? Comment appelle-t-on le passage direct de solide à gaz ? | La sublimation | La fusion | La condensation | La solidification
+? Comment appelle-t-on le passage de gaz à liquide ? | La condensation | La fusion | L'ébullition | La sublimation
+? Quel paléontologue français a découvert le crâne de Toumaï au Tchad avec son équipe ? | Michel Brunet | Yves Coppens | Louis Leakey | Jean-Jacques Hublin
+? Dans quel pays a été découvert le squelette de Lucy ? | L'Éthiopie | Le Kenya | Le Tchad | La Tanzanie
+? Dans quel pays se trouve la majeure partie du radiotélescope SKA africain ? | L'Afrique du Sud | L'Égypte | Le Nigeria | Le Maroc
+? Quel Camerounais a inventé le Cardiopad ? | Arthur Zang | Barthélémy Toguo | Victor Anomah Ngu | Ernest Simo
+? Pour quelles recherches le professeur Victor Anomah Ngu était-il connu ? | Le cancer et le VIH | Les volcans | Les étoiles | Les insectes
+
+? Quel est le métal liquide à température ambiante ? | Le mercure | Le plomb | Le zinc | L'étain
+? Quel instrument mesure la pression atmosphérique ? | Le baromètre | Le thermomètre | L'anémomètre | L'hygromètre
+? Quel instrument mesure la vitesse du vent ? | L'anémomètre | Le baromètre | Le sismographe | L'altimètre
+? Quel instrument enregistre les séismes ? | Le sismographe | Le baromètre | Le stéthoscope | L'oscilloscope
+? Quelle échelle mesure l'intensité des cyclones de l'Atlantique ? | Saffir-Simpson | Richter | Beaufort | Mohs
+? Quelle échelle classe la dureté des minéraux ? | Mohs | Richter | Kelvin | Scoville
+? Quel est le minéral naturel le plus dur ? | Le diamant | Le quartz | Le granit | Le rubis
+? Quelle galaxie abrite notre système solaire ? | La Voie lactée | Andromède | Le Sombrero | Le Tourbillon
+? Quelles cellules transportent l'oxygène dans le sang ? | Les globules rouges | Les globules blancs | Les plaquettes | Les neurones
+? Quelles cellules défendent l'organisme contre les microbes ? | Les globules blancs | Les globules rouges | Les plaquettes | Les ostéocytes
+? Quel gaz le corps rejette-t-il en expirant ? | Le dioxyde de carbone | L'hydrogène | L'hélium | Le méthane
+? Combien de cavités compte le cœur humain ? | 4 | 2 | 3 | 6
+? Quelle force nous retient au sol ? | La gravité | Le magnétisme | La friction | L'inertie
+? Que provoque la Lune sur les océans ? | Les marées | Les tsunamis | Les cyclones | Les courants chauds
+? Combien de jours la Lune met-elle environ pour faire le tour de la Terre ? | 27 | 7 | 14 | 365
+? Quelle couche de l'atmosphère nous protège des ultraviolets ? | La couche d'ozone | La troposphère basse | La mésosphère | L'exosphère
+? Quel type d'astre est le Soleil ? | Une étoile | Une planète | Une comète | Un satellite
+
+? Quel métal attire l'aimant ? | Le fer | Le cuivre | L'or | L'aluminium
+? Quel est l'état de l'eau à −10 °C ? | Solide | Liquide | Gazeux | Plasma
+? Combien de poumons a un être humain ? | 2 | 1 | 3 | 4
+? Quelle partie de l'œil règle la quantité de lumière ? | L'iris | La rétine | Le nerf optique | La paupière
+? Quel est l'élément chimique le plus abondant de l'Univers ? | L'hydrogène | L'oxygène | Le carbone | Le fer
+? Combien de degrés Celsius valent zéro kelvin, à peu près ? | −273 °C | 0 °C | −100 °C | −32 °C
+? Quel gaz fait flotter les ballons de fête ? | L'hélium | L'oxygène | Le néon | L'argon
+? Quelle est la plus petite unité du vivant ? | La cellule | L'atome | L'organe | Le tissu
+? Comment appelle-t-on un animal sans colonne vertébrale ? | Un invertébré | Un mammifère | Un reptile | Un amphibien
+? Quel phénomène crée un arc-en-ciel ? | La dispersion de la lumière | La combustion | L'électrolyse | La sédimentation

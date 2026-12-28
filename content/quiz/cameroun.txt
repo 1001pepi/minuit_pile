@@ -1,0 +1,104 @@
+# Cameroun
+
+? Combien de régions compte le Cameroun ? | 10 | 8 | 12 | 14
+? Quel jour célèbre-t-on la fête nationale du Cameroun ? | Le 20 mai | Le 11 février | Le 1er octobre | Le 6 novembre
+? Qui fut le premier président de la République du Cameroun ? | Ahmadou Ahidjo | Paul Biya | John Ngu Foncha | André-Marie Mbida
+? Quel est le plus long fleuve du Cameroun ? | La Sanaga | Le Wouri | Le Nyong | La Bénoué
+? De quel mot portugais vient le nom « Cameroun » ? | Camarões, les crevettes | Camaradas, les camarades | Camelos, les chameaux | Caminhos, les chemins
+? Près de quelle ville les chutes de la Lobé se jettent-elles dans l'océan ? | Kribi | Limbé | Édéa | Douala
+? Quelle est la devise du Cameroun ? | Paix, Travail, Patrie | Unité, Travail, Progrès | Unité, Discipline, Travail | Un peuple, un but, une foi
+? Dans quelle ville se trouve le palais des rois bamoun ? | Foumban | Bafoussam | Dschang | Bafut
+? Quel surnom donne-t-on souvent au Cameroun ? | L'Afrique en miniature | Le pays des mille collines | La perle de l'Afrique | Le pays de la Teranga
+? Quel fleuve traverse Douala ? | Le Wouri | La Sanaga | Le Moungo | Le Ntem
+? Quel est le chef-lieu de la région de l'Adamaoua ? | Ngaoundéré | Garoua | Maroua | Bertoua
+? Quel est le chef-lieu de la région de l'Est ? | Bertoua | Ebolowa | Batouri | Abong-Mbang
+? Quel est le plus haut sommet du pays ? | Le mont Cameroun | Le mont Oku | Le mont Manengouba | Le mont Bamboutos
+
+@ Dans quelle région se trouve le département {} ?
+du Djérem = Adamaoua; du Faro-et-Déo = Adamaoua; du Mayo-Banyo = Adamaoua; du Mbéré = Adamaoua; de la Vina = Adamaoua
+de la Haute-Sanaga = Centre; de la Lekié = Centre; du Mbam-et-Inoubou = Centre; du Mbam-et-Kim = Centre; de la Méfou-et-Afamba = Centre; de la Méfou-et-Akono = Centre; du Mfoundi = Centre; du Nyong-et-Kéllé = Centre; du Nyong-et-Mfoumou = Centre; du Nyong-et-So'o = Centre
+de la Boumba-et-Ngoko = Est; du Haut-Nyong = Est; de la Kadey = Est; du Lom-et-Djérem = Est
+du Diamaré = Extrême-Nord; du Logone-et-Chari = Extrême-Nord; du Mayo-Danay = Extrême-Nord; du Mayo-Kani = Extrême-Nord; du Mayo-Sava = Extrême-Nord; du Mayo-Tsanaga = Extrême-Nord
+du Moungo = Littoral; du Nkam = Littoral; de la Sanaga-Maritime = Littoral; du Wouri = Littoral
+de la Bénoué = Nord; du Faro = Nord; du Mayo-Louti = Nord; du Mayo-Rey = Nord
+du Boyo = Nord-Ouest; du Bui = Nord-Ouest; du Donga-Mantung = Nord-Ouest; de la Menchum = Nord-Ouest; de la Mezam = Nord-Ouest; de la Momo = Nord-Ouest; du Ngo-Ketunjia = Nord-Ouest
+des Bamboutos = Ouest; des Hauts-Plateaux = Ouest; du Haut-Nkam = Ouest; du Koung-Khi = Ouest; de la Menoua = Ouest; de la Mifi = Ouest; du Ndé = Ouest; du Noun = Ouest
+du Dja-et-Lobo = Sud; de la Mvila = Sud; de l'Océan = Sud; de la Vallée-du-Ntem = Sud
+du Fako = Sud-Ouest; du Koupé-Manengouba = Sud-Ouest; du Lebialem = Sud-Ouest; de la Manyu = Sud-Ouest; de la Meme = Sud-Ouest; du Ndian = Sud-Ouest
+
+@ Quel est le chef-lieu du département {} ?
+du Djérem = Tibati; du Faro-et-Déo = Tignère; du Mayo-Banyo = Banyo; du Mbéré = Meiganga; de la Haute-Sanaga = Nanga-Eboko; de la Lekié = Monatélé; du Mbam-et-Inoubou = Bafia; du Mbam-et-Kim = Ntui; de la Méfou-et-Afamba = Mfou; de la Méfou-et-Akono = Ngoumou; du Nyong-et-Kéllé = Éséka; du Nyong-et-Mfoumou = Akonolinga; du Nyong-et-So'o = Mbalmayo
+de la Boumba-et-Ngoko = Yokadouma; du Haut-Nyong = Abong-Mbang; de la Kadey = Batouri; du Logone-et-Chari = Kousséri; du Mayo-Danay = Yagoua; du Mayo-Kani = Kaélé; du Mayo-Sava = Mora; du Mayo-Tsanaga = Mokolo
+du Moungo = Nkongsamba; du Nkam = Yabassi; de la Sanaga-Maritime = Édéa; du Faro = Poli; du Mayo-Louti = Guider; du Mayo-Rey = Tcholliré; du Boyo = Fundong; du Bui = Kumbo; du Donga-Mantung = Nkambé; de la Menchum = Wum; de la Momo = Mbengwi; du Ngo-Ketunjia = Ndop
+des Bamboutos = Mbouda; des Hauts-Plateaux = Baham; du Haut-Nkam = Bafang; du Koung-Khi = Bandjoun; de la Menoua = Dschang; du Ndé = Bangangté; du Noun = Foumban; du Dja-et-Lobo = Sangmélima; de la Vallée-du-Ntem = Ambam; du Koupé-Manengouba = Bangem; de la Manyu = Mamfé; de la Meme = Kumba; du Ndian = Mundemba
+
+@ Quel est le chef-lieu de la région {} ?
+du Nord = Garoua; de l'Extrême-Nord = Maroua; du Nord-Ouest = Bamenda; du Sud-Ouest = Buea; du Sud = Ebolowa; de l'Ouest = Bafoussam; du Littoral = Douala; du Centre = Yaoundé
+
+@ Dans quel domaine s'illustre surtout {} ?
+Samuel Eto'o = Football; Manu Dibango = Musique; Francis Ngannou = Arts martiaux mixtes; Mongo Beti = Littérature; Joel Embiid = Basket-ball; Françoise Mbango = Athlétisme; Calixthe Beyala = Littérature; Charlotte Dipanda = Musique; Jean-Pierre Bekolo = Cinéma; Arthur Zang = Technologie médicale; Imane Ayissi = Mode; Daphné = Musique; Ajara Nchout = Football; Achille Mbembe = Philosophie et histoire; Barthélémy Toguo = Arts plastiques; Dikongué-Pipa = Cinéma; Werewere Liking = Littérature; Rigobert Song = Football; Pascal Siakam = Basket-ball; Maurice Kamto = Droit et politique; Engelbert Mveng = Histoire et théologie; Blick Bassy = Musique; Issa Hayatou = Direction du football africain
+
+? Combien de pays ont une frontière terrestre avec le Cameroun ? | 6 | 4 | 5 | 8
+? Quel pays borde le Cameroun à l'ouest ? | Le Nigeria | Le Tchad | Le Bénin | Le Gabon
+? Quel golfe borde la côte camerounaise ? | Le golfe de Guinée | Le golfe d'Aden | Le golfe de Gabès | Le golfe Persique
+? Quelle péninsule la Cour internationale de justice a-t-elle attribuée au Cameroun en 2002 ? | Bakassi | Cap Bon | Le Sinaï | Tiko
+? En quelle année le Cameroun est-il devenu un État unitaire ? | 1972 | 1961 | 1984 | 1990
+? En quelle année Paul Biya est-il devenu président ? | 1982 | 1975 | 1984 | 1990
+? En quelle année les deux parties du Cameroun se sont-elles réunifiées ? | 1961 | 1960 | 1972 | 1984
+? Quelle est la date de la fête de la Jeunesse au Cameroun ? | Le 11 février | Le 20 mai | Le 8 mars | Le 1er octobre
+? Quelles sont les trois couleurs du drapeau camerounais ? | Vert, rouge, jaune | Vert, blanc, rouge | Bleu, jaune, rouge | Vert, jaune, noir
+? De quelle couleur est l'étoile du drapeau camerounais ? | Jaune | Rouge | Verte | Blanche
+? Sur quelle bande du drapeau camerounais se trouve l'étoile ? | Rouge | Verte | Jaune | Noire
+? Comment s'intitule l'hymne national du Cameroun ? | Chant de ralliement | L'Abidjanaise | La Concorde | Debout Congolais
+? Quelles sont les deux langues officielles du Cameroun ? | Le français et l'anglais | Le français et le portugais | L'anglais et l'arabe | Le français et l'allemand
+? Quel pays administrait le Cameroun avant la Première Guerre mondiale ? | L'Allemagne | La France | La Belgique | L'Italie
+? Quel est le surnom de l'équipe masculine de football du Cameroun ? | Les Lions indomptables | Les Lions de la Teranga | Les Lions de l'Atlas | Les Léopards
+? Dans quel massif se trouvent les pics de Rhumsiki ? | Les monts Mandara | Les monts Bamboutos | Le massif du Cameroun | Les monts Alantika
+? Près de quelle ville se trouvent les chutes de la Métché ? | Bafoussam | Kribi | Garoua | Buea
+? Quelle ville est réputée pour ses plages de sable noir ? | Limbé | Kribi | Campo | Douala
+? Quel surnom porte Yaoundé ? | La ville aux sept collines | La ville rouge | La cité des palmiers | La ville des amandiers
+? Quel est le port camerounais installé sur l'estuaire du Wouri ? | Douala | Kribi | Limbé | Garoua
+? Quelle ville frontalière camerounaise fait face à N'Djamena ? | Kousséri | Maroua | Yagoua | Mora
+? Quel est le nom de la compagnie aérienne nationale ? | Camair-Co | Air Cameroun Express | Asky | Afrijet
+? Quel est le nom de l'aéroport international de Yaoundé ? | Nsimalen | Salak | Bafoussam-Bamougoum | Ngaoundal
+? Quel est le nom de la radiotélévision publique ? | CRTV | Canal 2 | Équinoxe TV | Vision 4
+? Quel est le nom du quotidien national bilingue ? | Cameroon Tribune | Le Messager | Mutations | Le Jour
+? Quel quotidien privé Pius Njawé a-t-il fondé ? | Le Messager | Mutations | Le Jour | La Nouvelle Expression
+? Quelle est la résidence officielle du chef de l'État à Yaoundé ? | Le palais de l'Unité | Le palais du Peuple | Le palais de la Renaissance | Le palais des Congrès
+? Quel village a vu naître Paul Biya ? | Mvomeka'a | Bandjoun | Nkol-Nyada | Bali
+? Quel diplôme passe-t-on à la fin du secondaire anglophone ? | Le GCE Advanced Level | Le BEPC | Le Probatoire | Le CEP
+? Lequel de ces barrages hydroélectriques se trouve sur la Sanaga ? | Songloulou | Lagdo | Mekin | Inga
+? Sur quel fleuve se trouve le barrage de Lagdo ? | La Bénoué | La Sanaga | Le Wouri | Le Logone
+? Quelle industrie a fait la réputation d'Édéa ? | L'aluminium | Le textile | L'automobile | Le sucre
+? Quelle ville abrite la grande sucrerie de la Sosucam ? | Mbandjock | Édéa | Loum | Garoua
+? Quel chemin de fer relie Yaoundé au nord du pays ? | Le Transcamerounais | Le Congo-Océan | Le Dakar-Niger | Le Tazara
+? Jusqu'à quelle ville du nord le train de voyageurs circule-t-il ? | Ngaoundéré | Garoua | Maroua | Kousséri
+? Dans quelle ville se trouve la première université du pays, créée en 1962 ? | Yaoundé | Douala | Dschang | Buea
+? Quelle ville est connue pour son climat frais et son ancien centre climatique ? | Dschang | Maroua | Garoua | Édéa
+? Quel monument de Douala, fait de matériaux de récupération, trône au rond-point Deïdo ? | La Nouvelle Liberté | La Pagode | Le Charles-Atangana | Le Monument de la Réunification
+? Quel artiste a sculpté « La Nouvelle Liberté » à Douala ? | Joseph-Francis Sumegne | Barthélémy Toguo | Pascale Marthine Tayou | Hervé Youmbi
+? Où se trouve Bandjoun Station, centre d'art fondé par Barthélémy Toguo ? | Bandjoun | Foumban | Bafut | Dschang
+? Quel festival de cinéma Bassek Ba Kobhio a-t-il fondé à Yaoundé ? | Écrans noirs | Clap Ivoire | Mostra | Vues d'Afrique
+? Quel sommet du Cameroun est aussi un volcan actif ? | Le mont Cameroun | Le mont Oku | Le Hosséré Vokré | Le mont Nganha
+? Quel surnom traditionnel donne-t-on au mont Cameroun ? | Le Char des dieux | La Montagne bleue | Le Toit du monde | Le Trône de feu
+? À quelle altitude approximative culmine le mont Cameroun ? | 4 000 mètres | 2 500 mètres | 3 000 mètres | 5 900 mètres
+? Dans quelle ville se trouve le quartier Akwa ? | Douala | Yaoundé | Bafoussam | Kribi
+? Dans quelle ville se trouve le quartier Bastos ? | Yaoundé | Douala | Bamenda | Garoua
+? Quelle ville est surnommée « la cité balnéaire » par les Camerounais ? | Kribi | Édéa | Kumba | Mbalmayo
+? Quelle grande cérémonie coutumière les chefferies bamiléké consacrent-elles aux défunts ? | Les funérailles | Le Ngondo | Le Nguon | Le Mpo'o
+? Quelle épargne collective tournante est très populaire au Cameroun ? | La tontine | La loterie | Le leasing | Le mandat
+? Quelle institution siégeait au palais de verre de Ngoa-Ekellé, incendié en 2017 ? | L'Assemblée nationale | La Cour suprême | Le Sénat | La BEAC
+? Combien de sièges compte l'Assemblée nationale du Cameroun ? | 180 | 100 | 150 | 250
+? Combien de sénateurs le Cameroun compte-t-il ? | 100 | 70 | 60 | 180
+? Quelle est la durée du mandat présidentiel au Cameroun ? | 7 ans | 4 ans | 5 ans | 6 ans
+? En quelle année le Cameroun a-t-il rejoint le Commonwealth ? | 1995 | 1961 | 1972 | 2008
+? Quel grand parc du Sud-Ouest protège une forêt tropicale très ancienne ? | Korup | Waza | Bouba Ndjida | Kalamaloué
+? Quel parc du Nord est connu pour ses élans de Derby et ses lions ? | Bouba Ndjida | Korup | Lobéké | Campo-Ma'an
+
+? Quel grand festival des peuples de l'eau se tient au bord du Wouri ? | Le Ngondo | Le Nguon | Le Medumba | Le Fespaco
+? Quel site du Nord-Ouest, palais de chef, est proposé au patrimoine mondial ? | Bafut | Limbé | Mokolo | Akonolinga
+? Quelle réserve de faune camerounaise est inscrite au patrimoine mondial de l'UNESCO depuis 1987 ? | Le Dja | Waza | Korup | Campo-Ma'an
+? Quel fleuve se jette dans l'océan près de Kribi en formant des chutes ? | La Lobé | La Bénoué | Le Logone | Le Faro
+? Combien de régions sont majoritairement anglophones ? | 2 | 1 | 3 | 4
+? Quel lac le Cameroun partage-t-il avec le Nigeria, le Niger et le Tchad ? | Le lac Tchad | Le lac Ossa | Le lac Kivu | Le lac Albert
+? Quelle ville abrite l'école militaire interarmées, l'EMIA ? | Yaoundé | Bamenda | Kribi | Bertoua

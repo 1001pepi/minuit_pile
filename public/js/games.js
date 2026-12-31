@@ -71,12 +71,15 @@ function Estimation({ g, find, me, tv }) {
 function Bluff({ g, find, me, tv }) {
   const d = g.data;
   const [text, setText] = useState('');
+  // Le Dictionnaire donne la nature du mot : on demande alors une définition.
+  const label = d.hint ? 'Ta fausse définition' : 'Ta fausse réponse';
+  const title = html`<h2 class=${`question ${d.question.length > 110 ? 'long xl' : d.question.length > 48 ? 'long' : ''}`}>${d.question}</h2>${d.hint && html`<p class="muted">${d.hint}</p>`}`;
   const submit = async (e) => { e.preventDefault(); if (await send({ text })) setText(''); };
   if (g.phase === 'write') {
-    return html`<h2 class=${`question ${d.question.length > 110 ? 'long xl' : d.question.length > 48 ? 'long' : ''}`}>${d.question}</h2>
+    return html`${title}
       ${g.playing && (d.mine === null
         ? html`<form class="stack" onSubmit=${submit}>
-            <label class="field"><input maxlength="60" autocomplete="off" aria-label="Ta fausse réponse" placeholder="Ta fausse réponse" value=${text} onInput=${(e) => setText(e.target.value)} /></label>
+            <label class="field"><input maxlength=${d.max} autocomplete="off" aria-label=${label} placeholder=${label} value=${text} onInput=${(e) => setText(e.target.value)} /></label>
             <button class="primary" disabled=${!text.trim()}>Envoyer mon bluff</button></form>`
         : html`<p class="truth small">« ${d.mine} »</p>`)}
       ${(tv || !g.playing || d.mine !== null) && html`<${Answered} g=${g} find=${find} />`}`;
@@ -84,7 +87,7 @@ function Bluff({ g, find, me, tv }) {
   const shown = g.phase === 'reveal';
   // Sur la TV, à partir de 7 réponses, on ne révèle que celles qui ont compté.
   const choices = shown && tv && d.choices.length > 6 ? d.choices.filter((c) => c.truth || c.voters.length) : d.choices;
-  return html`<h2 class=${`question ${d.question.length > 110 ? 'long xl' : d.question.length > 48 ? 'long' : ''}`}>${d.question}</h2>
+  return html`${title}
     <div class="answers one">${choices.map((c) => html`<button key=${c.id} class=${`answer ${shown ? (c.truth ? 'right' : 'off') : d.mine === c.id ? 'on' : ''}`}
       disabled=${!tv && (shown || !g.playing || c.own)} onClick=${() => !tv && send({ vote: c.id })}>
       <span>${c.text}${c.own && html`<small>Ton bluff</small>`}
@@ -235,7 +238,7 @@ function Dessin({ g, find, me, tv }) {
     ${(!drawing || shown) && html`<${LiveScores} scores=${d.scores} answered=${shown ? [] : d.answered} found find=${find} me=${me} />`}`;
 }
 
-const VIEWS = { blindtest: BlindTest, petitbac: PetitBac, dessin: Dessin, quiz: Quiz, estimation: Estimation, bluff: Bluff, imposteur: Imposteur };
+const VIEWS = { blindtest: BlindTest, petitbac: PetitBac, dessin: Dessin, quiz: Quiz, estimation: Estimation, bluff: Bluff, dico: Bluff, imposteur: Imposteur };
 const NEXT = { clues: 'Passer au vote', podium: 'Fermer', reveal: 'Suite', recap: 'Suite', load: null, ready: null };
 
 // Phases où il n'y a rien à faire : anneau vert, la suite arrive.

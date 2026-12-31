@@ -41,6 +41,8 @@ Garder le PC branché, mise en veille désactivée.
 
 **Petit bac.** Une lettre, cinq catégories. Le premier qui a tout rempli peut dire stop : il reste alors 10 secondes aux autres. Une réponse unique vaut 10 points, une réponse partagée 5. Une réponse contestée par la majorité ne vaut rien.
 
+**Le Dictionnaire.** Un mot rare s'affiche, chacun invente sa définition, puis tout le monde vote. 1 point pour qui trouve la vraie, 1 point par personne piégée. On ne peut pas voter pour la sienne. Qui connaît déjà les mots peut lancer la partie depuis le grand écran, sans jouer.
+
 **Chrono.** Dans tous les jeux, un anneau se vide avec le temps : jaune, puis rouge clignotant à la fin. L'anneau vert annonce la suite.
 
 **Classement.** Chaque partie terminée rapporte 10, 7, 5, 3, 2, puis 1 point selon le rang. En équipe : 10, 4, 2 points par membre. Une partie arrêtée ne rapporte rien.
@@ -55,6 +57,7 @@ Garder le PC branché, mise en veille désactivée.
 | Petit bac | 2+ | Solo |
 | L'Imposteur | 4+ | Tous ensemble, à voix haute |
 | Le Bluff | 3+ | Tous ensemble |
+| Le Dictionnaire | 3+ | Tous ensemble |
 | Au plus proche | 2+ | Solo |
 
 ## Technique
@@ -65,6 +68,7 @@ Node.js, Express et Socket.IO côté serveur ; Preact + htm côté navigateur, s
 - `content/blindtest.txt` : les morceaux du blind test, `style | artiste | titre | identifiant YouTube | début en secondes`. Styles : Cameroun, Rétro, Afrique, Pop, Films, Animés, Monde. Mettre `-` comme artiste pour un générique, et le nom de l'œuvre comme titre
 - `content/dessin.txt` : les mots à dessiner, séparés par des virgules
 - `content/estimations.json` et `content/bluff.json` : questions d'Au plus proche et du Bluff, par thème (Cameroun, Afrique, Culture générale). Chaque partie pioche dans les trois
+- `content/dico.txt` : les mots du Dictionnaire, `mot | nature | vraie définition`
 - `content/imposteur.json` : les paires de mots de L'Imposteur
 
 Ces fichiers se modifient à la main ; relancer le serveur ensuite. Dans le quiz :
